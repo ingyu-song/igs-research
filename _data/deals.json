@@ -1,5 +1,145 @@
 [
   {
+    "title": "유진투자증권, 다올투자증권 3002억에 인수…'자기자본 2조' 증권사 탄생...",
+    "summary": "유진그룹의 유진투자증권이 다올투자증권을 3002억 원에 인수하는 전략적 M&A 거래가 진행 중이며, 이는 유진그룹의 금융 계열사 확장을 위한 것이다.",
+    "company": "다올투자증권",
+    "acquirer": "유진투자증권",
+    "type": "strategic",
+    "tags": [
+      "strategic"
+    ],
+    "ev": "3002억 원",
+    "deal_stage": "계약",
+    "url": "https://www.ppss.kr/news/articleView.html?idxno=324221",
+    "date": "2026.12.01"
+  },
+  {
+    "title": "유진그룹, 다올투자증권 인수…합병 땐 자기자본 15위 도약",
+    "summary": "유진그룹이 다올투자증권을 인수하여 증권업 등 금융사업 포트폴리오를 확대하는 전략적 M&A 딜.",
+    "company": "다올투자증권",
+    "acquirer": "유진그룹",
+    "type": "strategic",
+    "tags": [
+      "strategic"
+    ],
+    "ev": null,
+    "deal_stage": "완료",
+    "url": "https://dealsite.co.kr/articles/173892",
+    "date": "2026.12.01"
+  },
+  {
+    "title": "롯데관광개발, 나인앤컴퍼니 PEF에 400억 투자…K뷰티 시너지 본격화",
+    "summary": "롯데관광개발이 K뷰티 기업 나인앤컴퍼니의 경영권 지분을 인수한 사모펀드(PEF) 씨씨지아이케이패션사모투자합자회사에 400억원을 유한책임사원(LP)으로 출자하기로 결정한 PE 투자 딜.",
+    "company": "나인앤컴퍼니",
+    "acquirer": "씨씨지아이케이패션사모투자합자회사",
+    "type": "acq",
+    "tags": [
+      "acq"
+    ],
+    "ev": null,
+    "deal_stage": "계약",
+    "url": "https://news.dealsitetv.com/articles/179473",
+    "date": "2026.12.01"
+  },
+  {
+    "title": "유진투자증권, 3002억원에 다올투자증권 인수…자기자본 2조원대 중형사...",
+    "summary": "유진투자증권이 3002억원에 다올투자증권을 인수하여 증권업계 M&A의 포문을 연 전략적 M&A 딜이다.",
+    "company": "다올투자증권",
+    "acquirer": "유진투자증권",
+    "type": "strategic",
+    "tags": [
+      "strategic"
+    ],
+    "ev": "3002억원",
+    "deal_stage": "계약",
+    "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=328275",
+    "date": "2026.12.01"
+  },
+  {
+    "title": "베인캐피탈, 타나베파마 亞 사업 매각…주관사에 BofA",
+    "summary": "글로벌 사모펀드 베인캐피탈이 일본 제약사 타나베파마의 아시아 사업부 매각을 추진 중이며, 투자자 인수가 유력한 PE 엑싯 거래입니다.",
+    "company": "타나베파마 아시아 사업부",
+    "acquirer": "베인캐피탈",
+    "type": "exit",
+    "tags": [
+      "exit"
+    ],
+    "ev": null,
+    "deal_stage": "협상",
+    "url": "https://www.mk.co.kr/article/12223139",
+    "date": "2026.12.01"
+  },
+  {
+    "title": "[마켓인]자금 조달 난항에…VIG 유영산업 매각 무산되나",
+    "summary": "PE VIG가 보유한 신발 제조사 유영산업의 매각이 추진 중인 가운데, 인수자로 나선 포컴파트너스의 자금 조달 난항으로 딜 무산 가능성이 제기되고 있다.",
+    "company": "유영산업",
+    "acquirer": "VIG",
+    "type": "exit",
+    "tags": [
+      "exit"
+    ],
+    "ev": null,
+    "deal_stage": "협상",
+    "url": "https://www.edaily.co.kr/News/Read?newsId=04470646645674256&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+    "date": "2026.12.01"
+  },
+  {
+    "title": "유진증권, 3000억원에 다올증권 경영권 인수…2년 내 합병 추진",
+    "summary": "유진증권이 3000억원에 다올투자증권의 경영권을 인수하는 전략적 M&A 딜이 추진되고 있다.",
+    "company": "다올투자증권",
+    "acquirer": "유진증권",
+    "type": "strategic",
+    "tags": [
+      "strategic"
+    ],
+    "ev": "3000억원",
+    "deal_stage": "계약",
+    "url": "https://www.seoul.co.kr/news/economy/securities/2026/12/01/20261201500293?wlog_tag3=naver",
+    "date": "2026.12.01"
+  },
+  {
+    "title": "“회수 후 재투자” SBVA, 노타 CB 254억 인수",
+    "summary": "SBVA 펀드가 노타가 발행하는 254억원 규모의 사모 전환사채(CB)를 인수하며, 이는 SBVA가 노타 지분을 매각한 후 1년여 만에 다시 투자하는 딜이다.",
+    "company": "노타",
+    "acquirer": "SBVA 펀드",
+    "type": "acq",
+    "tags": [
+      "acq"
+    ],
+    "ev": "254억원",
+    "deal_stage": "계약",
+    "url": "https://biz.chosun.com/stock/stock_general/2026/12/01/WEKTRGRKPRBMTGKXKLIFAAJNKI/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+    "date": "2026.12.01"
+  },
+  {
+    "title": "유진투자증권, 다올 지분 50% 인수 계약…2년 내외 합병 추진",
+    "summary": "유진투자증권이 다올투자증권의 경영권 지분 50%를 약 3002억원에 인수하는 주식매매계약(SPA)을 체결했다.",
+    "company": "다올투자증권",
+    "acquirer": "유진투자증권",
+    "type": "strategic",
+    "tags": [
+      "strategic"
+    ],
+    "ev": "3002억원",
+    "deal_stage": "계약",
+    "url": "https://www.koreareport.co.kr/news/articleView.html?idxno=55407",
+    "date": "2026.12.01"
+  },
+  {
+    "title": "IPO '진전 없는' LS MnM, 8,000억원 부담 커진다",
+    "summary": "사모펀드 케이스톤파트너스가 보유했던 LS EV코리아 지분 16%를 LS전선이 489억원에 인수 완료하며, 케이스톤파트너스의 엑싯이 성사되었다.",
+    "company": "LS EV코리아",
+    "acquirer": "케이스톤파트너스",
+    "type": "exit",
+    "tags": [
+      "exit"
+    ],
+    "ev": "489억원",
+    "deal_stage": "완료",
+    "url": "http://www.srtimes.kr/news/articleView.html?idxno=219172",
+    "date": "2026.12.01"
+  },
+  {
     "title": "롯데관광개발, ‘뷰티·레저’ 펀드에 400억 출자…카지노 고객 연계 추...",
     "summary": "롯데관광개발이 코스닥 상장사 나인앤컴퍼니의 경영권을 인수한 사모펀드에 400억 원을 출자하여 나인앤컴퍼니의 사업을 자사 카지노 사업과 연계하는 전략적 투자입니다.",
     "company": "나인앤컴퍼니",
@@ -1259,146 +1399,5 @@
     "deal_stage": "협상",
     "url": "https://www.wikitree.co.kr/articles/1176467",
     "date": "2026.11.21"
-  },
-  {
-    "title": "SK하이닉스, '키옥시아 CB' 주식 전환…간접 최대주주 된다",
-    "summary": "SK하이닉스가 키옥시아 전환사채(CB)를 주식으로 전환하고, 미국 사모펀드 베인캐피털이 보유한 SPC2 보통주를 추가 취득하여 키옥시아에 대한 간접 영향력을 확대하는 전략적 딜이다.",
-    "company": "키옥시아",
-    "acquirer": "SK하이닉스",
-    "type": "strategic",
-    "tags": [
-      "strategic"
-    ],
-    "ev": null,
-    "deal_stage": "완료",
-    "url": "https://www.nocutnews.co.kr/news/6610480?utm_source=naver&utm_medium=article&utm_campaign=20261121000218",
-    "date": "2026.11.21"
-  },
-  {
-    "title": "뉴욕증시 개장 전 특징주...앤스로픽 상장 이틀째 급락·인튜이트 10%↓",
-    "summary": "사모펀드 운용사 TPG가 금융기술 기업 빌홀딩스를 인수하기로 발표했다.",
-    "company": "빌홀딩스",
-    "acquirer": "TPG",
-    "type": "acq",
-    "tags": [
-      "acq"
-    ],
-    "ev": null,
-    "deal_stage": "계약",
-    "url": "https://www.newspim.com/news/view/20261120001221",
-    "date": "2026.11.20"
-  },
-  {
-    "title": "SK하이닉스, 일본 키옥시아 지분 14.1% 확보 결정…8년 투자 결실",
-    "summary": "SK하이닉스가 일본 키옥시아에 대한 기존 전환사채를 주식으로 전환하여 14.1%의 지분을 확보하기로 결정한 전략적 투자 완료 거래입니다.",
-    "company": "키옥시아",
-    "acquirer": "SK하이닉스",
-    "type": "strategic",
-    "tags": [
-      "strategic"
-    ],
-    "ev": null,
-    "deal_stage": "완료",
-    "url": "https://www.jemin.com/news/articleView.html?idxno=847916",
-    "date": "2026.11.20"
-  },
-  {
-    "title": "[인사] 이준희 삼성SDS 대표 유임…AI·로봇 확장 이어간다",
-    "summary": "삼성SDS가 KKR을 대상으로 약 1조2000억원 규모의 전환사채를 발행하여 AI 인프라 투자 및 인수합병 재원을 마련하는 딜이다.",
-    "company": "삼성SDS",
-    "acquirer": "KKR",
-    "type": "acq",
-    "tags": [
-      "acq"
-    ],
-    "ev": "1.2조원",
-    "deal_stage": "계약",
-    "url": "https://www.topdaily.kr/articles/113041",
-    "date": "2026.11.20"
-  },
-  {
-    "title": "[속보]SK하이닉스, 키옥시아 간접 최대주주 된다",
-    "summary": "SK하이닉스가 미국 사모펀드 베인캐피털이 보유한 SPC2 주식 추가 취득 및 펀드 출자, 전환사채 인수를 통해 키옥시아의 간접 최대주주가 되는 전략적 M&A 딜.",
-    "company": "키옥시아",
-    "acquirer": "SK하이닉스",
-    "type": "strategic",
-    "tags": [
-      "strategic"
-    ],
-    "ev": "3951억엔 (약 3.3조원)",
-    "deal_stage": "계약",
-    "url": "https://magazine.hankyung.com/business/article/202611200582b",
-    "date": "2026.11.20"
-  },
-  {
-    "title": "SK하이닉스, 키오시아 전환사채 주식 전환…지분 14.1% 보유",
-    "summary": "SK하이닉스가 키오시아 인수를 위해 설립된 특수목적법인(SPC)이 발행한 전환사채를 보통주로 전환하여 키오시아 지분 14.1%를 취득하는 거래.",
-    "company": "키오시아",
-    "acquirer": "SK하이닉스",
-    "type": "strategic",
-    "tags": [
-      "strategic"
-    ],
-    "ev": null,
-    "deal_stage": "완료",
-    "url": "https://www.hani.co.kr/arti/economy/marketing/1288382.html",
-    "date": "2026.11.20"
-  },
-  {
-    "title": "SK하이닉스, 키옥시아 투자 CB 주식 전환…간접 지분 14.1% 확보(종합)",
-    "summary": "SK하이닉스가 과거 키옥시아 지분 인수를 위해 투자한 특수목적법인(SPC)의 전환사채(CB)를 주식으로 전환하고, 미국 사모펀드 베인캐피탈의 SPC2 보통주를 추가 취득하여 키옥시아에 대한 간접 지분 14.1%를 확보하는 전략적 거래.",
-    "company": "키옥시아",
-    "acquirer": "SK하이닉스",
-    "type": "strategic",
-    "tags": [
-      "strategic"
-    ],
-    "ev": null,
-    "deal_stage": "완료",
-    "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4445796",
-    "date": "2026.11.20"
-  },
-  {
-    "title": "SK하이닉스, 1조3000억원 규모 키옥시아 투자 CB 주식 전환… 12월 취득 ...",
-    "summary": "SK하이닉스가 2018년 베인캐피털 주도 컨소시엄을 통해 투자했던 키옥시아 CB를 1조2788억원 규모의 주식으로 전환 취득하는 딜이다.",
-    "company": "키옥시아",
-    "acquirer": "SK하이닉스",
-    "type": "acq",
-    "tags": [
-      "acq"
-    ],
-    "ev": "1.3조원",
-    "deal_stage": "완료",
-    "url": "https://biz.chosun.com/it-science/ict/2026/11/20/Y5JBWXWV4RCG5CGE55JJAT33OU/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-    "date": "2026.11.20"
-  },
-  {
-    "title": "SK하이닉스, 일본 키옥시아 전환사채 주식 전환…지분율 14.1%로",
-    "summary": "SK하이닉스가 일본 키옥시아의 전환사채를 주식으로 전환하고, 미국 사모펀드 베인캐피털이 보유한 SPC2 보통주 1,001주를 약 8억 4천만 원에 추가 취득하며 키옥시아 지분율을 14.1%로 확대한 전략적 투자 및 부분 엑싯 딜이다.",
-    "company": "키옥시아",
-    "acquirer": "SK하이닉스",
-    "type": "strategic",
-    "tags": [
-      "strategic",
-      "exit"
-    ],
-    "ev": "8.4억원",
-    "deal_stage": "완료",
-    "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8718541&ref=A",
-    "date": "2026.11.20"
-  },
-  {
-    "title": "SK하이닉스, 日 키옥시아 전환사채 주식 전환···간접적 최대주주 등극",
-    "summary": "SK하이닉스가 일본 키옥시아 관련 전환사채(CB)를 주식으로 전환하고, 베인캐피털이 보유한 SPC 지분을 추가 취득하여 키옥시아의 간접적 최대주주로 등극하는 전략적 M&A 딜.",
-    "company": "키옥시아",
-    "acquirer": "SK하이닉스",
-    "type": "strategic",
-    "tags": [
-      "strategic"
-    ],
-    "ev": "약 1.1조원",
-    "deal_stage": "완료",
-    "url": "https://www.seoulfn.com/news/articleView.html?idxno=643519",
-    "date": "2026.11.20"
   }
 ]
