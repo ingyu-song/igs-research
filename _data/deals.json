@@ -1,5 +1,19 @@
 [
   {
+    "title": "3년간 40% 환원 한다더니…롯데렌탈, 상폐로 밸류업 소멸",
+    "summary": "글로벌 사모펀드(PEF) 운용사 텍사스퍼시픽그룹(TPG)의 특수목적법인 렉시콘코리아홀드코가 롯데그룹이 보유한 롯데렌탈 지분 61.17%를 1조3105억원에 인수하고 공개매수를 통한 상장폐지를 추진하는 거래.",
+    "company": "롯데렌탈",
+    "acquirer": "텍사스퍼시픽그룹(TPG)",
+    "type": "acq",
+    "tags": [
+      "acq"
+    ],
+    "ev": "1조3105억원",
+    "deal_stage": "완료",
+    "url": "https://dealsite.co.kr/articles/173867",
+    "date": "2026.12.03"
+  },
+  {
     "title": "유진투자증권, 다올투자증권 3002억에 인수…'자기자본 2조' 증권사 탄생...",
     "summary": "유진그룹의 유진투자증권이 다올투자증권을 3002억 원에 인수하는 전략적 M&A 거래가 진행 중이며, 이는 유진그룹의 금융 계열사 확장을 위한 것이다.",
     "company": "다올투자증권",
@@ -1384,20 +1398,6 @@
     "ev": null,
     "deal_stage": "완료",
     "url": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=435772",
-    "date": "2026.11.21"
-  },
-  {
-    "title": "이를 어쩌나... 홈플러스에서 전해진 ‘불안한 소식’",
-    "summary": "사모펀드 MBK파트너스가 보유한 홈플러스의 매각 추진이 난항을 겪으며 제자리걸음 중이다.",
-    "company": "홈플러스",
-    "acquirer": "MBK파트너스",
-    "type": "exit",
-    "tags": [
-      "exit"
-    ],
-    "ev": null,
-    "deal_stage": "협상",
-    "url": "https://www.wikitree.co.kr/articles/1176467",
     "date": "2026.11.21"
   }
 ]
