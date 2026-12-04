@@ -1,5 +1,271 @@
 [
   {
+    "title": "[Invest]소시어스PE·웰투시인베, 엠앤씨솔루션 매각 재시동…대기업·대...",
+    "summary": "소시어스PE와 웰투시인베스트먼트 컨소시엄이 포트폴리오 회사인 엠앤씨솔루션의 경영권 매각을 다시 추진하며 잠재 원매자들과 접촉하고 있다.",
+    "company": "엠앤씨솔루션",
+    "acquirer": "소시어스PE·웰투시인베스트먼트 컨소시엄",
+    "type": "exit",
+    "tags": [
+      "exit"
+    ],
+    "ev": null,
+    "deal_stage": "협상",
+    "url": "https://www.investchosun.com/site/data/html_dir/2026/12/04/2026120480067.html",
+    "date": "2026.12.04"
+  },
+  {
+    "title": "[단독] 8번째 매각 나선 KDB생명, 기업은행과 인수 단독협상",
+    "summary": "산업은행이 KDB생명 매각을 위해 IBK기업은행과 단독 협상을 진행 중인 M&A 딜 기사이다.",
+    "company": "KDB생명보험",
+    "acquirer": "IBK기업은행",
+    "type": "strategic",
+    "tags": [
+      "strategic"
+    ],
+    "ev": null,
+    "deal_stage": "협상",
+    "url": "https://www.mk.co.kr/article/12226001",
+    "date": "2026.12.04"
+  },
+  {
+    "title": "[미르의 머니무브]AI 전력 잡으려는 월가…아폴로·캐나다연금, 발전사...",
+    "summary": "미국 사모펀드 아폴로글로벌관리와 캐나다연금투자위원회가 공동으로 발전회사 캐피털파워 인수를 추진하고 있다.",
+    "company": "Capital Power Corporation",
+    "acquirer": "아폴로글로벌관리·캐나다연금투자위원회",
+    "type": "acq",
+    "tags": [
+      "acq"
+    ],
+    "ev": null,
+    "deal_stage": "협상",
+    "url": "https://www.mediapen.com/news/view/1142359",
+    "date": "2026.12.04"
+  },
+  {
+    "title": "키스톤PE, 아시아경제 최대주주 도약…지분 42% 돌파",
+    "summary": "사모펀드 운용사 키스톤프라이빗에쿼티(PE)가 아시아경제의 최대주주 올인이룸이 보유한 지분 전량을 인수하는 계약을 체결하고 자사주 소각 등에 힘입어 지분율 42%를 돌파하며 최대주주로 도약했다.",
+    "company": "아시아경제",
+    "acquirer": "키스톤프라이빗에쿼티",
+    "type": "acq",
+    "tags": [
+      "acq"
+    ],
+    "ev": "271억6500만원",
+    "deal_stage": "계약",
+    "url": "https://www.newstopkorea.com/ko-kr/articles/49511",
+    "date": "2026.12.04"
+  },
+  {
+    "title": "[단독] SK, 11번가 완전자회사 편입 1년 만에 재매각 추진",
+    "summary": "SK플래닛이 11번가의 경영권 매각을 위해 국내외 주요 PEF 운용사와 전략적투자자(SI)를 상대로 인수의향을 타진하며 재매각을 추진하고 있다.",
+    "company": "십일번가",
+    "acquirer": "SK플래닛",
+    "type": "exit",
+    "tags": [
+      "exit"
+    ],
+    "ev": null,
+    "deal_stage": "협상",
+    "url": "https://www.hankyung.com/article/202612037364r",
+    "date": "2026.12.03"
+  },
+  {
+    "title": "[단독] SK플래닛, 11번가 매각 재추진",
+    "summary": "11번가 최대주주인 SK플래닛이 국내외 사모펀드(PEF) 및 전략적투자자(SI)들을 대상으로 11번가 매각을 재추진하고 있다.",
+    "company": "십일번가",
+    "acquirer": "SK플래닛",
+    "type": "exit",
+    "tags": [
+      "exit"
+    ],
+    "ev": null,
+    "deal_stage": "협상",
+    "url": "https://www.hankyung.com/article/2026120381831",
+    "date": "2026.12.03"
+  },
+  {
+    "title": "MBK, S펜 기술 공급사 와콤 1조 1,600억 원에 인수…삼성은 6.3% 재투자",
+    "summary": "MBK파트너스가 일본 디지털 펜 기술 기업 와콤을 1조 1,600억 원 규모로 인수하며, 삼성전자가 6.3% 재투자한다.",
+    "company": "와콤",
+    "acquirer": "MBK파트너스",
+    "type": "acq",
+    "tags": [
+      "acq"
+    ],
+    "ev": "1조 1,600억 원",
+    "deal_stage": "계약",
+    "url": "https://www.wikitree.co.kr/articles/1177105",
+    "date": "2026.11.23"
+  },
+  {
+    "title": "일본 정부, MBK 6호 펀드에 제동…고려아연 공개매수에도 동원됐나",
+    "summary": "사모펀드 MBK파트너스가 일본 공작기계 업체 마키노후라이스제작소(마키노밀링머신) 인수를 추진하는 과정에서 일본 정부의 제동에 부딪힌 사건을 다룬 기사다.",
+    "company": "마키노후라이스제작소",
+    "acquirer": "MBK파트너스",
+    "type": "acq",
+    "tags": [
+      "acq"
+    ],
+    "ev": null,
+    "deal_stage": "협상",
+    "url": "https://www.sidae.com/article/2026051010531770985",
+    "date": "2026.05.10"
+  },
+  {
+    "title": "한앤컴퍼니, 라한호텔 쪼개 판다…인수 10년 차 엑시트 본격화",
+    "summary": "사모펀드(PEF) 운용사인 한앤컴퍼니가 포트폴리오 회사인 라한호텔의 사업 부문을 분할하여 매각(엑시트)을 본격 추진한다.",
+    "company": "라한호텔",
+    "acquirer": "한앤컴퍼니",
+    "type": "exit",
+    "tags": [
+      "exit"
+    ],
+    "ev": null,
+    "deal_stage": "협상",
+    "url": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628985",
+    "date": "2026.12.02"
+  },
+  {
+    "title": "[단독] 한앤코, 라한호텔 분리매각 추진…목포·울산·포항 매물로",
+    "summary": "사모펀드 운용사 한앤컴퍼니가 포트폴리오 회사인 라한호텔의 개별 호텔(목포·울산·포항 등) 분리 매각을 통한 투자금 회수(엑시트)를 추진하고 있다.",
+    "company": "라한호텔",
+    "acquirer": "한앤컴퍼니",
+    "type": "exit",
+    "tags": [
+      "exit"
+    ],
+    "ev": null,
+    "deal_stage": "협상",
+    "url": "https://www.etoday.co.kr/news/view/2655690",
+    "date": "2026.12.02"
+  },
+  {
+    "title": "[이슈체크] 포항 최대 호텔 '라한호텔 포항' 매물로…8년 만에 새 주인 ...",
+    "summary": "사모펀드 운용사 한앤컴퍼니가 포항 최대 호텔인 '라한호텔 포항'의 매각을 추진하며 8년 만에 새 주인을 찾고 있다.",
+    "company": "라한호텔 포항",
+    "acquirer": "한앤컴퍼니",
+    "type": "exit",
+    "tags": [
+      "exit"
+    ],
+    "ev": null,
+    "deal_stage": "협상",
+    "url": "https://www.idaegu.com/news/articleView.html?idxno=667264",
+    "date": "2026.11.25"
+  },
+  {
+    "title": "[더벨]LG이노텍, 1200억 투자 '평택 전장공장' 8년만 매각",
+    "summary": "LG이노텍이 1200억원을 투자해 건립한 평택 전장공장을 매각했으며, 해당 생산시설은 반도체 부품업체로 인수될 예정이다.",
+    "company": "엘지이노텍",
+    "acquirer": "LG이노텍",
+    "type": "strategic",
+    "tags": [
+      "strategic"
+    ],
+    "ev": "1200억원",
+    "deal_stage": "완료",
+    "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202611231016102440104965",
+    "date": "2026.11.25"
+  },
+  {
+    "title": "[M&A 캘린더] [11월 30일~12월 4일] 이음PE, 5000억 규모 디앤티 인수 마...",
+    "summary": "이음프라이빗에쿼티(PE)가 의료용 디스플레이 제조사 디앤티를 5000억 원 규모로 인수하는 거래의 종결을 앞두고 있다.",
+    "company": "디앤티",
+    "acquirer": "이음프라이빗에쿼티",
+    "type": "acq",
+    "tags": [
+      "acq"
+    ],
+    "ev": "5000억원",
+    "deal_stage": "완료",
+    "url": "https://dealsite.co.kr/articles/173725",
+    "date": "2026.11.30"
+  },
+  {
+    "title": "IMM PE, 코오롱인더 소재 사업 2500억원에 품는다… 내달 초 SPA 체결",
+    "summary": "IMM PE가 코오롱인더스트리의 디스플레이 코팅액 및 반도체 패키지 소재 사업을 2500억원에 인수하기로 하고 내달 초 주식매매계약(SPA) 체결을 앞두고 있다.",
+    "company": "코오롱인더스트리",
+    "acquirer": "IMM PE",
+    "type": "acq",
+    "tags": [
+      "acq"
+    ],
+    "ev": "2500억원",
+    "deal_stage": "협상",
+    "url": "https://biz.chosun.com/stock/market_trend/2026/11/27/DSKWO4UVIBFGFEPNY7IJK7RS4E/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+    "date": "2026.11.27"
+  },
+  {
+    "title": "[Biz뷰] 연내 새주인 찾기 '올인'…BKR, 몸값 키우기 대작전",
+    "summary": "어피니티에쿼티파트너스가 포트폴리오 회사인 BKR 지분 100% 매각을 추진하며 연내 새 주인 찾기에 나섰다.",
+    "company": "비케이알",
+    "acquirer": "어피니티에쿼티파트너스",
+    "type": "exit",
+    "tags": [
+      "exit"
+    ],
+    "ev": null,
+    "deal_stage": "협상",
+    "url": "https://theviewers.co.kr/View.aspx?No=4327397",
+    "date": "2026.11.24"
+  },
+  {
+    "title": "지투지바이오, 490억 M&A 승부수…2000억대 유동성이 뒷받침",
+    "summary": "지투지바이오가 약 490억원 규모의 메타바이오메드 경영권 인수를 추진하며 전략적 M&A에 나섰다.",
+    "company": "메타바이오메드",
+    "acquirer": "지투지바이오",
+    "type": "strategic",
+    "tags": [
+      "strategic"
+    ],
+    "ev": "490억원",
+    "deal_stage": "협상",
+    "url": "https://www.medicopharma.co.kr/news/articleView.html?idxno=70791",
+    "date": "2026.12.04"
+  },
+  {
+    "title": "브라질 파트리아, 유나이티드헬스 칠레·콜롬비아 사업 인수 완료",
+    "summary": "브라질 사모펀드(PE) 파트리아가 유나이티드헬스의 칠레 및 콜롬비아 사업 인수를 완료했다. 이는 파트리아 설립 이후 최대 규모의 헬스케어 투디이자 사모투자 거래이다.",
+    "company": "유나이티드헬스 칠레·콜롬비아 사업부",
+    "acquirer": "파트리아",
+    "type": "acq",
+    "tags": [
+      "acq"
+    ],
+    "ev": null,
+    "deal_stage": "완료",
+    "url": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629294",
+    "date": "2026.12.03"
+  },
+  {
+    "title": "DL케미칼, '세계 최대 생산거점' 갖춘 카리플렉스 매각 추진",
+    "summary": "DL케미칼이 글랜우드프라이빗에쿼티(PE)에 자회사 카리플렉스 매각을 추진하기 위해 구속력 있는 양해각서(Binding MOU)를 체결했다.",
+    "company": "카리플렉스",
+    "acquirer": "글랜우드프라이빗에쿼티",
+    "type": "exit",
+    "tags": [
+      "exit"
+    ],
+    "ev": null,
+    "deal_stage": "협상",
+    "url": "https://www.fortunekorea.co.kr/news/articleView.html?idxno=54979",
+    "date": "2026.12.03"
+  },
+  {
+    "title": "유진투자증권, 다올 인수 추진…신평사 “자본 열위 보완할 현실적 대안...",
+    "summary": "유진투자증권이 다올투자증권 인수를 추진하며, 신평사들은 이를 자본 열위를 보완할 현실적 대안으로 평가하면서도 단기적 재무부담 확대를 전망했다.",
+    "company": "다올투자증권",
+    "acquirer": "유진투자증권",
+    "type": "strategic",
+    "tags": [
+      "strategic"
+    ],
+    "ev": null,
+    "deal_stage": "협상",
+    "url": "https://www.news2day.co.kr/article/20261203500216",
+    "date": "2026.12.03"
+  },
+  {
     "title": "3년간 40% 환원 한다더니…롯데렌탈, 상폐로 밸류업 소멸",
     "summary": "글로벌 사모펀드(PEF) 운용사 텍사스퍼시픽그룹(TPG)의 특수목적법인 렉시콘코리아홀드코가 롯데그룹이 보유한 롯데렌탈 지분 61.17%를 1조3105억원에 인수하고 공개매수를 통한 상장폐지를 추진하는 거래.",
     "company": "롯데렌탈",
@@ -1133,271 +1399,5 @@
     "deal_stage": "협상",
     "url": "https://www.ebn.co.kr/news/articleView.html?idxno=1732666",
     "date": "2026.11.23"
-  },
-  {
-    "title": "티맵모빌리티, 장부가 475억 공항리무진 매각…AI·데이터로 체질 개선",
-    "summary": "티맵모빌리티가 AI·데이터 사업 강화를 위해 모빌리티 자회사인 서울공항리무진 매각을 추진하는 전략적 M&A 딜이다.",
-    "company": "서울공항리무진",
-    "acquirer": "티맵모빌리티",
-    "type": "strategic",
-    "tags": [
-      "strategic"
-    ],
-    "ev": null,
-    "deal_stage": "추진",
-    "url": "https://www.bloter.net/news/articleView.html?idxno=679291",
-    "date": "2026.11.23"
-  },
-  {
-    "title": "엔비디아(NVDA), 2008년 이후 최악의 일주일...장기 악재 우려 확산",
-    "summary": "사모펀드 GTCR이 글로벌페이먼츠(Global Payments)를 약 500억 달러 규모로 인수하는 것을 검토 중이다.",
-    "company": "글로벌페이먼츠",
-    "acquirer": "GTCR",
-    "type": "acq",
-    "tags": [
-      "acq"
-    ],
-    "ev": "500억 달러",
-    "deal_stage": "소문",
-    "url": "http://coinreaders.com/272568",
-    "date": "2026.11.23"
-  },
-  {
-    "title": "GS건설, 대형사 유일한 실적 후퇴-투자자 충돌....허윤홍 대표 책임론 부...",
-    "summary": "제네시스PE는 GS건설 지분전량 인수를 통한 경영정상화 방안을 검토 중이며, 기존 주주간 계약을 두고 GS건설 측과 투자자 간 충돌이 발생했다.",
-    "company": "GS건설",
-    "acquirer": "제네시스PE",
-    "type": "acq",
-    "tags": [
-      "acq"
-    ],
-    "ev": null,
-    "deal_stage": "소문",
-    "url": "http://www.newsfc.co.kr/news/articleView.html?idxno=82661",
-    "date": "2026.11.23"
-  },
-  {
-    "title": "“카모 상장 약속 지켜라”… TPG, 카카오 상대 1.5조 국제중재",
-    "summary": "카카오모빌리티 2대 주주인 PEF TPG가 모회사 카카오를 상대로 상장 협조 의무 불이행에 대한 1.5조 규모의 국제중재를 제기하며 카카오모빌리티 지분 엑싯을 추진하고 있다.",
-    "company": "카카오모빌리티",
-    "acquirer": "TPG",
-    "type": "exit",
-    "tags": [
-      "exit"
-    ],
-    "ev": "1.5조원",
-    "deal_stage": "협상",
-    "url": "https://biz.chosun.com/stock/stock_general/2026/11/23/UEWC5Q4NK5BXHE2UCZLYYUZXIQ/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-    "date": "2026.11.23"
-  },
-  {
-    "title": "MBK, 日 바이아웃 10년의 저력… 와콤까지 품고 '투자·회수 전략' 잰걸...",
-    "summary": "MBK파트너스가 일본 와콤 인수를 위한 구체적인 제안을 통해 새로운 바이아웃 딜을 추진 중이다.",
-    "company": "와콤",
-    "acquirer": "MBK파트너스",
-    "type": "acq",
-    "tags": [
-      "acq"
-    ],
-    "ev": null,
-    "deal_stage": "협상",
-    "url": "https://www.fnnews.com/news/202611230847517815",
-    "date": "2026.11.23"
-  },
-  {
-    "title": "영업익 4.5배 키운 IMM…현대LNG해운 '12년 밸류업' 마침표 [fn마켓워치]",
-    "summary": "IMM 컨소시엄이 2014년에 인수한 현대LNG해운을 글로벌 전략적투자자(SI)에게 매각하며 장기간의 밸류업을 마무리하고 엑싯을 완료했다.",
-    "company": "현대LNG해운",
-    "acquirer": "IMM 컨소시엄",
-    "type": "exit",
-    "tags": [
-      "exit"
-    ],
-    "ev": null,
-    "deal_stage": "완료",
-    "url": "https://www.fnnews.com/news/202611221542112681",
-    "date": "2026.11.22"
-  },
-  {
-    "title": "MBK, 와콤 1조원대 인수… 삼성전자·하이딥 주가 움직임 '촉각'",
-    "summary": "국내 사모펀드 MBK파트너스가 삼성전자의 S펜 핵심 기술을 공급하는 일본 디지털 펜 제조사 와콤을 1조원대에 인수하는 거래를 추진한다.",
-    "company": "와콤",
-    "acquirer": "MBK파트너스",
-    "type": "acq",
-    "tags": [
-      "acq"
-    ],
-    "ev": "1조원",
-    "deal_stage": "협상",
-    "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=506627",
-    "date": "2026.11.21"
-  },
-  {
-    "title": "MBK, '갤럭시 S펜' 기술 보유한 日 와콤 1조원대 인수 추진",
-    "summary": "MBK파트너스가 삼성전자 S펜 핵심 기술을 공급하는 일본 와콤을 1조원대에 인수 추진하는 PE/사모펀드의 기업 인수 딜.",
-    "company": "와콤",
-    "acquirer": "MBK파트너스",
-    "type": "acq",
-    "tags": [
-      "acq"
-    ],
-    "ev": "1조원대",
-    "deal_stage": "협상",
-    "url": "http://www.inews24.com/view/2028897",
-    "date": "2026.11.21"
-  },
-  {
-    "title": "MBK파트너스, 日 와콤 1조원대 인수 추진",
-    "summary": "사모펀드 MBK파트너스가 일본 와콤을 1조원대에 인수하는 PEF의 기업 인수 거래.",
-    "company": "와콤",
-    "acquirer": "MBK파트너스",
-    "type": "acq",
-    "tags": [
-      "acq"
-    ],
-    "ev": "1조원",
-    "deal_stage": "협상",
-    "url": "https://biz.chosun.com/international/international_economy/2026/11/21/OCKCI5T4NNCQRC3V7GN7YM6CGI/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-    "date": "2026.11.21"
-  },
-  {
-    "title": "갤럭시 S펜 기술 가진 日기업이 어디길래…MBK, 1조 원대 인수 추진",
-    "summary": "MBK파트너스가 일본 디지털 펜 제조업체 와콤을 1조 원대에 인수하는 방안을 추진하며, 삼성전자도 인수회사에 재출자하는 방식으로 참여하는 PE 바이아웃 딜.",
-    "company": "와콤",
-    "acquirer": "MBK파트너스",
-    "type": "acq",
-    "tags": [
-      "acq"
-    ],
-    "ev": "1조 원대",
-    "deal_stage": "협상",
-    "url": "https://www.sedaily.com/article/20117248?ref=naver",
-    "date": "2026.11.21"
-  },
-  {
-    "title": "MBK, 삼성전자 갤럭시 시리즈 S펜 공급 日 와콤 1조1600억에 인수 추진",
-    "summary": "사모펀드 MBK파트너스가 일본 디지털 펜 제조사 와콤을 1조1600억원에 공개매수로 인수 추진하는 PE의 기업 인수 딜이며, 삼성전자가 소수 지분으로 재출자할 예정이다.",
-    "company": "와콤",
-    "acquirer": "MBK파트너스",
-    "type": "acq",
-    "tags": [
-      "acq"
-    ],
-    "ev": "1조1600억원",
-    "deal_stage": "협상",
-    "url": "https://www.dt.co.kr/article/12096417?ref=naver",
-    "date": "2026.11.21"
-  },
-  {
-    "title": "MBK, 日 디지털 펜 강자 와콤 1조1600억원에 인수 추진",
-    "summary": "MBK파트너스가 일본 디지털 펜 제조업체 와콤을 약 1조1600억원에 인수 추진하는 PE의 기업 인수 딜.",
-    "company": "Wacom",
-    "acquirer": "MBK파트너스",
-    "type": "acq",
-    "tags": [
-      "acq"
-    ],
-    "ev": "1조1600억원",
-    "deal_stage": "협상",
-    "url": "https://biz.heraldcorp.com/article/10944723?ref=naver",
-    "date": "2026.11.21"
-  },
-  {
-    "title": "대주주 지분 많으면 퇴출 대상, 적으면 먹잇감…‘시장 정상화’ 빛과 ...",
-    "summary": "사모펀드 MBK파트너스와 영풍이 고려아연의 경영권 확보를 위해 주식 공개매수를 추진 중인 적대적 M&A 딜.",
-    "company": "고려아연",
-    "acquirer": "MBK파트너스, 영풍",
-    "type": "strategic",
-    "tags": [
-      "strategic"
-    ],
-    "ev": null,
-    "deal_stage": "협상",
-    "url": "https://economist.co.kr/article/view/ecn202611160045",
-    "date": "2026.11.21"
-  },
-  {
-    "title": "투자유치냐 매각이냐…‘찹쌀떡’ 한정선, 런베뮤와 닮은꼴",
-    "summary": "복수의 사모펀드들이 런던베이글뮤지엄의 경영권 인수를 위해 약 3000억원 규모의 기업가치로 협상을 진행 중이다.",
-    "company": "런던베이글뮤지엄",
-    "acquirer": "사모펀드들",
-    "type": "acq",
-    "tags": [
-      "acq"
-    ],
-    "ev": "3000억원",
-    "deal_stage": "협상",
-    "url": "https://www.edaily.co.kr/News/Read?newsId=01767926645648016&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-    "date": "2026.11.21"
-  },
-  {
-    "title": "SK하이닉스, 키옥시아 최대주주로 부상…8년 만의 대규모 전환 주목",
-    "summary": "SK하이닉스가 미국의 사모펀드 베인캐피털이 보유한 SPC2 보통주를 추가 취득하고 기존 전환사채를 전환하여 키옥시아의 최대주주로 부상하는 전략적 투자 딜.",
-    "company": "키옥시아",
-    "acquirer": "SK하이닉스",
-    "type": "strategic",
-    "tags": [
-      "strategic"
-    ],
-    "ev": "1조827억 원",
-    "deal_stage": "완료",
-    "url": "https://www.gokorea.kr/news/articleView.html?idxno=886709",
-    "date": "2026.11.21"
-  },
-  {
-    "title": "삼부토건 새 주인 배후에 배상윤 KH그룹?…상폐 위기에 최대주주 또 바...",
-    "summary": "삼부토건은 상장적격성 실질심사 개선계획의 일환으로 기존 인수자였던 사모투자펀드(PEF)를 해산하고, 배상윤 KH그룹이 배후로 지목되는 새로운 전략적 투자자(SI)를 유치하는 딜을 추진하고 있다.",
-    "company": "삼부토건",
-    "acquirer": "KH그룹",
-    "type": "strategic",
-    "tags": [
-      "strategic"
-    ],
-    "ev": null,
-    "deal_stage": "협상",
-    "url": "https://www.thepublic.kr/news/articleView.html?idxno=327721",
-    "date": "2026.11.21"
-  },
-  {
-    "title": "헤어지지 못한 CGV와 사모펀드…불편한 빚잔치[위클리IB]",
-    "summary": "MBK파트너스와 미래에셋증권 컨소시엄이 CJ CGV 해외 영화관 사업 투자 관련 대출금 상환 불발에 따라 1061억원을 추가 대여하기로 결정했다.",
-    "company": "CJ CGV",
-    "acquirer": "MBK파트너스",
-    "type": "lbo",
-    "tags": [
-      "lbo"
-    ],
-    "ev": "1061억원",
-    "deal_stage": "완료",
-    "url": "https://www.edaily.co.kr/News/Read?newsId=01702326645648016&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-    "date": "2026.11.21"
-  },
-  {
-    "title": "[美증시 특징주] 핀테크 글로벌페이먼츠 10% 급등…사모펀드 인수추진설...",
-    "summary": "미국 핀테크 업체 글로벌 페이먼츠가 대형 사모펀드의 인수 추진설이 나오면서 주가가 급등했다.",
-    "company": "글로벌 페이먼츠",
-    "acquirer": "대형 사모펀드",
-    "type": "acq",
-    "tags": [
-      "acq"
-    ],
-    "ev": null,
-    "deal_stage": "소문",
-    "url": "https://www.mediapen.com/news/view/1138972",
-    "date": "2026.11.21"
-  },
-  {
-    "title": "SK하이닉스, 키옥시아 CB 보통주 전환…간접 최대주주 올라",
-    "summary": "SK하이닉스는 키옥시아 전환사채(CB)를 보통주로 전환하고, 미국 사모펀드 베인캐피털이 보유한 SPC2 보통주를 추가 매입하며 간접 최대주주에 올랐다. 동시에 SK하이닉스는 SPC1을 통해 보유하던 펀드 지분을 전량 매각하며 투자금을 회수했다.",
-    "company": "키옥시아 주식회사",
-    "acquirer": "SK하이닉스",
-    "type": "strategic",
-    "tags": [
-      "strategic"
-    ],
-    "ev": null,
-    "deal_stage": "완료",
-    "url": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=435772",
-    "date": "2026.11.21"
   }
 ]
