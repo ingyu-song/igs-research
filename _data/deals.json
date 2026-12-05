@@ -1,5 +1,117 @@
 [
   {
+    "title": "초콜릿 왕국 허쉬, 3.6조 원 규모 베팅해 단백질 바 기업 '빌트' 품었다",
+    "summary": "미국 초콜릿 기업 허쉬가 단백질 바 제조사인 빌트를 약 3조 6000억 원 규모로 인수하는 전략적 M&A를 성사시켰다.",
+    "company": "빌트",
+    "acquirer": "허쉬",
+    "type": "strategic",
+    "tags": [
+      "strategic"
+    ],
+    "ev": "3.6조 원",
+    "deal_stage": "완료",
+    "url": "https://www.g-enews.com/view.php?ud=202612051722498327fda4f5ab74_1",
+    "date": "2026.12.05"
+  },
+  {
+    "title": "전기차 충전업계, 대기업·대형 자본으로 재편 가속…초고속 인프라 등...",
+    "summary": "LG유플러스가 카카오모빌리티가 보유한 LG유플러스볼트업 지분 전량을 510억원에 인수하며 단독 경영 체제로 전환했다.",
+    "company": "엘지유플러스볼트업",
+    "acquirer": "LG유플러스",
+    "type": "strategic",
+    "tags": [
+      "strategic"
+    ],
+    "ev": "510억원",
+    "deal_stage": "완료",
+    "url": "https://www.etnews.com/20261205000100",
+    "date": "2026.12.05"
+  },
+  {
+    "title": "삼성, AI 데이터센터 '냉각' 승부수…모덱서스 인수 막바지",
+    "summary": "삼성전자가 AI 데이터센터 액체냉각 기술 확보를 위해 글로벌 데이터센터 냉각 기업인 모덱서스 인수를 목전에 두고 있다.",
+    "company": "모덱서스",
+    "acquirer": "삼성전자",
+    "type": "strategic",
+    "tags": [
+      "strategic"
+    ],
+    "ev": null,
+    "deal_stage": "협상",
+    "url": "https://www.edaily.co.kr/News/Read?newsId=01692486645675568&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+    "date": "2026.12.05"
+  },
+  {
+    "title": "테일러메이드 주인 이달 중순 가려진다…F&F, 우선매수권 검토 착수",
+    "summary": "센트로이드가 보유한 골프용품사 테일러메이드 매각을 앞두고, F&F가 우선매수권 행사를 검토하며 인수 주체가 결정될 예정인 딜이다.",
+    "company": "테일러메이드골프",
+    "acquirer": "센트로이드인베스트먼트파트너스",
+    "type": "exit",
+    "tags": [
+      "exit"
+    ],
+    "ev": "약 17억달러 이상",
+    "deal_stage": "협상",
+    "url": "https://www.newspim.com/news/view/20261204001178",
+    "date": "2026.12.05"
+  },
+  {
+    "title": "F&F, 테일러메이드 인수할까...우선 매수권 행사하려면 약 3조8천억 필요",
+    "summary": "F&F가 센트로이드인베스트먼트파트너스가 보유한 테일러메이드의 지분 인수를 위한 우선매수권 행사 여부를 검토 중인 거래 건.",
+    "company": "테일러메이드",
+    "acquirer": "F&F",
+    "type": "strategic",
+    "tags": [
+      "strategic"
+    ],
+    "ev": "3조8천억원",
+    "deal_stage": "협상",
+    "url": "https://www.livebiz.today/news/articleView.html?idxno=207283",
+    "date": "2026.12.04"
+  },
+  {
+    "title": "F&F, 테일러메이드 주식 양도 통지 수령…우선매수권 행사 검토",
+    "summary": "패션기업 F&F가 센트로이드인베스트먼트파트너스가 보유한 테일러메이드 지분 매각과 관련해 주식 양도 통지를 받고 우선매수권 행사 여부를 검토 중이다.",
+    "company": "테일러메이드골프",
+    "acquirer": "엔트라다파트너스 및 데이브 체케츠 컨소시엄",
+    "type": "strategic",
+    "tags": [
+      "strategic"
+    ],
+    "ev": "3조8000억원",
+    "deal_stage": "협상",
+    "url": "https://view.asiae.co.kr/article/2026120420151193844",
+    "date": "2026.12.04"
+  },
+  {
+    "title": "F&F, 테일러메이드 매각 통보받아…3.8조 인수 여부 주목",
+    "summary": "센트로이드인베스트먼트파트너스가 보유한 골프용품 기업 테일러메이드의 매각 절차를 통보받은 가운데, 우선매수권을 보유한 F&F의 3.8조원 규모 인수 여부가 주목받고 있다.",
+    "company": "테일러메이드골프",
+    "acquirer": "센트로이드인베스트먼트파트너스",
+    "type": "exit",
+    "tags": [
+      "exit"
+    ],
+    "ev": "3.8조원",
+    "deal_stage": "협상",
+    "url": "https://www.edaily.co.kr/News/Read?newsId=04247606645675240&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+    "date": "2026.12.04"
+  },
+  {
+    "title": "기업은행, KDB생명 인수 검토…산은 여덟 번째 매각 도전",
+    "summary": "KDB생명을 대상으로 산업은행이 매각을 재추진하는 가운데, 기업은행이 인수를 검토하고 있다.",
+    "company": "KDB생명보험",
+    "acquirer": "KDB생명보험",
+    "type": "strategic",
+    "tags": [
+      "strategic"
+    ],
+    "ev": null,
+    "deal_stage": "협상",
+    "url": "https://www.news1.kr/finance/insurance-card/6376855",
+    "date": "2026.12.04"
+  },
+  {
     "title": "[Invest]소시어스PE·웰투시인베, 엠앤씨솔루션 매각 재시동…대기업·대...",
     "summary": "소시어스PE와 웰투시인베스트먼트 컨소시엄이 포트폴리오 회사인 엠앤씨솔루션의 경영권 매각을 다시 추진하며 잠재 원매자들과 접촉하고 있다.",
     "company": "엠앤씨솔루션",
@@ -1287,117 +1399,5 @@
     "deal_stage": "협상",
     "url": "https://www.dailian.co.kr/news/view/1719084/?sc=Naver",
     "date": "2026.11.24"
-  },
-  {
-    "title": "삼부토건, 두번째 회생 종결 신청…'공공공사' 수주 재개 추진",
-    "summary": "삼부토건이 회생절차 종결을 위해 기존 인수에 활용된 사모투자펀드(PEF)를 해산(Exit)하고 새로운 전략적 투자자(SI)를 유치하는 M&A를 추진한다.",
-    "company": "삼부토건",
-    "acquirer": "전략적 투자자(SI)",
-    "type": "strategic",
-    "tags": [
-      "strategic"
-    ],
-    "ev": null,
-    "deal_stage": "협상",
-    "url": "https://www.bloter.net/news/articleView.html?idxno=679536",
-    "date": "2026.11.24"
-  },
-  {
-    "title": "[단독] 대한항공 ‘알짜’ 기내식 사업 결국 복수체제로...‘30년 계약’...",
-    "summary": "대한항공이 2020년 한앤컴퍼니에 매각했던 대한항공씨앤디서비스 지분 80%를 올해 3월 약 7766억원에 재인수하여 완전자회사로 편입하는 딜이다.",
-    "company": "대한항공씨앤디서비스",
-    "acquirer": "대한항공",
-    "type": "strategic",
-    "tags": [
-      "strategic"
-    ],
-    "ev": "7766억원",
-    "deal_stage": "완료",
-    "url": "https://www.mk.co.kr/article/12206273",
-    "date": "2026.11.12"
-  },
-  {
-    "title": "[사모펀드 열전 ①] MBK파트너스는 어떻게 20년 만에 운용자산 330억달러...",
-    "summary": "MBK파트너스가 마키노 인수전에 뛰어들었으며, 이는 사모펀드의 기업 인수(Buyout) 딜 추진을 다루는 기사입니다.",
-    "company": "마키노",
-    "acquirer": "MBK파트너스",
-    "type": "acq",
-    "tags": [
-      "acq"
-    ],
-    "ev": null,
-    "deal_stage": "소문",
-    "url": "https://www.junggi.co.kr/news/articleView.html?idxno=38605",
-    "date": "2026.11.23"
-  },
-  {
-    "title": "시총 2조→3200억 추락에 두 번째 만기 연장 추진…엠앤씨솔루션 몸값 ...",
-    "summary": "사모펀드 웰투시인베스트먼트와 소시어스프라이빗에쿼티가 엠앤씨솔루션의 경영권 지분 매각 협상을 추진 중이다.",
-    "company": "엠앤씨솔루션",
-    "acquirer": "웰투시인베스트먼트, 소시어스프라이빗에쿼티",
-    "type": "exit",
-    "tags": [
-      "exit"
-    ],
-    "ev": null,
-    "deal_stage": "협상",
-    "url": "https://www.upkoreanews.kr/news/articleView.html?idxno=101319",
-    "date": "2026.11.23"
-  },
-  {
-    "title": "엠앤씨솔루션 매각 장기화… 1조원 몸값 6000억원대로 낮아지나",
-    "summary": "사모펀드 웰투시인베스트먼트와 소시어스PE가 보유한 엠앤씨솔루션의 매각(PE Exit)이 장기화되어 새로운 인수 후보들과 협상을 진행 중이다.",
-    "company": "엠앤씨솔루션",
-    "acquirer": "웰투시인베스트먼트, 소시어스프라이빗에쿼티",
-    "type": "exit",
-    "tags": [
-      "exit"
-    ],
-    "ev": "6000억원대",
-    "deal_stage": "협상",
-    "url": "https://www.job-post.co.kr/news/articleView.html?idxno=240303",
-    "date": "2026.11.23"
-  },
-  {
-    "title": "삼성화재, 캐노피우스 인수에 내부서 2.3조 조달할듯…주주환원 파장은",
-    "summary": "삼성화재가 영국 로이즈 보험사 캐노피우스의 경영권 인수를 위해 KKR 및 한국투자공사와 함께 약 2조3000억원 규모의 자금 조달을 추진하는 전략적 M&A 딜이다.",
-    "company": "캐노피우스",
-    "acquirer": "삼성화재, KKR, 한국투자공사",
-    "type": "strategic",
-    "tags": [
-      "strategic"
-    ],
-    "ev": "2.3조원",
-    "deal_stage": "협상",
-    "url": "https://www.bloter.net/news/articleView.html?idxno=679391",
-    "date": "2026.11.23"
-  },
-  {
-    "title": "카카오, 1.5조원짜리 국제중재분쟁 휘말려....중복상장 논란 회피하려다",
-    "summary": "카카오가 카카오모빌리티 2대 주주인 PE TPG와의 지분 관련 국제중재 분쟁 해소를 위해 TPG 지분 인수 및 교체 등 딜을 협상 중이다.",
-    "company": "카카오모빌리티",
-    "acquirer": "카카오",
-    "type": "strategic",
-    "tags": [
-      "strategic"
-    ],
-    "ev": "1.5조원",
-    "deal_stage": "협상",
-    "url": "https://www.moneystorm.kr/news/articleView.html?idxno=8728",
-    "date": "2026.11.23"
-  },
-  {
-    "title": "[팔린 보험사, 안 팔린 보험사①] 롯데손보와 KDB생명 성패 가른 '자본의...",
-    "summary": "JKL파트너스가 롯데손해보험 매각(엑시트)을 위해 가격 양보까지 고려하는 등 현재 진행 중인 보험사 M&A 딜의 성패 요인을 분석하는 기사.",
-    "company": "롯데손해보험",
-    "acquirer": "JKL파트너스",
-    "type": "exit",
-    "tags": [
-      "exit"
-    ],
-    "ev": null,
-    "deal_stage": "협상",
-    "url": "https://www.ebn.co.kr/news/articleView.html?idxno=1732666",
-    "date": "2026.11.23"
   }
 ]
