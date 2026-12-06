@@ -3,91 +3,91 @@
 # =============================================================
 
 - id: semianalysis-stock-pitch-2026
-  title: SemiAnalysis x Nanyang Capital Stock Pitch Challenge 2026
+  title: "SemiAnalysis x Nanyang Capital Stock Pitch Challenge 2026"
   subtitle: "Odyssey Capital — Nitto Boseki (TYO: 3110)"
   date: 2026-10-18
   tags: [Equity Research, Semiconductors, Valuation]
-  summary: SemiAnalysis x Nanyang Capital Stock Pitch Challenge 2026 참가. Nitto Boseki(닛토보)에 대해 SELL 의견, 목표주가 ¥2,392(-20%) 제시. 밸류에이션은 SOTP 기반, DCF로 검증.
-  summary_en: Submission to the SemiAnalysis x Nanyang Capital Stock Pitch Challenge 2026. Initiated coverage on Nitto Boseki, the dominant T-glass supplier to AI chip packaging, with a SELL rating and a ¥2,392 target price (20.0% downside), based on a Sum-of-the-Parts relative valuation cross-checked with a DCF Monte Carlo simulation and sensitivity analysis.
-  summary_zh: 参加 2026 年 SemiAnalysis × Nanyang Capital 股票路演大赛作品。针对 AI 芯片封装核心 T-Glass 供应商日东纺 (Nitto Boseki, TYO: 3110) 给出卖出 (SELL) 评级及 ¥2,392 目标价（下行空间 20%），以分部估值法 (SOTP) 为主并用 DCF 蒙特卡洛与敏感性分析交叉验证。
+  summary: "SemiAnalysis x Nanyang Capital Stock Pitch Challenge 2026 참가. Nitto Boseki(닛토보)에 대해 SELL 의견, 목표주가 ¥2,392(-20%) 제시. 밸류에이션은 SOTP 기반, DCF로 검증."
+  summary_en: "Submission to the SemiAnalysis x Nanyang Capital Stock Pitch Challenge 2026. Initiated coverage on Nitto Boseki, the dominant T-glass supplier to AI chip packaging, with a SELL rating and a ¥2,392 target price (20.0% downside), based on a Sum-of-the-Parts relative valuation cross-checked with a DCF Monte Carlo simulation and sensitivity analysis."
+  summary_zh: "参加 2026 年 SemiAnalysis × Nanyang Capital 股票路演大赛作品。针对 AI 芯片封装核心 T-Glass 供应商日东纺 (Nitto Boseki, TYO: 3110) 给出卖出 (SELL) 评级及 ¥2,392 目标价（下行空间 20%），以分部估值法 (SOTP) 为主并用 DCF 蒙特卡洛与敏感性分析交叉验证。"
   files:
-    - label: Nittobo — Written Report
+    - label: "Nittobo — Written Report"
       file: semianalysis-2026-nittobo-report.pdf
       type: pdf
-    - label: Nittobo — Financial Model
+    - label: "Nittobo — Financial Model"
       file: semianalysis-2026-nittobo-model.xlsx
       type: xlsx
 
 - id: nus-pe-club
-  title: NUS Private Equity Club
-  subtitle: Deal Team 4
+  title: "NUS Private Equity Club"
+  subtitle: "Deal Team 4"
   date: 2025-03-01
   tags: [Private Equity, LBO, Equity Research]
-  summary: NUS PE Club Deal Team 4에서 수행한 두 건의 딜 분석. Coinbase는 가상의 LBO 시나리오 기반 인수 구조 및 밸류에이션을, EOS Energy는 Equity Research 관점의 투자 분석을 수행.
-  summary_en: Two deal analyses conducted as part of NUS PE Club Deal Team 4. Coinbase covers a hypothetical LBO scenario with acquisition structure and valuation; EOS Energy covers an equity research investment analysis.
-  summary_zh: 在 NUS 私募股权社团 Deal Team 4 完成的两项交易研究：Coinbase 基于假设性 LBO 情景搭建并购融资结构与估值模型；EOS Energy 从股票深度研究视角完成投资分析与盈利预测。
+  summary: "NUS PE Club Deal Team 4에서 수행한 두 건의 딜 분석. Coinbase는 가상의 LBO 시나리오 기반 인수 구조 및 밸류에이션을, EOS Energy는 Equity Research 관점의 투자 분석을 수행."
+  summary_en: "Two deal analyses conducted as part of NUS PE Club Deal Team 4. Coinbase covers a hypothetical LBO scenario with acquisition structure and valuation; EOS Energy covers an equity research investment analysis."
+  summary_zh: "在 NUS 私募股权社团 Deal Team 4 完成的两项交易研究：Coinbase 基于假设性 LBO 情景搭建并购融资结构与估值模型；EOS Energy 从股票深度研究视角完成投资分析与盈利预测。"
   files:
-    - label: Coinbase — LBO Memo
+    - label: "Coinbase — LBO Memo"
       file: nuspe-coinbase-memo.pdf
       type: pdf
-    - label: Coinbase — LBO Model
+    - label: "Coinbase — LBO Model"
       file: nuspe-coinbase-model.xlsx
       type: xlsx
-    - label: EOS Energy — Equity Research Memo
+    - label: "EOS Energy — Equity Research Memo"
       file: nuspe-eos-energy-memo.pdf
       type: pdf
-    - label: EOS Energy — Equity Research Model
+    - label: "EOS Energy — Equity Research Model"
       file: nuspe-eos-energy-model.xlsx
       type: xlsx
 
 - id: cfa-challenge-2025
-  title: CFA Research Challenge 2025
-  subtitle: NUS Team A04 — Grab Holdings / NCC Capital
+  title: "CFA Research Challenge 2025"
+  subtitle: "NUS Team A04 — Grab Holdings / NCC Capital"
   date: 2025-02-01
-  badge: 2nd / 60 Teams (NUS Round)
+  badge: "2nd / 60 Teams (NUS Round)"
   tags: [Equity Research, Valuation]
-  summary: 2025 CFA Institute Research Challenge 참가. 상장사 투자 분석 및 밸류에이션을 수행했으며, NUS 라운드에서 총 60개 팀 중 2위(First Runner Up) 기록.
-  summary_en: Participated in the 2025 CFA Institute Research Challenge, delivering full equity research, valuation, and presentation materials and placing 2nd (First Runner Up) out of 60 teams in the NUS round.
-  summary_zh: 参加 2025 年 CFA 协会全球投资分析大赛，独立完成完整股票研究报告、估值模型与路演展示，在新加坡国立大学赛区 60 支队伍中荣获第 2 名 (First Runner Up)。
+  summary: "2025 CFA Institute Research Challenge 참가. 상장사 투자 분석 및 밸류에이션을 수행했으며, NUS 라운드에서 총 60개 팀 중 2위(First Runner Up) 기록."
+  summary_en: "Participated in the 2025 CFA Institute Research Challenge, delivering full equity research, valuation, and presentation materials and placing 2nd (First Runner Up) out of 60 teams in the NUS round."
+  summary_zh: "参加 2025 年 CFA 协会全球投资分析大赛，独立完成完整股票研究报告、估值模型与路演展示，在新加坡国立大学赛区 60 支队伍中荣获第 2 名 (First Runner Up)。"
   files:
-    - label: Grab Holdings — Presentation
+    - label: "Grab Holdings — Presentation"
       file: cfa-challenge-2025-presentation.pdf
       type: pdf
-    - label: Grab Holdings — Report
+    - label: "Grab Holdings — Report"
       file: cfa-challenge-2025-report.pdf
       type: pdf
-    - label: Grab Holdings — Model
+    - label: "Grab Holdings — Model"
       file: cfa-challenge-2025-model.xlsx
       type: xlsx
 
 - id: linetype-technologies
-  title: Linetype Technologies
-  subtitle: K-Startup Grand Challenge 2024 Application
+  title: "Linetype Technologies"
+  subtitle: "K-Startup Grand Challenge 2024 Application"
   date: 2024-11-01
   tags: [Startup, Pitch Deck, KSGC]
-  summary: K-Startup Grand Challenge(KSGC) 2024 프로그램 지원을 위한 Linetype Technologies의 사업 자료. 지원서, 피치덱, 그리고 Linetype 창업자가 직접 작성한 추천서 포함.
-  summary_en: Business materials for Linetype Technologies' K-Startup Grand Challenge (KSGC) 2024 application. Includes the application form, pitch deck, and a recommendation letter written by Linetype's founder.
-  summary_zh: 为 Linetype Technologies 申报 2024 年韩国 K-Startup Grand Challenge (KSGC) 撰写的全套商业材料，包含申请书、商业计划书路演稿及创始人亲笔推荐信。
+  summary: "K-Startup Grand Challenge(KSGC) 2024 프로그램 지원을 위한 Linetype Technologies의 사업 자료. 지원서, 피치덱, 그리고 Linetype 창업자가 직접 작성한 추천서 포함."
+  summary_en: "Business materials for Linetype Technologies' K-Startup Grand Challenge (KSGC) 2024 application. Includes the application form, pitch deck, and a recommendation letter written by Linetype's founder."
+  summary_zh: "为 Linetype Technologies 申报 2024 年韩国 K-Startup Grand Challenge (KSGC) 撰写的全套商业材料，包含申请书、商业计划书路演稿及创始人亲笔推荐信。"
   files:
-    - label: Application Form
+    - label: "Application Form"
       file: linetype-ksgc-application.pdf
       type: pdf
-    - label: Pitch Deck
+    - label: "Pitch Deck"
       file: linetype-pitch-deck.pdf
       type: pdf
-    - label: Recommendation Letter (from Founder)
+    - label: "Recommendation Letter (from Founder)"
       file: linetype-recommendation-letter.pdf
       type: pdf
 
 - id: nus-cfa-club
-  title: NUS CFA Club
-  subtitle: Case Study — Weekly Meeting
+  title: "NUS CFA Club"
+  subtitle: "Case Study — Weekly Meeting"
   date: 2024-09-01
   tags: [CFA, Case Study]
-  summary: NUS CFA Club 주간 세션 케이스 스터디 자료. 기업 발행자(Corporate Issuer) 분석 사례 다룸.
-  summary_en: Case study materials from NUS CFA Club weekly sessions, covering a Corporate Issuer analysis.
-  summary_zh: NUS CFA 社团周度研讨案例资料，聚焦公司发行人 (Corporate Issuer) 资本结构与公司治理分析。
+  summary: "NUS CFA Club 주간 세션 케이스 스터디 자료. 기업 발행자(Corporate Issuer) 분석 사례 다룸."
+  summary_en: "Case study materials from NUS CFA Club weekly sessions, covering a Corporate Issuer analysis."
+  summary_zh: "NUS CFA 社团周度研讨案例资料，聚焦公司发行人 (Corporate Issuer) 资本结构与公司治理分析。"
   files:
-    - label: Week 2 — Corporate Issuer
+    - label: "Week 2 — Corporate Issuer"
       file: nuscfa-week2-corporate-issuer.pdf
       type: pdf
