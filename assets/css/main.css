@@ -152,8 +152,19 @@ button { font: inherit; color: inherit; cursor: pointer; }
   color: rgba(255, 255, 255, 0.90);
   margin-bottom: 18px;
 }
-.author-head-row { display: flex; align-items: center; gap: 18px; }
+.author-head-row { display: flex; align-items: center; gap: 20px; }
 .author-crest { width: 64px; height: 64px; flex-shrink: 0; box-shadow: 0 10px 28px rgba(0, 0, 0, 0.45); }
+.author-portrait {
+  width: 84px;
+  aspect-ratio: 35 / 45;
+  height: auto;
+  flex-shrink: 0;
+  object-fit: cover;
+  object-position: center top;
+  background: #FFFFFF;
+  border: 1.5px solid rgba(180, 56, 85, 0.78);
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.55);
+}
 .author-name {
   font: 400 clamp(28px, 3.8vw, 44px)/1.08 var(--serif);
   letter-spacing: -0.015em;
