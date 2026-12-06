@@ -110,7 +110,7 @@
       'parent.back':      '← IGS Partners',
       'brand.division':   'IGS Partners 研究部 · 首尔 · 新加坡',
       'bio.kicker':       'IGS PARTNERS · 研究部',
-      'bio.name':         '宋仁圭 (In Gyu Song)',
+      'bio.name':         '宋仁逵 (In Gyu Song)',
       'bio.role':         '创始管理合伙人 · IGS Partners',
       'bio.desc':         'IGS Partners 旗下公开投研档案库，聚焦韩国与亚太私募股权(PE)、并购交易复盘、股票深度研究及财务估值模型。',
       'bio.cred1':        'IMM Investment 新加坡 (投资实习)',
