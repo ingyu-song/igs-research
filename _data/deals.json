@@ -1,5 +1,75 @@
 [
   {
+    "title": "센트로이드, 잭니클라우스GC 인수 추진",
+    "summary": "국내 사모펀드(PEF) 운용사인 센트로이드인베스트먼트파트너스가 포스코그룹이 매물로 내놓은 잭니클라우스 골프클럽(GC) 인수를 추진하고 있다.",
+    "company": "잭니클라우스 골프클럽",
+    "acquirer": "센트로이드인베스트먼트파트너스",
+    "type": "acq",
+    "tags": [
+      "acq"
+    ],
+    "ev": "3600억원",
+    "deal_stage": "협상",
+    "url": "https://www.mk.co.kr/article/12227255",
+    "date": "2026.12.06"
+  },
+  {
+    "title": "[단독] 센트로이드PE, 잭니클라우스GC 인수 추진",
+    "summary": "센트로이드인베스트먼트파트너스가 전략적 투자자와 손잡고 포스코그룹이 매물로 내놓은 잭니클라우스골프클럽코리아 인수를 추진하고 있다.",
+    "company": "잭니클라우스골프클럽코리아",
+    "acquirer": "센트로이드인베스트먼트파트너스",
+    "type": "acq",
+    "tags": [
+      "acq"
+    ],
+    "ev": null,
+    "deal_stage": "협상",
+    "url": "https://www.mk.co.kr/article/12227059",
+    "date": "2026.12.06"
+  },
+  {
+    "title": "SK스퀘어, AI·반도체로 무게추 이동…11번가 향방은?",
+    "summary": "SK플래닛이 국내외 사모펀드(PEF) 및 전략적투자자(SI)들을 상대로 자회사인 11번가 매각을 위한 인수 의향을 타진하며 M&A 절차가 추진되고 있다.",
+    "company": "십일번가",
+    "acquirer": "SK플래닛",
+    "type": "exit",
+    "tags": [
+      "exit"
+    ],
+    "ev": null,
+    "deal_stage": "협상",
+    "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=890779",
+    "date": "2026.12.05"
+  },
+  {
+    "title": "기업은행, KDB생명 인수 검토…보험업 확장 결단 내릴까?",
+    "summary": "KDB생명을 대상으로 기업은행이 신규 인수를 검토하며 전략적 M&A 절차가 추진 중인 딜",
+    "company": "KDB생명보험",
+    "acquirer": "중소기업은행",
+    "type": "strategic",
+    "tags": [
+      "strategic"
+    ],
+    "ev": null,
+    "deal_stage": "소문",
+    "url": "https://www.econovill.com/news/articleView.html?idxno=759719",
+    "date": "2026.12.05"
+  },
+  {
+    "title": "타이틀리스트 이어 테일러메이드까지…세계적 골프 브랜드 품는 한국 패...",
+    "summary": "센트로이드PE가 보유한 테일러메이드 인수를 위해 F&F가 유력 인수 후보로 거론되며, 세계적인 골프 브랜드의 경영권 인수 딜이 추진되고 있다.",
+    "company": "테일러메이드",
+    "acquirer": "F&F / 센트로이드PE",
+    "type": "acq",
+    "tags": [
+      "acq"
+    ],
+    "ev": null,
+    "deal_stage": "협상",
+    "url": "https://www.greened.kr/news/articleView.html?idxno=356543",
+    "date": "2026.12.05"
+  },
+  {
     "title": "초콜릿 왕국 허쉬, 3.6조 원 규모 베팅해 단백질 바 기업 '빌트' 품었다",
     "summary": "미국 초콜릿 기업 허쉬가 단백질 바 제조사인 빌트를 약 3조 6000억 원 규모로 인수하는 전략적 M&A를 성사시켰다.",
     "company": "빌트",
@@ -1328,76 +1398,6 @@
     "ev": null,
     "deal_stage": "소문",
     "url": "https://www.hankyung.com/article/2026112477551",
-    "date": "2026.11.24"
-  },
-  {
-    "title": "이병철 회장, 다올투자증권 경영권 지분 매각 추진",
-    "summary": "이병철 회장이 다올투자증권 경영권 지분 매각을 추진 중이며, LF그룹과 금융지주사, PEF 운용사 등이 잠재 인수 후보군으로 거론되는 전략적 M&A 딜입니다.",
-    "company": "다올투자증권",
-    "acquirer": "이병철 회장",
-    "type": "strategic",
-    "tags": [
-      "strategic"
-    ],
-    "ev": null,
-    "deal_stage": "협상",
-    "url": "https://dealsite.co.kr/articles/173430",
-    "date": "2026.11.24"
-  },
-  {
-    "title": "[K증권 재팬러시②] 한화투자증권 '日 열도' 공략…기관금융 뚫는다",
-    "summary": "한화투자증권이 일본 도쿄 소재 금융회사인 GI캐피털매니지먼트의 증권 부문 인수를 추진하고 있다.",
-    "company": "GI캐피털매니지먼트",
-    "acquirer": "한화투자증권",
-    "type": "strategic",
-    "tags": [
-      "strategic"
-    ],
-    "ev": null,
-    "deal_stage": "협상",
-    "url": "https://www.insightkorea.co.kr/news/articleView.html?idxno=259651",
-    "date": "2026.11.24"
-  },
-  {
-    "title": "[단독] 다올투자증권 M&A 매물로…이병철 회장 지분 매각 추진",
-    "summary": "이병철 회장이 보유한 다올투자증권의 지분 매각을 추진하며, 다올투자증권이 M&A 매물로 시장에 나왔다.",
-    "company": "다올투자증권",
-    "acquirer": "이병철 회장",
-    "type": "strategic",
-    "tags": [
-      "strategic"
-    ],
-    "ev": null,
-    "deal_stage": "협상",
-    "url": "https://www.hankyung.com/article/202611247088r",
-    "date": "2026.11.24"
-  },
-  {
-    "title": "위기의 제약사가 매력적인 매물로…부실기업 저가 매수하는 투자자들",
-    "summary": "유니온제약의 백병하 회장 및 특수관계인이 보유한 지분 22.61%를 사모펀드 NBH캐피탈에 매각하려 추진하는 딜입니다.",
-    "company": "유니온제약",
-    "acquirer": "NBH캐피탈",
-    "type": "acq",
-    "tags": [
-      "acq"
-    ],
-    "ev": null,
-    "deal_stage": "협상",
-    "url": "https://www.apsk.co.kr/news/articleView.html?idxno=541137",
-    "date": "2026.11.24"
-  },
-  {
-    "title": "카카오모빌리티 美 상장 갈등, 국제중재로…TPG \"청구 가치 1.5조원\"",
-    "summary": "글로벌 사모펀드 TPG가 카카오모빌리티의 지분 매각(엑싯)을 추진하는 과정에서 카카오와 갈등이 발생하여 국제중재로 비화된 딜 동향.",
-    "company": "카카오모빌리티",
-    "acquirer": "TPG",
-    "type": "exit",
-    "tags": [
-      "exit"
-    ],
-    "ev": "1.5조원",
-    "deal_stage": "협상",
-    "url": "https://www.dailian.co.kr/news/view/1719084/?sc=Naver",
     "date": "2026.11.24"
   }
 ]
