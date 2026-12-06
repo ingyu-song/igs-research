@@ -91,13 +91,14 @@
 
 - id: nus-cfa-club
   title: "NUS CFA Club"
-  subtitle: "Case Study — Weekly Meeting"
-  date: 2024-09-01
-  tags: [CFA, Case Study]
-  summary: "NUS CFA Club 주간 세션 케이스 스터디 자료. 기업 발행자(Corporate Issuer) 분석 사례 다룸."
-  summary_en: "Case study materials from NUS CFA Club weekly sessions, covering a Corporate Issuer analysis."
-  summary_zh: "NUS CFA 社团周度研讨案例资料，聚焦公司发行人 (Corporate Issuer) 资本结构与公司治理分析。"
+  subtitle: "President · AY26/27 Organization & Program Overview"
+  date: 2026-10-06
+  badge: "President (AY26/27)"
+  tags: [CFA, Leadership, Investment Education]
+  summary: "NUS CFA Club 회장(President, AY26/27)으로서 작성한 학회 공식 소개 자료(2026년 10월). 24명 Associates(학술 18·마케팅 3·파트너십 3) 조직 구성, CFA 10개 과목 주간 내부 세션(회장·부회장 Ethics & Derivatives 강의 포함), 주간 마켓 리서치 아티클 발간 및 CFA Institute·CFA Society Singapore·글로벌 금융사(Mizuho, Bernstein, Eastspring, LGT, Bank of Singapore 등) 협업 외부 포럼·패널 행사 소개."
+  summary_en: "Official introduction deck (Oct 2026) for NUS CFA Club as President (AY26/27). Covers the 24-associate organization structure, weekly internal CFA curriculum sessions across all 10 topic areas (with President & VP leading Ethics and Derivatives), weekly market research publications, and industry panels co-hosted with CFA Institute, CFA Society Singapore, Mizuho, Bernstein, Eastspring Investments, LGT, Bank of Singapore, and Youth Financial Forum 2026."
+  summary_zh: "担任 NUS CFA 社团会长 (President, AY26/27) 期间编制的社团官方介绍材料（2026 年 10 月）。全面展示 24 名 Associates 组织架构、覆盖 CFA 全部 10 大科目的周度内部研讨课（会长与副会长主讲职业伦理与衍生品）、周度市场投研文章发布，以及联合 CFA 协会、新加坡 CFA 协会及 Mizuho、Bernstein、Eastspring、LGT、新加坡银行等机构举办的行业论坛与分享会。"
   files:
-    - label: "Week 2 — Corporate Issuer"
-      file: nuscfa-week2-corporate-issuer.pdf
+    - label: "NUS CFA Club — Official Introduction Deck (Oct 2026, 21p)"
+      file: nuscfa-club-introduction.pdf
       type: pdf
