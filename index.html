@@ -1,203 +1,261 @@
 ---
 layout: default
-title: IGS Research
+title: IGS Research — IGS Partners
 ---
 
-<!-- ===================== 상단 링크 바 ===================== -->
-<header class="site-header">
-  <div class="site-header__inner">
-    <div class="site-header__brand">
-      <h1 class="site-title">IGS Research</h1>
-      <h2 class="site-subtitle">created by Song In Gyu</h2>
-
-      <p class="site-tagline">Korean PE / Deal Research</p>
+<!-- ===================== PARENT-BRAND TOP BAR ===================== -->
+<header class="igs-topbar">
+  <div class="igs-topbar__in">
+    <div class="igs-topbar__left">
+      <a href="https://ingyu-song.github.io/igs-partners/" class="parent-back-pill" data-i18n="parent.back">← IGS Partners</a>
+      <span class="topbar-sep" aria-hidden="true">|</span>
+      <a href="{{ '/' | relative_url }}" class="brand-lockup" aria-label="IGS Research Home">
+        <svg class="brand-mark" aria-hidden="true"><use href="#igsLogoMark"/></svg>
+        <span class="brand-word"><strong>IGS</strong><i class="brand-dot"></i><em>RESEARCH</em></span>
+      </a>
     </div>
-    <nav class="site-links" aria-label="Personal links">
-      <a href="mailto:ingyu.song@u.nus.edu" class="site-link" aria-label="Email">
-        <span class="site-link__icon">✉</span>
-        <span class="site-link__label">Email</span>
-      </a>
-      <a href="https://www.linkedin.com/in/in-gyu-andy-song/" class="site-link" target="_blank" rel="noopener" aria-label="LinkedIn">
-        <span class="site-link__icon">in</span>
-        <span class="site-link__label">LinkedIn</span>
-      </a>
-      <div class="lang-toggle" aria-label="Language">
-        <button class="lang-btn lang-btn--active" data-lang="ko">KO</button>
-        <span class="lang-sep" aria-hidden="true"></span>
-        <button class="lang-btn" data-lang="en">EN</button>
+    <div class="igs-topbar__right">
+      <div class="lang-toggle" role="group" aria-label="Language switcher">
+        <button type="button" class="lang-btn lang-btn--active" data-lang="ko" aria-pressed="true">한</button>
+        <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        <button type="button" class="lang-btn" data-lang="zh" aria-pressed="false">中</button>
       </div>
-    </nav>
+    </div>
   </div>
 </header>
 
-<!-- ===================== 탭 네비게이션 ===================== -->
-<nav class="tabs" role="tablist" aria-label="Main sections">
-  <button class="tab tab--active" data-tab="portfolio" role="tab" aria-selected="true">Portfolio</button>
-  <button class="tab" data-tab="dealnews" role="tab" aria-selected="false">Deal News</button>
-  <button class="tab" data-tab="sector" role="tab" aria-selected="false">Reports</button>
-</nav>
-
-<!-- ===================== PORTFOLIO ===================== -->
-<section id="portfolio" class="panel panel--active" role="tabpanel">
-  <div class="panel__intro">
-    <div class="panel__label">Selected Works</div>
-    <h2 class="panel__title">Research Portfolio</h2>
-    <p class="panel__desc" data-i18n="portfolio.desc">Case Competition, Co-curricular, 그리고 이전 업무에서 수행한 작업물입니다. PDF는 바로 브라우저에서 미리 볼 수 있으며, Excel 모델은 다운로드 가능합니다.</p>
-  </div>
-
-  {% assign items = site.data.portfolio | sort: 'date' | reverse %}
-
-  {% if items.size == 0 %}
-    <p class="empty" data-i18n="portfolio.empty">아직 업로드된 항목이 없습니다.</p>
-  {% else %}
-    <div class="pf-list">
-      {% for item in items %}
-        <article class="pf-proj" id="{{ item.id }}">
-          <header class="pf-proj__head">
-            <div class="pf-proj__title-wrap">
-              <h3 class="pf-proj__title">{{ item.title }}</h3>
-              {% if item.badge %}
-                <span class="pf-proj__badge">{{ item.badge }}</span>
-              {% endif %}
-            </div>
-            {% if item.subtitle %}
-              <p class="pf-proj__subtitle">{{ item.subtitle }}</p>
-            {% endif %}
-          </header>
-
-          {% if item.summary %}
-            <p class="pf-proj__summary" data-ko="{{ item.summary }}" data-en="{{ item.summary_en | default: item.summary }}">{{ item.summary }}</p>
-          {% endif %}
-
-          {% if item.tags %}
-            <div class="pf-proj__tags">
-              {% for tag in item.tags %}
-                <span class="pf-tag">{{ tag }}</span>
-              {% endfor %}
-            </div>
-          {% endif %}
-
-          <ul class="pf-files">
-            {% for f in item.files %}
-              {% assign preview_title = item.title | append: ' — ' | append: f.label | url_encode %}
-              {% capture pdf_url %}{{ site.baseurl }}/assets/portfolio/pdf/{{ f.file }}{% endcapture %}
-              {% capture xlsx_url %}{{ site.baseurl }}/assets/portfolio/xlsx/{{ f.file }}{% endcapture %}
-              {% capture preview_url %}{{ site.baseurl }}/preview.html?file={{ f.file }}&title={{ preview_title }}{% endcapture %}
-              <li class="pf-file pf-file--{{ f.type }}">
-                <div class="pf-file__main">
-                  <span class="pf-file__icon" aria-hidden="true">
-                    {% if f.type == 'pdf' %}📄{% else %}📊{% endif %}
-                  </span>
-                  <span class="pf-file__label">{{ f.label }}</span>
-                  <span class="pf-file__type">{{ f.type | upcase }}</span>
-                </div>
-                <div class="pf-file__actions">
-                  {% if f.type == 'pdf' %}
-                    <a href="{{ preview_url }}" class="pf-file__btn pf-file__btn--preview">Preview</a>
-                    <a href="{{ pdf_url }}" class="pf-file__btn" download="{{ f.file }}">Download</a>
-                  {% else %}
-                    <a href="{{ xlsx_url }}" class="pf-file__btn" download="{{ f.file }}">Download</a>
-                  {% endif %}
-                </div>
-              </li>
-            {% endfor %}
-          </ul>
-        </article>
-      {% endfor %}
-    </div>
-  {% endif %}
-</section>
-
-<!-- ===================== DEAL NEWS (이전 검증된 구조) ===================== -->
-<section id="dealnews" class="panel" role="tabpanel" hidden>
-  <div class="panel__intro">
-    <div class="panel__label">Auto-archived · Korea PE / M&amp;A</div>
-    <h2 class="panel__title">Deal News</h2>
-    <p class="panel__desc" data-i18n="dealnews.desc">한국 PE/M&A/딜 관련 기사들을 자동으로 스크래핑하는 뉴스레터를 만들었습니다.</p>
-  </div>
-
-  <div class="chips" role="group" aria-label="Deal filters">
-    <button class="chip chip--active" onclick="filterDeal('all', this)" data-i18n="chip.all">전체</button>
-    <button class="chip" onclick="filterDeal('acq', this)" data-i18n="chip.acq">인수</button>
-    <button class="chip" onclick="filterDeal('exit', this)" data-i18n="chip.exit">엑싯</button>
-    <button class="chip" onclick="filterDeal('lbo', this)" data-i18n="chip.lbo">LBO</button>
-    <button class="chip" onclick="filterDeal('sec', this)" data-i18n="chip.sec">세컨더리</button>
-    <button class="chip" onclick="filterDeal('block', this)" data-i18n="chip.block">블록딜</button>
-    <button class="chip" onclick="filterDeal('strategic', this)" data-i18n="chip.strategic">전략적M&amp;A</button>
-  </div>
-
-  <div class="deal-list" id="deal-list">
-    {% for deal in site.data.deals %}
-    <div class="deal-row"
-         data-type="{{ deal.type }}"
-         data-title="{{ deal.title }}"
-         data-date="{{ deal.date }}"
-         data-summary="{{ deal.summary }}"
-         data-url="{{ deal.url }}"
-         data-ev="{{ deal.ev }}"
-         data-company="{{ deal.company }}"
-         data-acquirer="{{ deal.acquirer }}"
-         data-deal-stage="{{ deal.deal_stage }}">
-      <div class="deal-date">{{ deal.date }}</div>
-      <div class="deal-body">
-        <div class="deal-title">{{ deal.title }}</div>
-        <div class="deal-sub">{{ deal.summary }}</div>
-        <div class="deal-tags">
-          {% for t in deal.tags %}
-          <span class="dtag {{ t }}">{{ t | upcase }}</span>
-          {% endfor %}
+<!-- ===================== TOP EXECUTIVE PROFILE HERO (FOUNDER FIRST!) ===================== -->
+<section class="author-hero">
+  <div class="author-hero__bg" aria-hidden="true"></div>
+  <div class="author-hero__veil" aria-hidden="true"></div>
+  <div class="igs-wrap author-hero__in">
+    <div class="author-hero__main">
+      <div class="author-kicker" data-i18n="bio.kicker">IGS PARTNERS · RESEARCH DIVISION</div>
+      <div class="author-head-row">
+        <svg class="author-crest" aria-hidden="true"><use href="#igsLogoMark"/></svg>
+        <div>
+          <h1 class="author-name" data-i18n="bio.name">송인규 (In Gyu Song)</h1>
+          <div class="author-role" data-i18n="bio.role">Founder &amp; Managing Partner · IGS Partners</div>
         </div>
       </div>
-      <div class="deal-ev">{{ deal.ev | default: "—" }}</div>
+      <p class="author-desc" data-i18n="bio.desc">한국 및 APAC 프라이빗 에쿼티(PE), M&amp;A, 에쿼티 리서치와 밸류에이션 모델을 기록하는 IGS Partners 산하 리서치 아카이브입니다.</p>
+
+      <div class="author-creds">
+        <span class="cred-pill accent" data-i18n="bio.cred1">IMM인베스트먼트 싱가포르 (Investment Intern)</span>
+        <span class="cred-pill" data-i18n="bio.cred2">SPX Capital (Long/Short Equity)</span>
+        <span class="cred-pill" data-i18n="bio.cred3">Maybank Securities (S&amp;T) · 우아한형제들 (BD)</span>
+        <span class="cred-pill" data-i18n="bio.cred4">NUS Business School (Finance) · CFA Level II · NUS CFA Club 회장</span>
+      </div>
+
+      <div class="author-actions">
+        <a href="https://ingyu-song.github.io/igs-partners/" class="btn-burg" data-i18n="bio.ctaFund">IGS Partners 펀드 보기 →</a>
+        <a href="mailto:ingyu.song@u.nus.edu" class="btn-ghost-w">✉ Email</a>
+        <a href="https://www.linkedin.com/in/in-gyu-andy-song/" class="btn-ghost-w" target="_blank" rel="noopener">in LinkedIn</a>
+      </div>
     </div>
-    {% endfor %}
+
+    {% assign pf_count = site.data.portfolio | size %}
+    {% assign sec_count = site.sector | size %}
+    {% assign deal_count = site.data.deals | size %}
+    <div class="author-stats">
+      <div class="astat"><b>{{ pf_count }}</b><span data-i18n="bio.stat1Lbl">포트폴리오 모델</span></div>
+      <div class="astat"><b>{{ sec_count }}</b><span data-i18n="bio.stat2Lbl">심층 리서치 리포트</span></div>
+      <div class="astat"><b>{{ deal_count }}+</b><span data-i18n="bio.stat3Lbl">한국 PE/M&amp;A 아카이브</span></div>
+    </div>
   </div>
 </section>
 
-<!-- ===================== SECTOR ANALYSIS ===================== -->
-<section id="sector" class="panel" role="tabpanel" hidden>
-  <div class="panel__intro">
-    <div class="panel__label">Industry Research</div>
-    <h2 class="panel__title">Research Reports</h2>
-    <p class="panel__desc" data-i18n="sector.desc">Korean PE / M&A 딜 및 섹터 분석 리포트입니다. 각 리포트를 클릭하면 상세 분석을 확인할 수 있습니다.</p>
-  </div>
+<!-- ===================== MAIN ARCHIVE SURFACE ===================== -->
+<div class="archive-shell">
+  <!-- Tabs -->
+  <nav class="tabs" role="tablist" aria-label="Main sections">
+    <button class="tab tab--active" data-tab="portfolio" role="tab" aria-selected="true" data-i18n="tab.portfolio">포트폴리오 &amp; 모델</button>
+    <button class="tab" data-tab="sector" role="tab" aria-selected="false" data-i18n="tab.sector">심층 리포트</button>
+    <button class="tab" data-tab="dealnews" role="tab" aria-selected="false" data-i18n="tab.dealnews">딜 뉴스</button>
+  </nav>
 
-  {% assign posts = site.sector | sort: 'date' | reverse %}
-  {% if posts.size == 0 %}
-    <p class="empty" data-i18n="sector.empty">리포트가 아직 없습니다.</p>
-  {% else %}
-    <div class="sa-list">
-      {% for post in posts %}
-      <a href="{{ post.url | relative_url }}" class="sa-card">
-        <div class="sa-card__top">
-          <span class="sa-card__type">{{ post.cover_type | default: "Report" }}</span>
-          <div class="sa-card__right">
-            {% if post.opinion %}
-              <span class="sa-card__opinion sa-opinion--{{ post.opinion | downcase }}">{{ post.opinion }}</span>
+  <!-- ===================== PORTFOLIO ===================== -->
+  <section id="portfolio" class="panel panel--active" role="tabpanel">
+    <div class="panel__intro">
+      <div class="panel__label" data-i18n="portfolio.label">Selected Works · PDF &amp; Excel</div>
+      <h2 class="panel__title" data-i18n="portfolio.title">리서치 포트폴리오</h2>
+      <p class="panel__desc" data-i18n="portfolio.desc">Case Competition, Co-curricular, 그리고 이전 업무에서 수행한 작업물입니다. PDF는 바로 브라우저에서 미리 볼 수 있으며, Excel 모델은 다운로드 가능합니다.</p>
+    </div>
+
+    {% assign items = site.data.portfolio | sort: 'date' | reverse %}
+    {% if items.size == 0 %}
+      <p class="empty" data-i18n="portfolio.empty">아직 업로드된 항목이 없습니다.</p>
+    {% else %}
+      <div class="pf-list">
+        {% for item in items %}
+          <article class="pf-proj" id="{{ item.id }}">
+            <header class="pf-proj__head">
+              <div class="pf-proj__title-wrap">
+                <h3 class="pf-proj__title">{{ item.title }}</h3>
+                {% if item.badge %}
+                  <span class="pf-proj__badge">{{ item.badge }}</span>
+                {% endif %}
+                <span class="pf-proj__date">{{ item.date | date: "%Y.%m" }}</span>
+              </div>
+              {% if item.subtitle %}
+                <p class="pf-proj__subtitle">{{ item.subtitle }}</p>
+              {% endif %}
+            </header>
+
+            {% if item.summary %}
+              <p class="pf-proj__summary"
+                 data-ko="{{ item.summary | escape }}"
+                 data-en="{{ item.summary_en | default: item.summary | escape }}"
+                 data-zh="{{ item.summary_zh | default: item.summary_en | default: item.summary | escape }}">{{ item.summary }}</p>
             {% endif %}
-            <span class="sa-card__date">{{ post.date | date: "%Y.%m.%d" }}</span>
+
+            {% if item.tags %}
+              <div class="pf-proj__tags">
+                {% for tag in item.tags %}
+                  <span class="pf-tag">{{ tag }}</span>
+                {% endfor %}
+              </div>
+            {% endif %}
+
+            <ul class="pf-files">
+              {% for f in item.files %}
+                {% assign preview_title = item.title | append: ' — ' | append: f.label | url_encode %}
+                {% capture pdf_url %}{{ site.baseurl }}/assets/portfolio/pdf/{{ f.file }}{% endcapture %}
+                {% capture xlsx_url %}{{ site.baseurl }}/assets/portfolio/xlsx/{{ f.file }}{% endcapture %}
+                {% capture preview_url %}{{ site.baseurl }}/preview.html?file={{ f.file }}&title={{ preview_title }}{% endcapture %}
+                <li class="pf-file pf-file--{{ f.type }}">
+                  <div class="pf-file__main">
+                    <span class="pf-file__type">{{ f.type | upcase }}</span>
+                    <span class="pf-file__label">{{ f.label }}</span>
+                  </div>
+                  <div class="pf-file__actions">
+                    {% if f.type == 'pdf' %}
+                      <a href="{{ preview_url }}" class="pf-file__btn pf-file__btn--preview" data-i18n="btn.preview">미리보기</a>
+                      <a href="{{ pdf_url }}" class="pf-file__btn" download="{{ f.file }}" data-i18n="btn.download">다운로드</a>
+                    {% else %}
+                      <a href="{{ xlsx_url }}" class="pf-file__btn" download="{{ f.file }}" data-i18n="btn.download">다운로드</a>
+                    {% endif %}
+                  </div>
+                </li>
+              {% endfor %}
+            </ul>
+          </article>
+        {% endfor %}
+      </div>
+    {% endif %}
+  </section>
+
+  <!-- ===================== SECTOR REPORTS ===================== -->
+  <section id="sector" class="panel" role="tabpanel" hidden>
+    <div class="panel__intro">
+      <div class="panel__label" data-i18n="sector.label">Deep-Dive Primers &amp; Deal Memos</div>
+      <h2 class="panel__title" data-i18n="sector.title">심층 리서치 리포트</h2>
+      <p class="panel__desc" data-i18n="sector.desc">Korean PE / M&amp;A 딜 및 섹터 분석 리포트입니다. 각 리포트를 클릭하면 상세 분석을 확인할 수 있습니다.</p>
+    </div>
+
+    {% assign posts = site.sector | sort: 'date' | reverse %}
+    {% if posts.size == 0 %}
+      <p class="empty" data-i18n="sector.empty">리포트가 아직 없습니다.</p>
+    {% else %}
+      <div class="sa-list">
+        {% for post in posts %}
+        <a href="{{ post.url | relative_url }}" class="sa-card">
+          <div class="sa-card__top">
+            <span class="sa-card__type">{{ post.cover_type | default: "Report" }}</span>
+            <div class="sa-card__right">
+              {% if post.opinion %}
+                <span class="sa-card__opinion">{{ post.opinion }}</span>
+              {% endif %}
+              <span class="sa-card__date">{{ post.date | date: "%Y.%m.%d" }}</span>
+            </div>
+          </div>
+          <h3 class="sa-card__title"
+              data-ko="{{ post.title | escape }}"
+              data-en="{{ post.title_en | default: post.title | escape }}"
+              data-zh="{{ post.title_zh | default: post.title_en | default: post.title | escape }}">{{ post.title }}</h3>
+          {% if post.subtitle %}
+            <p class="sa-card__subtitle"
+               data-ko="{{ post.subtitle | escape }}"
+               data-en="{{ post.subtitle_en | default: post.subtitle | escape }}"
+               data-zh="{{ post.subtitle_zh | default: post.subtitle_en | default: post.subtitle | escape }}">{{ post.subtitle }}</p>
+          {% endif %}
+          {% if post.summary %}
+            <p class="sa-card__summary"
+               data-ko="{{ post.summary | escape }}"
+               data-en="{{ post.summary_en | default: post.summary | escape }}"
+               data-zh="{{ post.summary_zh | default: post.summary_en | default: post.summary | escape }}">{{ post.summary }}</p>
+          {% endif %}
+          <div class="sa-card__footer">
+            <div style="display:flex;gap:6px;flex-wrap:wrap">
+              {% if post.sector %}<span class="pf-tag">{{ post.sector }}</span>{% endif %}
+              {% if post.deal_size %}
+                <span class="pf-tag pf-tag--burg"
+                      data-ko="{{ post.deal_size | escape }}"
+                      data-en="{{ post.deal_size_en | default: post.deal_size | escape }}"
+                      data-zh="{{ post.deal_size_zh | default: post.deal_size | escape }}">{{ post.deal_size }}</span>
+              {% endif %}
+            </div>
+            <span class="sa-card__cta" data-i18n="btn.readReport">리포트 읽기 →</span>
+          </div>
+        </a>
+        {% endfor %}
+      </div>
+    {% endif %}
+  </section>
+
+  <!-- ===================== DEAL NEWS ===================== -->
+  <section id="dealnews" class="panel" role="tabpanel" hidden>
+    <div class="panel__intro">
+      <div class="panel__label" data-i18n="dealnews.label">Auto-archived · Korea PE / M&amp;A</div>
+      <h2 class="panel__title" data-i18n="dealnews.title">한국 PE / M&amp;A 딜 뉴스</h2>
+      <p class="panel__desc" data-i18n="dealnews.desc">한국 PE/M&amp;A/딜 관련 기사들을 자동으로 스크래핑하는 뉴스레터를 만들었습니다.</p>
+    </div>
+
+    <div class="chips" role="group" aria-label="Deal filters">
+      <button class="chip chip--active" onclick="filterDeal('all', this)" data-i18n="chip.all">전체</button>
+      <button class="chip" onclick="filterDeal('acq', this)" data-i18n="chip.acq">인수</button>
+      <button class="chip" onclick="filterDeal('exit', this)" data-i18n="chip.exit">엑싯</button>
+      <button class="chip" onclick="filterDeal('lbo', this)" data-i18n="chip.lbo">LBO</button>
+      <button class="chip" onclick="filterDeal('sec', this)" data-i18n="chip.sec">세컨더리</button>
+      <button class="chip" onclick="filterDeal('block', this)" data-i18n="chip.block">블록딜</button>
+      <button class="chip" onclick="filterDeal('strategic', this)" data-i18n="chip.strategic">전략적M&amp;A</button>
+    </div>
+
+    <div class="deal-list" id="deal-list">
+      {% for deal in site.data.deals %}
+      <div class="deal-row"
+           data-type="{{ deal.type }}"
+           data-title="{{ deal.title }}"
+           data-date="{{ deal.date }}"
+           data-summary="{{ deal.summary }}"
+           data-url="{{ deal.url }}"
+           data-ev="{{ deal.ev }}"
+           data-company="{{ deal.company }}"
+           data-acquirer="{{ deal.acquirer }}"
+           data-deal-stage="{{ deal.deal_stage }}">
+        <div class="deal-date">{{ deal.date }}</div>
+        <div class="deal-body">
+          <div class="deal-title">{{ deal.title }}</div>
+          <div class="deal-sub">{{ deal.summary }}</div>
+          <div class="deal-tags">
+            {% for t in deal.tags %}
+            <span class="dtag {{ t }}">{{ t | upcase }}</span>
+            {% endfor %}
           </div>
         </div>
-        <h3 class="sa-card__title">{{ post.title }}</h3>
-        {% if post.subtitle %}
-          <p class="sa-card__subtitle">{{ post.subtitle }}</p>
-        {% endif %}
-        {% if post.summary %}
-          <p class="sa-card__summary">{{ post.summary }}</p>
-        {% endif %}
-        <div class="sa-card__footer">
-          {% if post.sector %}
-            <span class="pf-tag">{{ post.sector }}</span>
-          {% endif %}
-          {% if post.deal_size %}
-            <span class="pf-tag">{{ post.deal_size }}</span>
-          {% endif %}
-        </div>
-      </a>
+        <div class="deal-ev">{{ deal.ev | default: "—" }}</div>
+      </div>
       {% endfor %}
     </div>
-  {% endif %}
-</section>
+  </section>
+</div>
 
-<script src="{{ '/assets/js/main.js' | relative_url }}"></script>
-<script src="{{ '/assets/js/groupdeals.js' | relative_url }}"></script>
+<footer class="igs-footer">
+  <div class="igs-wrap igs-footer__in">
+    <a href="https://ingyu-song.github.io/igs-partners/" class="igs-footer__brand">
+      <svg width="20" height="20" aria-hidden="true"><use href="#igsLogoMark"/></svg>
+      <span>IGS PARTNERS · RESEARCH DIVISION</span>
+    </a>
+    <span data-i18n="footer.note">IGS Partners 산하 퍼블릭 리서치 아카이브 · 정보 제공 목적이며 투자 권유가 아닙니다</span>
+  </div>
+</footer>

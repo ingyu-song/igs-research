@@ -3,15 +3,30 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>{{ page.title | default: site.title }}</title>
+  <title>{{ page.title | default: "IGS Research — IGS Partners" }}</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23FFFFFF'/%3E%3Crect x='1' y='1' width='62' height='62' fill='none' stroke='%23141414' stroke-width='2'/%3E%3Crect x='0' y='58' width='64' height='6' fill='%236E0D25'/%3E%3Ctext x='32' y='38' text-anchor='middle' fill='%230A0A0A' font-family='Georgia,serif' font-size='21' font-weight='600' letter-spacing='2'%3EIGS%3C/text%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=DM+Mono:wght@400;500&family=Geist:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600;700&family=Noto+Sans+KR:wght@300;400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;600;700&family=Noto+Serif+KR:wght@400;500;600&family=Noto+Serif+SC:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
 </head>
 <body>
+  <!-- Shared IGS Partners Institutional Logo Symbol (White Ground + Restrained Burgundy Accent) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="igsLogoMark" viewBox="0 0 80 80">
+        <rect x="0.75" y="0.75" width="78.5" height="78.5" fill="#FFFFFF" stroke="#181818" stroke-width="1.5"/>
+        <rect x="0" y="74" width="80" height="6" fill="#6E0D25"/>
+        <text x="41.2" y="46.5" text-anchor="middle" fill="#0A0A0A" font-family="Cormorant Garamond, Georgia, 'Times New Roman', serif" font-size="27" font-weight="600" letter-spacing="3">IGS</text>
+        <line x1="26" y1="56.5" x2="54" y2="56.5" stroke="#6E0D25" stroke-width="1.4"/>
+      </symbol>
+    </defs>
+  </svg>
+
   {{ content }}
-  <script src="/igs-research/assets/js/main.js"></script>
-<script src="/igs-research/assets/js/groupdeals.js"></script>
-<script src="/igs-research/assets/js/i18n.js"></script>
+
+  <script src="{{ '/assets/js/main.js' | relative_url }}"></script>
+  <script src="{{ '/assets/js/groupdeals.js' | relative_url }}"></script>
+  <script src="{{ '/assets/js/i18n.js' | relative_url }}"></script>
 </body>
 </html>

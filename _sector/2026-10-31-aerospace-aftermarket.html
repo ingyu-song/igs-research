@@ -1,12 +1,20 @@
 ---
 layout: none
 title: "Aerospace Aftermarket: 여행 trade가 아니라 shortage trade"
+title_en: "Aerospace Aftermarket: A Shortage Trade, Not a Travel Trade"
+title_zh: "航空后市场深度框架：不是旅游交易，而是供给短缺交易"
 subtitle: "엔진·부품 정비 시장이 여행 수요보다 빨리 크는 이유, 이익을 가져가는 병목, 그리고 2026년 가을 조정의 성격"
+subtitle_en: "Why engine MRO outgrows passenger traffic, where bottleneck pricing power accrues, and the nature of the Autumn 2026 pullback"
+subtitle_zh: "为何发动机与航材维修增速跑赢航空客流、利润如何向物理瓶颈集中，以及 2026 年秋季回调的真实性质"
 date: 2026-10-31
 sector: "Aerospace / Aftermarket"
 cover_type: "Industry Primer"
 deal_size: "$136bn MRO TAM"
+deal_size_en: "$136bn MRO TAM"
+deal_size_zh: "$1,360亿 MRO 市场"
 summary: "항공 aftermarket은 승객 수가 아니라 새 비행기가 얼마나 부족한지에 따라 움직입니다. 2025년 말 항공기 생산은 2019년보다 24% 적고, 낡은 fleet이 더 오래 날면서 엔진 정비와 부품 수요가 커집니다. 이익은 엔진 OEM, 대체 불가능한 부품, castings·forgings 같은 병목으로 흐릅니다. 2026년 가을 조정은 공매도가 아니라 기존 long이 성장 둔화에 반응해 줄인 것으로 보입니다."
+summary_en: "Commercial aerospace aftermarket is driven by aircraft delivery shortages rather than passenger volume. With 2025 aircraft deliveries still 24% below 2019, aging fleets fly longer and push pricing power to engine OEMs, sole-source spares, and casting/forging bottlenecks. The Autumn 2026 pullback reflects long-only de-risking on growth deceleration rather than short attacks."
+summary_zh: "商用航空后市场的核心驱动力并非客运量，而是新机交付短缺。2025年末新机产量仍较2019年低24%，老龄机队被迫延寿飞行，利润持续向发动机 OEM、独家航材及铸锻件物理瓶颈集中。2026年秋季回调源于多头机构对增速放缓的减仓，而非做空主导。"
 ---
 {% raw %}<!doctype html>
 <html lang="ko">
@@ -14,15 +22,20 @@ summary: "항공 aftermarket은 승객 수가 아니라 새 비행기가 얼마�
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Aerospace Aftermarket Primer — IGS Research</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23FFFFFF'/%3E%3Crect x='1' y='1' width='62' height='62' fill='none' stroke='%23141414' stroke-width='2'/%3E%3Crect x='0' y='58' width='64' height='6' fill='%236E0D25'/%3E%3Ctext x='32' y='38' text-anchor='middle' fill='%230A0A0A' font-family='Georgia,serif' font-size='21' font-weight='600' letter-spacing='2'%3EIGS%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;600;700&family=Noto+Serif+KR:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{
-  --bg:#F4F3F1; --surface:#FFFFFF; --surface-2:#FAF9F7; --ink:#1B1B1B; --muted:#5E5C58; --faint:#8A877F;
-  --line:#DEDBD5; --grid:#ECE9E4;
-  --brand:#23395B; --brand-dark:#142238; --brand-soft:#E2E8F1;
-  --s1:#2a78d6; --s1-soft:#DCE8F8; --s2:#eb6834; --s2-soft:#FBE4DA; --s3:#1baf7a; --s3-soft:#D5F1E6;
-  --good:#0ca30c; --warn:#fab219; --crit:#d03b3b;
-  --bull:#1F7A3E; --bull-soft:#E1F1E6; --bear:#B3261E; --bear-soft:#F7E0DE;
-  --f-body:"Apple SD Gothic Neo","Pretendard","Malgun Gothic",system-ui,-apple-system,sans-serif;
+  --bg:#FFFFFF; --surface:#FFFFFF; --surface-2:#F6F6F6; --ink:#0A0A0A; --muted:#5C5C5C; --faint:#858585;
+  --line:rgba(10,10,10,0.12); --grid:rgba(10,10,10,0.07);
+  --brand:#6E0D25; --brand-dark:#0A0A0A; --brand-soft:rgba(110,13,37,0.08);
+  --s1:#6E0D25; --s1-soft:rgba(110,13,37,0.12); --s2:#181818; --s2-soft:rgba(10,10,10,0.08); --s3:#981B39; --s3-soft:rgba(152,27,57,0.14);
+  --good:#6E0D25; --warn:#555555; --crit:#0A0A0A;
+  --bull:#6E0D25; --bull-soft:rgba(110,13,37,0.10); --bear:#1A1A1A; --bear-soft:rgba(10,10,10,0.08);
+  --f-serif:"Cormorant Garamond","Noto Serif KR",Georgia,serif;
+  --f-body:"Inter","Noto Sans KR","Noto Sans SC",system-ui,-apple-system,sans-serif;
   --f-mono:ui-monospace,"SF Mono",Menlo,monospace;
   color-scheme:light;
 }
@@ -132,11 +145,23 @@ details.gl summary{cursor:pointer;padding:14px 18px;font-weight:700}
 .src li{margin-bottom:6px;font-size:14px}
 footer{margin-top:50px;font-size:12.5px;color:var(--faint)}
 @media (max-width:600px){ body{font-size:15px} .tile .v{font-size:22px} th,td{padding:8px 9px} }
-header.hero{background:linear-gradient(135deg,#142238,#23395B)}
+h1,h2{font-family:var(--f-serif);font-weight:500}
+.card,.tbl-wrap,details.gl,figure.ph{border-radius:0}
+.tile{border-radius:0;background:rgba(110,13,37,0.32);border:1px solid rgba(255,255,255,0.20)}
+.callout{border-radius:0;border-left:3px solid var(--brand);background:var(--brand-soft)}
+.igs-subbar{background:rgba(10,10,10,0.94);border-bottom:1px solid rgba(152,27,57,0.42);padding:10px 24px;display:flex;align-items:center;gap:12px;flex-wrap:wrap;color:#fff;font:500 11px/1 var(--f-body);letter-spacing:.12em;text-transform:uppercase}
+.igs-subbar a{color:#fff;text-decoration:none;padding:5px 10px;border:1px solid rgba(255,255,255,0.20);background:rgba(255,255,255,0.05)}
+.igs-subbar a.p{border-color:rgba(180,56,85,0.65);background:rgba(110,13,37,0.45)}
+.igs-subbar a:hover{border-color:#fff;background:#981B39}
+header.hero{background:linear-gradient(112deg,#060506 0%,#14060A 48%,#6E0D25 100%);border-bottom:1px solid rgba(152,27,57,0.5)}
 </style>
 </head>
 <body>
-<div style="background:#1A2744;padding:10px 16px;font:500 13px/1.4 system-ui,sans-serif"><a href="/igs-research/#sector" style="color:#DFC08A;text-decoration:none">← IGS Research · Reports</a></div>
+<div class="igs-subbar">
+  <a class="p" href="https://ingyu-song.github.io/igs-partners/">← IGS Partners</a>
+  <a href="/igs-research/#sector">← IGS Research</a>
+  <span style="margin-left:auto;opacity:.72">IGS PARTNERS · RESEARCH DIVISION</span>
+</div>
 <header class="hero">
   <div class="wrap">
     <div class="kicker">Industry primer · Commercial aerospace aftermarket · 기관 수급 분석 포함 · 31 Oct 2026 기준</div>
