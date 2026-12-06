@@ -557,11 +557,31 @@ button { font: inherit; color: inherit; cursor: pointer; }
   background: #080808;
   color: rgba(255, 255, 255, 0.56);
   border-top: 1px solid rgba(110, 13, 37, 0.45);
-  padding: 22px 0;
+  padding: 26px 0 30px;
   font-size: 12px;
 }
 .igs-footer__in { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
 .igs-footer__brand { display: inline-flex; align-items: center; gap: 9px; color: #FFFFFF; font-size: 11px; letter-spacing: 0.16em; }
+.igs-disclosure {
+  margin-top: 18px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.10);
+}
+.igs-disclosure__title {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.68);
+  margin-bottom: 6px;
+}
+.igs-disclosure__body {
+  margin: 0;
+  font-size: 11px;
+  line-height: 1.65;
+  color: rgba(255, 255, 255, 0.46);
+  max-width: 112ch;
+}
 
 @media (max-width: 820px) {
   .author-hero__in { grid-template-columns: 1fr; }

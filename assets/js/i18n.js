@@ -53,8 +53,10 @@
       'preview.back':     '← IGS Research로 돌아가기',
       'preview.title':    '문서 미리보기',
       'preview.fallback': 'PDF가 표시되지 않는 경우 다운로드 버튼을 이용해 주십시오.',
-      'footer.note':      'IGS Partners 산하 퍼블릭 리서치 아카이브 · 정보 제공 목적이며 투자 권유가 아닙니다',
-      'disclaimer':       '본 리서치는 공개된 뉴스 및 시장 정보를 기반으로 작성된 정보 제공 목적의 자료이며, 투자 권유 또는 법적 조언이 아닙니다. 수록된 수치 및 분석은 추정치를 포함하며 실제와 다를 수 있습니다. IGS Partners / IGS Research는 본 자료의 활용으로 인한 결과에 대해 책임을 지지 않습니다.'
+      'footer.note':      '가상 모델 PE 펀드 산하 퍼블릭 리서치 아카이브 · 정보 제공 목적이며 투자 권유가 아닙니다',
+      'disclosure.title': '중요 고지사항 (IMPORTANT DISCLOSURE)',
+      'disclosure.body':  'IGS Partners 및 IGS Research는 교육, 투자 분석 연습 및 개인 포트폴리오 시연 목적으로 구축된 가상의 사모펀드(PE) 모델 펀드 및 리서치 플랫폼입니다. IGS Partners는 어떠한 관할권에서도 등록·인가된 법인, 자산운용사 또는 투자자문업자가 아니며, 외부 자금을 운용하거나 투자자를 모집하지 않습니다. 본 웹사이트에 수록된 리서치, 모델 및 펀드 설정은 정보 제공 및 시뮬레이션 목적이며, 어떠한 내용도 투자 권유, 자문 또는 금융상품 매매의 청약을 구성하지 않습니다.',
+      'disclaimer':       '중요 고지사항: IGS Partners 및 IGS Research는 교육·분석 및 개인 포트폴리오 목적의 가상 사모펀드(PE) 모델 플랫폼이며, 등록·인가된 자산운용사 또는 투자자문업자가 아닙니다. 본 리서치는 공개된 정보에 기반한 정보 제공 목적의 자료로, 투자 권유나 법적 조언이 아니며 수록된 추정치와 실제 결과는 다를 수 있습니다.'
     },
     en: {
       'parent.back':      '← IGS Partners',
@@ -103,8 +105,10 @@
       'preview.back':     '← Back to IGS Research',
       'preview.title':    'Document Preview',
       'preview.fallback': 'If the PDF does not render inline, use the Download button above.',
-      'footer.note':      'Public Research Division of IGS Partners · Informational only, not investment advice',
-      'disclaimer':       'This research is prepared solely for informational purposes based on publicly available news and market data, and does not constitute investment advice or legal counsel. Figures and analysis include estimates and may differ from actual results. IGS Partners / IGS Research accepts no liability for outcomes arising from use of this material.'
+      'footer.note':      'Public Research Archive of a Hypothetical Model PE Fund · Informational only, not investment advice',
+      'disclosure.title': 'IMPORTANT DISCLOSURE',
+      'disclosure.body':  'IGS Partners and IGS Research represent a hypothetical private equity model fund and personal investment research platform created solely for educational, analytical, and portfolio demonstration purposes. IGS Partners is not a registered legal entity, licensed fund management company, or regulated investment adviser in any jurisdiction, does not manage third-party capital, and does not solicit or accept investments. All research, models, and fund structures presented on this website are for informational and illustrative purposes only and do not constitute investment advice, an offer to sell, or a solicitation to buy any security.',
+      'disclaimer':       'Important Disclosure: IGS Partners and IGS Research operate as a hypothetical private equity model fund and personal research platform for educational and portfolio demonstration purposes only; IGS Partners is not a registered entity or licensed investment adviser. This report is prepared solely for informational purposes based on public sources and does not constitute investment advice or a solicitation of any financial instrument.'
     },
     zh: {
       'parent.back':      '← IGS Partners',
@@ -153,8 +157,10 @@
       'preview.back':     '← 返回 IGS Research',
       'preview.title':    '文档在线预览',
       'preview.fallback': '若浏览器未能直接渲染 PDF，请点击右上角下载按钮查看。',
-      'footer.note':      'IGS Partners 旗下公开投研档案库 · 仅供参考，不构成任何投资建议',
-      'disclaimer':       '本研究报告基于公开新闻及市场信息整理，仅供信息参考，不构成任何投资建议或法律意见。文中数据与分析包含估算成分，可能与实际情况存在差异。IGS Partners / IGS Research 对使用本资料产生的任何后果不承担责任。'
+      'footer.note':      '虚拟模型私募股权基金旗下公开投研档案库 · 仅供参考，不构成任何投资建议',
+      'disclosure.title': '重要声明 (IMPORTANT DISCLOSURE)',
+      'disclosure.body':  'IGS Partners 与 IGS Research 系仅为教学研究、投资分析实践及个人作品展示目的而设立的虚拟私募股权（PE）模型基金与投研平台。IGS Partners 并非任何司法管辖区内注册或持牌的法律实体、基金管理人或投资顾问机构，不管理任何第三方资金，亦不面向公众或机构募集资金。本网站收录的研究报告、估值模型与基金设定均仅作信息参考与模拟演示之用，不构成任何投资建议、要约或金融产品买卖招揽。',
+      'disclaimer':       '重要声明：IGS Partners 与 IGS Research 系为教学研究与个人作品展示设立的虚拟私募股权（PE）模型平台，并非注册或持牌的资产管理人或投资顾问。本研究报告仅基于公开信息整理，仅供信息参考，不构成任何投资建议或法律意见，文中估算与实际结果可能存在差异。'
     }
   };
 
