@@ -5,16 +5,26 @@
 - id: semianalysis-stock-pitch-2026
   title: "SemiAnalysis x Nanyang Capital Stock Pitch Challenge 2026"
   subtitle: "Odyssey Capital — Nitto Boseki (TYO: 3110)"
-  date: 2026-10-18
+  date: 2026-11-14
+  badge: "3rd Place (2nd Runner Up)"
   tags: [Equity Research, Semiconductors, Valuation]
-  summary: "SemiAnalysis x Nanyang Capital Stock Pitch Challenge 2026 참가. Nitto Boseki(닛토보)에 대해 SELL 의견, 목표주가 ¥2,392(-20%) 제시. 밸류에이션은 SOTP 기반, DCF로 검증."
-  summary_en: "Submission to the SemiAnalysis x Nanyang Capital Stock Pitch Challenge 2026. Initiated coverage on Nitto Boseki, the dominant T-glass supplier to AI chip packaging, with a SELL rating and a ¥2,392 target price (20.0% downside), based on a Sum-of-the-Parts relative valuation cross-checked with a DCF Monte Carlo simulation and sensitivity analysis."
-  summary_zh: "参加 2026 年 SemiAnalysis × Nanyang Capital 股票路演大赛作品。针对 AI 芯片封装核心 T-Glass 供应商日东纺 (Nitto Boseki, TYO: 3110) 给出卖出 (SELL) 评级及 ¥2,392 目标价（下行空间 20%），以分部估值法 (SOTP) 为主并用 DCF 蒙特卡洛与敏感性分析交叉验证。"
+  summary: "SemiAnalysis x Nanyang Capital Stock Pitch Challenge 2026에서 Odyssey Capital 팀으로 3위(2nd Runner Up, S$1,000) 수상. AI 패키징용 T-Glass 핵심 공급사 Nitto Boseki(TYO: 3110)에 대해 SELL 의견 제시(초기 목표주가 ¥2,392 / -20.0% 달성 후, 2Q27 실적 반영 파이널 업데이트 목표주가 ¥2,009 / -16.3%, 연환산 IRR 35.2%). SOTP 상대가치 평가 기반, DCF 및 10,000회 몬테카를로 시뮬레이션으로 검증."
+  summary_en: "Placed 3rd (2nd Runner Up, S$1,000) as Team Odyssey Capital in the SemiAnalysis x Nanyang Capital Stock Pitch Challenge 2026. Maintained a SELL rating on Nitto Boseki (TYO: 3110), the dominant T-glass supplier for AI chip packaging—after the stock hit our initial ¥2,392 (-20.0%) target within three weeks, we updated our finals valuation post-2Q27 earnings to a ¥2,009 target price (-16.3% downside, 35.2% annualised IRR), anchored on SOTP relative valuation and cross-checked with DCF and 10,000-iteration Monte Carlo simulation."
+  summary_zh: "代表 Odyssey Capital 团队荣获 2026 年 SemiAnalysis × Nanyang Capital 股票路演大赛第 3 名 (2nd Runner Up，奖金 S$1,000)。针对 AI 芯片封装核心 T-Glass 供应商日东纺 (Nitto Boseki, TYO: 3110) 维持卖出 (SELL) 评级：首轮 ¥2,392 (-20.0%) 目标价于三周内达成后，决赛结合 2Q27 财报将目标价下调至 ¥2,009（下行空间 16.3%，年化 IRR 35.2%），以分部估值法 (SOTP) 为核心并用 DCF 及 10,000 次蒙特卡洛模拟交叉验证。"
+  photos:
+    - file: semianalysis-2026-nittobo-award.jpg
+      caption: "3rd Place (2nd Runner Up, S$1,000) — Odyssey Capital · SemiAnalysis × Nanyang Capital Stock Pitch Challenge 2026"
+      caption_ko: "3위 수상 (2nd Runner Up, S$1,000) — Odyssey Capital · SemiAnalysis × Nanyang Capital Stock Pitch Challenge 2026"
+      caption_en: "3rd Place (2nd Runner Up, S$1,000) — Odyssey Capital · SemiAnalysis × Nanyang Capital Stock Pitch Challenge 2026"
+      caption_zh: "第 3 名获奖合影 (2nd Runner Up, S$1,000) — Odyssey Capital · 2026 SemiAnalysis × Nanyang Capital 股票路演大赛"
   files:
+    - label: "Nittobo — Final Presentation Deck (42p)"
+      file: semianalysis-2026-nittobo-presentation.pdf
+      type: pdf
     - label: "Nittobo — Written Report"
       file: semianalysis-2026-nittobo-report.pdf
       type: pdf
-    - label: "Nittobo — Financial Model"
+    - label: "Nittobo — Financial Model (Updated Nov 2026)"
       file: semianalysis-2026-nittobo-model.xlsx
       type: xlsx
 
