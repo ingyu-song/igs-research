@@ -186,7 +186,7 @@ title: IGS Research — IGS Partners
       <div class="sa-list">
         {% for post in posts %}
         {% if post.download_file %}
-        <a href="{{ post.download_file | relative_url }}" download="{{ post.download_name | default: 'report.pptx' }}" class="sa-card">
+        <a href="{{ post.download_file | relative_url }}" download="{{ post.download_name | default: 'report.pdf' }}" class="sa-card">
         {% else %}
         <a href="{{ post.url | relative_url }}" class="sa-card">
         {% endif %}
@@ -227,7 +227,7 @@ title: IGS Research — IGS Partners
               {% if post.file_badge %}<span class="pf-tag">{{ post.file_badge }}</span>{% endif %}
             </div>
             {% if post.download_file %}
-              <span class="sa-card__cta" data-i18n="btn.downloadPptx">PPTX 다운로드 ↓</span>
+              <span class="sa-card__cta" data-i18n="btn.downloadPdf">PDF 다운로드 ↓</span>
             {% else %}
               <span class="sa-card__cta" data-i18n="btn.readReport">리포트 읽기 →</span>
             {% endif %}
