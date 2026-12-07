@@ -1,5 +1,61 @@
 [
   {
+    "title": "'입점'서 '투자자'로…파라다이스, 제주 판 키운다",
+    "summary": "파라다이스가 제주 카지노가 입점한 메종글래드 제주를 인수하는 사모펀드의 지분 투자자로 참여하여 제주 사업 기반을 확대한다.",
+    "company": "글래드호텔앤드리조트",
+    "acquirer": "파라다이스",
+    "type": "strategic",
+    "tags": [
+      "strategic"
+    ],
+    "ev": null,
+    "deal_stage": "협상",
+    "url": "https://www.joongangenews.com/news/articleView.html?idxno=569495",
+    "date": "2026.12.07"
+  },
+  {
+    "title": "기업은행, KDB생명 인수 검토…\"확정된 사항 없어\"",
+    "summary": "IBK기업은행이 KDB생명의 인수를 검토하고 있으나 아직 확정된 사항은 없다고 밝혔다.",
+    "company": "KDB생명보험",
+    "acquirer": "IBK기업은행",
+    "type": "strategic",
+    "tags": [
+      "strategic"
+    ],
+    "ev": null,
+    "deal_stage": "소문",
+    "url": "https://www.newsian.co.kr/news/articleView.html?idxno=102762",
+    "date": "2026.12.07"
+  },
+  {
+    "title": "파라다이스, 메종글래드 인수에 500억 출자…펀드 활용",
+    "summary": "파라다이스가 코람코자산신탁이 설정한 부동산 펀드에 500억원을 출자하여 제주 메종글래드 호텔의 지분 약 38%를 인수하는 거래를 추진한다.",
+    "company": "글래드호텔앤드리조트",
+    "acquirer": "파라다이스",
+    "type": "acq",
+    "tags": [
+      "acq"
+    ],
+    "ev": "3000억원",
+    "deal_stage": "협상",
+    "url": "https://www.newspost.kr/news/articleView.html?idxno=228182",
+    "date": "2026.12.07"
+  },
+  {
+    "title": "[기획] 다올 품는 유진증권, 인수 자금 '현금 지출' 괜찮을까",
+    "summary": "유진투자증권이 다올투자증권의 인수를 추진하며 자본건전성과 자금 조달 방식에 대한 시장의 관심이 집중되고 있다.",
+    "company": "다올투자증권",
+    "acquirer": "유진투자증권",
+    "type": "strategic",
+    "tags": [
+      "strategic"
+    ],
+    "ev": null,
+    "deal_stage": "협상",
+    "url": "https://www.tleaves.co.kr/news/articleView.html?idxno=10247",
+    "date": "2026.12.07"
+  },
+  {
     "title": "센트로이드, 잭니클라우스GC 인수 추진",
     "summary": "국내 사모펀드(PEF) 운용사인 센트로이드인베스트먼트파트너스가 포스코그룹이 매물로 내놓은 잭니클라우스 골프클럽(GC) 인수를 추진하고 있다.",
     "company": "잭니클라우스 골프클럽",
@@ -1342,62 +1398,6 @@
     "ev": null,
     "deal_stage": "협상",
     "url": "https://www.kpinews.kr/newsView/1065604763642296",
-    "date": "2026.11.24"
-  },
-  {
-    "title": "'중소형 증권사 M&A' 대전 재점화…다올투자證 경영권 매각 수면 위로 [...",
-    "summary": "Sh수협은행이 비은행 사업 확대를 위해 상상인증권 인수를 추진하는 전략적 M&A 딜이다.",
-    "company": "상상인증권",
-    "acquirer": "Sh수협은행",
-    "type": "strategic",
-    "tags": [
-      "strategic"
-    ],
-    "ev": null,
-    "deal_stage": "협상",
-    "url": "https://www.fnnews.com/news/202611241810024588",
-    "date": "2026.11.24"
-  },
-  {
-    "title": "어펄마, 세아FSI 매각 종결…세아그룹 투자로 3.8배 회수",
-    "summary": "사모펀드 운용사 어펄마캐피탈이 보유하고 있던 세아FSI 등 계열사 패키지를 핑거의 특수목적법인 에프지투자2호에 매각하며 엑싯을 완료했다.",
-    "company": "세아FSI",
-    "acquirer": "핑거",
-    "type": "exit",
-    "tags": [
-      "exit"
-    ],
-    "ev": null,
-    "deal_stage": "완료",
-    "url": "https://view.asiae.co.kr/article/2026112418022513133",
-    "date": "2026.11.24"
-  },
-  {
-    "title": "[단독] 다올證 인수전, DB·유진·LF 참전하나",
-    "summary": "DB, 유진, LF가 다올투자증권 인수전에 참여할 가능성이 제기되고 있는 전략적 M&A 딜입니다.",
-    "company": "다올투자증권",
-    "acquirer": "DB, 유진, LF",
-    "type": "strategic",
-    "tags": [
-      "strategic"
-    ],
-    "ev": null,
-    "deal_stage": "소문",
-    "url": "https://www.hankyung.com/article/2026112476371",
-    "date": "2026.11.24"
-  },
-  {
-    "title": "[단독] 'IB 특화' 다올투자증권 경영권 판다",
-    "summary": "다올투자증권이 경영권 매각을 추진 중이며, 인수자는 이를 통해 금융사업 포트폴리오를 확대할 수 있는 전략적 딜이다.",
-    "company": "다올투자증권",
-    "acquirer": null,
-    "type": "strategic",
-    "tags": [
-      "strategic"
-    ],
-    "ev": null,
-    "deal_stage": "소문",
-    "url": "https://www.hankyung.com/article/2026112477551",
     "date": "2026.11.24"
   }
 ]
