@@ -1,0 +1,803 @@
+---
+layout: none
+title: "Physical Security: 물리보안의 10배는 하드웨어 리더가 software 회사로 바뀔 때 나왔다"
+title_en: "Physical Security: 10x Returns Emerged When Hardware Leaders Pivoted to Software"
+title_zh: "物理安防深度框架：硬件龙头向软件订阅转型催生十倍牛股"
+subtitle: "~$380B 물리보안 TAM, Axon vs Motorola Solutions 수익 모델·RPO·SBC 비교, 그리고 사이버 보안과의 1:1 구조 대조"
+subtitle_en: "The ~$380B physical security TAM, comparing Axon vs. Motorola Solutions on recurring mix, RPO, and SBC, and a direct structural comparison with cybersecurity leaders"
+subtitle_zh: "拆解约 $3,800 亿物理安防市场，对比 Axon 与摩托罗拉系统在订阅占比、RPO 与股权激励上的差异，并与网络安全龙头进行逐项对照"
+date: 2026-11-21
+sector: "Security / Public Safety"
+cover_type: "Industry Primer"
+deal_size: "~$380B 물리보안 TAM"
+deal_size_en: "~$380B Security TAM"
+deal_size_zh: "约$3,800亿 安防市场"
+summary: "물리보안은 사이버 보안의 가장 가까운 analog입니다. 경비 인력(Securitas P/S 0.56배)과 범용 카메라는 낮은 멀티플에 머물렀지만, 설치 기반 위에 클라우드 구독을 얹은 Axon(최대 52배)과 Motorola Solutions(7.4배)가 시장을 지배했습니다. Axon의 2026년 −64% 조정은 소프트웨어 성장(+43%)이 유지돼도 높은 멀티플과 SBC 부담이 얼마나 민감한지를 보여줍니다."
+summary_en: "Physical security is cybersecurity's closest analog. While guarding (Securitas, 0.56x P/S) and commodity cameras stay low-multiple, hardware leaders that layered cloud subscriptions—Axon (52x peak) and Motorola Solutions (7.4x)—drove massive returns. Axon's −64% 2026 pullback highlights how high multiples and heavy SBC react to even modest guidance misses."
+summary_zh: "物理安防是网络安全最贴近的类比行业。人力保安与通用摄像头估值低迷，而依托装机基础叠加云订阅的 Axon（最高52倍）与摩托罗拉系统（7.4倍）实现了跨越式重估；Axon 在2026年回调64%，则凸显了高估值与高股权激励对预期变化的高度敏感性。"
+---
+{% raw %}<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Physical Security Industry Primer — IGS Research</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23FFFFFF'/%3E%3Crect x='1' y='1' width='62' height='62' fill='none' stroke='%23141414' stroke-width='2'/%3E%3Crect x='0' y='58' width='64' height='6' fill='%236E0D25'/%3E%3Ctext x='32' y='38' text-anchor='middle' fill='%230A0A0A' font-family='Georgia,serif' font-size='21' font-weight='600' letter-spacing='2'%3EIGS%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;600;700&family=Noto+Serif+KR:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#FFFFFF; --surface:#FFFFFF; --surface-2:#F6F6F6; --ink:#0A0A0A; --muted:#5C5C5C; --faint:#858585;
+  --line:rgba(10,10,10,0.12); --grid:rgba(10,10,10,0.07);
+  --brand:#6E0D25; --brand-dark:#0A0A0A; --brand-soft:rgba(110,13,37,0.08);
+  --s1:#6E0D25; --s1-soft:rgba(110,13,37,0.12); --s2:#181818; --s2-soft:rgba(10,10,10,0.08); --s3:#767676; --s3-soft:rgba(10,10,10,0.06);
+  --good:#6E0D25; --warn:#555555; --crit:#0A0A0A;
+  --bull:#6E0D25; --bull-soft:rgba(110,13,37,0.10); --bear:#1A1A1A; --bear-soft:rgba(10,10,10,0.08);
+  --f-serif:"Cormorant Garamond","Noto Serif KR",Georgia,serif;
+  --f-body:"Inter","Noto Sans KR","Noto Sans SC",system-ui,-apple-system,sans-serif;
+  --f-mono:ui-monospace,"SF Mono",Menlo,monospace;
+  color-scheme:light;
+}
+:root[data-theme="dark"]{
+  --bg:#0E0D0E; --surface:#161516; --surface-2:#1E1C1D; --ink:#F2F0EE; --muted:#B2AEAB; --faint:#86827F;
+  --line:rgba(255,255,255,0.14); --grid:rgba(255,255,255,0.08);
+  --brand:#C84764; --brand-dark:#E06B86; --brand-soft:rgba(152,27,57,0.22);
+  --s1:#C84764; --s1-soft:rgba(152,27,57,0.22); --s2:#E2DEDB; --s2-soft:rgba(255,255,255,0.10); --s3:#8E8A87; --s3-soft:rgba(255,255,255,0.08);
+  --bull:#E06B86; --bull-soft:rgba(152,27,57,0.22); --bear:#B8B4B0; --bear-soft:rgba(255,255,255,0.10);
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:15.5px;line-height:1.65;word-break:keep-all}
+a{color:var(--s1)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 16px 80px}
+header.hero{background:linear-gradient(135deg,var(--brand-dark),var(--brand));color:#fff;padding:40px 0 30px}
+header.hero .wrap{padding-bottom:0}
+.kicker{font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;opacity:.85}
+h1{font-size:clamp(26px,4.4vw,40px);line-height:1.2;margin:8px 0 10px;letter-spacing:-.01em}
+.hero p.lede{max-width:760px;font-size:16.5px;opacity:.95;margin:0 0 22px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.tile{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);border-radius:10px;padding:12px 14px}
+.tile .v{font-size:26px;font-weight:700;font-family:var(--f-mono);line-height:1.15}
+.tile .l{font-size:12.5px;opacity:.9}
+nav.toc{position:sticky;top:0;z-index:5;background:var(--surface);border-bottom:1px solid var(--line)}
+nav.toc .wrap{display:flex;gap:4px;overflow-x:auto;padding:8px 16px;scrollbar-width:none}
+nav.toc a{flex:none;font-size:13px;color:var(--muted);text-decoration:none;padding:5px 10px;border-radius:999px}
+nav.toc a:hover{background:var(--grid);color:var(--ink)}
+section{margin-top:44px}
+h2{font-size:23px;margin:0 0 4px;letter-spacing:-.01em}
+h2 .num{color:var(--brand);font-family:var(--f-mono);font-size:15px;margin-right:8px;vertical-align:2px}
+.sub{color:var(--muted);margin:0 0 18px;max-width:820px}
+h3{font-size:17px;margin:0 0 6px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px}
+.chart-card{padding:14px 14px 8px}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.tag{display:inline-block;font-size:11.5px;font-weight:600;padding:1px 8px;border-radius:999px;background:var(--grid);color:var(--muted);margin:0 4px 4px 0;white-space:nowrap}
+.tag.b{background:var(--bull-soft);color:var(--bull)} .tag.r{background:var(--bear-soft);color:var(--bear)} .tag.k{background:var(--brand-soft);color:var(--brand)}
+.mono{font-family:var(--f-mono);font-variant-numeric:tabular-nums}
+.note{font-size:13px;color:var(--muted)}
+.callout{border-left:4px solid var(--brand);background:var(--surface);padding:14px 16px;border-radius:0 10px 10px 0;margin:14px 0}
+/* TL;DR pills */
+.pill{display:flex;gap:12px;align-items:flex-start}
+.pill .ix{flex:none;width:34px;height:34px;border-radius:50%;background:var(--brand);color:#fff;display:grid;place-items:center;font-weight:700}
+/* bets */
+.meter{height:10px;background:var(--grid);border-radius:999px;overflow:hidden;margin:10px 0 4px}
+.meter > i{display:block;height:100%;background:var(--s1);border-radius:999px}
+.status{font-size:12.5px;font-weight:600;display:inline-flex;align-items:center;gap:6px}
+.dot{width:10px;height:10px;border-radius:50%;display:inline-block}
+/* tables */
+.tbl-wrap{overflow-x:auto;background:var(--surface);border:1px solid var(--line);border-radius:12px}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{padding:10px 12px;text-align:left;vertical-align:top;border-bottom:1px solid var(--grid)}
+th{font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);background:var(--surface-2)}
+td.mono{white-space:nowrap}
+td.n,th.n{text-align:right;font-family:var(--f-mono);font-variant-numeric:tabular-nums;white-space:nowrap}
+tr:last-child td{border-bottom:0}
+.up{color:var(--bull);font-weight:700} .dn{color:var(--bear);font-weight:700}
+.deb td:nth-child(2){background:color-mix(in srgb,var(--bull-soft) 55%,transparent)}
+.deb td:nth-child(3){background:color-mix(in srgb,var(--bear-soft) 55%,transparent)}
+/* charts & diagrams */
+svg text{font-family:var(--f-body)}
+.diagram{width:100%;height:auto;display:block}
+.legend{display:flex;flex-wrap:wrap;gap:14px;font-size:13px;color:var(--muted);margin:0 0 6px}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.sw{width:14px;height:3px;border-radius:2px;display:inline-block}
+.sw.d{width:10px;height:10px;border-radius:50%}
+/* timeline */
+.tl{position:relative;margin-left:8px;padding-left:22px;border-left:2px solid var(--line)}
+.tl .ev{position:relative;margin-bottom:14px}
+.tl .ev::before{content:"";position:absolute;left:-29px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--surface);border:3px solid var(--faint)}
+.tl .ev.pos::before{border-color:var(--bull)} .tl .ev.neg::before{border-color:var(--bear)} .tl .ev.neu::before{border-color:var(--s1)}
+.tl .d{font-family:var(--f-mono);font-size:12.5px;color:var(--muted)}
+/* photos */
+.photos{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+figure.ph{margin:0;background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
+figure.ph.keep{border-top:6px solid var(--s1)}
+figure.ph.sell{border-top:6px solid var(--bear)}
+figure.ph img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block;background:var(--grid)}
+figure.ph.fit img{object-fit:contain;background:#fff}
+figure.ph.wide{grid-column:1/-1}
+figure.ph.wide img{aspect-ratio:auto;max-height:340px}
+figure.ph figcaption{padding:12px 14px 14px;font-size:14px}
+.cap-h{font-weight:700;margin-bottom:4px;font-size:15px}
+.credit{font-size:11.5px;color:var(--faint);margin-top:8px}
+.grp-h{display:flex;align-items:center;gap:10px;margin:26px 0 10px;font-weight:700;font-size:16px}
+.key{display:inline-flex;align-items:center;gap:6px;font-size:13px;color:var(--muted);margin-right:14px}
+.key i{display:inline-block;width:22px;height:6px;border-radius:2px}
+/* glossary */
+details.gl{background:var(--surface);border:1px solid var(--line);border-radius:12px}
+details.gl summary{cursor:pointer;padding:14px 18px;font-weight:700}
+.gl-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:0 22px;padding:0 18px 16px}
+.gl-grid div{padding:8px 0;border-top:1px solid var(--grid);font-size:14px}
+.gl-grid b{font-family:var(--f-mono);color:var(--brand)}
+.src li{margin-bottom:6px;font-size:14px}
+footer{margin-top:50px;font-size:12.5px;color:var(--faint)}
+@media (max-width:600px){ body{font-size:15px} .tile .v{font-size:22px} th,td{padding:8px 9px} }
+h1,h2{font-family:var(--f-serif);font-weight:500}
+.card,.tbl-wrap,details.gl,figure.ph{border-radius:0}
+.tile{border-radius:0;background:rgba(110,13,37,0.32);border:1px solid rgba(255,255,255,0.20)}
+.callout{border-radius:0;border-left:3px solid var(--brand);background:var(--brand-soft)}
+.igs-subbar{background:rgba(10,10,10,0.94);border-bottom:1px solid rgba(152,27,57,0.42);padding:10px 24px;display:flex;align-items:center;gap:12px;flex-wrap:wrap;color:#fff;font:500 11px/1 var(--f-body);letter-spacing:.12em;text-transform:uppercase}
+.igs-subbar a{color:#fff;text-decoration:none;padding:5px 10px;border:1px solid rgba(255,255,255,0.20);background:rgba(255,255,255,0.05)}
+.igs-subbar a.p{border-color:rgba(180,56,85,0.65);background:rgba(110,13,37,0.45)}
+.igs-subbar a:hover{border-color:#fff;background:#981B39}
+header.hero{background:linear-gradient(112deg,#060506 0%,#14060A 48%,#6E0D25 100%);border-bottom:1px solid rgba(152,27,57,0.5)}
+</style>
+</head>
+<body>
+<div class="igs-subbar">
+  <a class="p" href="https://ingyu-song.github.io/igs-partners/">← IGS Partners</a>
+  <a href="/igs-research/#sector">← IGS Research</a>
+  <span style="margin-left:auto;opacity:.72">IGS PARTNERS · RESEARCH DIVISION</span>
+</div>
+<header class="hero">
+  <div class="wrap">
+    <div class="kicker">Industry primer · Physical security · 사이버 멀티플 비교용 analog · 21 Nov 2026 기준</div>
+    <h1>물리보안의 10배는 하드웨어 리더가 software 회사로 바뀔 때 나왔다</h1>
+    <p class="lede">물리보안은 사이버와 가장 가까운 analog입니다. 같은 '보안' 예산이고, 하드웨어에서 구독으로 옮겨 가는 길도 같습니다. 이 업종에서 10배가 된 회사는 TASER를 팔던 Axon(1993)과 무전기를 팔던 Motorola Solutions(1928)입니다. 둘 다 원래 그 시장의 리더였습니다. 반면 경비 인력과 카메라를 파는 회사는 낮은 멀티플에 머물렀습니다. 이 페이지는 TAM, 이익이 모이는 층, 10배의 원천, 그리고 2026년 Axon의 −64% 되돌림이 사이버에 주는 의미를 정리합니다.</p>
+    <div class="tiles">
+      <div class="tile"><div class="v">~$121B</div><div class="l">2025 물리보안 제품 시장 (3개 리서치사 수렴)</div></div>
+      <div class="tile"><div class="v">~$259B</div><div class="l">세계 보안 서비스 (Freedonia, 경비·관제 등)</div></div>
+      <div class="tile"><div class="v">52×</div><div class="l">Axon 시총, 2016말 → 2025.8 고점</div></div>
+      <div class="tile"><div class="v">$1.75B</div><div class="l">Axon ARR, 3Q26 (+40% YoY)</div></div>
+      <div class="tile"><div class="v">−64%</div><div class="l">Axon 고점 대비 현재 (21 Nov 2026)</div></div>
+    </div>
+  </div>
+</header>
+
+<nav class="toc" aria-label="Sections"><div class="wrap">
+  <a href="#tldr">TL;DR</a><a href="#how">작동 원리</a><a href="#size">TAM</a><a href="#chain">Value chain</a><a href="#photos">사진</a><a href="#ten">Ten-bagger 해부</a><a href="#mult">멀티플</a><a href="#deep">Axon vs MSI</a><a href="#vscyber">사이버와 비교</a><a href="#bloom">Bloom 패턴</a><a href="#cyber">사이버 교훈</a><a href="#debate">Bull vs Bear</a><a href="#watch">Signposts</a><a href="#gloss">약어표</a><a href="#sources">Sources</a>
+  <a href="/igs-research/sector/defense/">↗ 국방</a><a href="/igs-research/sector/insurance/">↗ 보험</a>
+</div></nav>
+
+<main class="wrap">
+
+<section id="tldr">
+  <h2><span class="num">01</span>TL;DR — 30초 요약</h2>
+  <p class="sub">물리보안 TAM은 사이버와 비슷한 크기입니다. 하지만 대부분이 사람(경비)과 범용 하드웨어(카메라)라서 낮은 멀티플을 받습니다. 높은 멀티플은 <b>설치 기반 위에 구독 software를 얹은 회사</b>에게만 갔습니다.</p>
+  <div class="grid3">
+    <div class="card pill"><div class="ix">1</div><div><h3>TAM은 사이버와 비슷, 성장은 절반</h3>제품(영상감시·출입통제·침입감지) 시장은 2025년 ~$121B입니다. 연 4.6~7% 성장 전망입니다(MarketsandMarkets·Fortune·GMI). 보안 서비스는 ~$259B이고 연 3.8% 성장 전망입니다(Freedonia). 사이버 ~$249B는 연 ~10% 성장 전망입니다(자체 리서치).</div></div>
+    <div class="card pill"><div class="ix">2</div><div><h3>10배는 하드웨어 리더의 software 전환</h3>Axon은 TASER(전기충격기) 1위였습니다. Body camera와 클라우드 증거관리(Evidence.com)를 묶어 구독으로 팔았습니다. 시총은 2016말→2024말 37배이고, 그중 매출 7.8배, P/S 4.7배입니다. Motorola Solutions는 경찰 무전기 1위였고, 관제 software·영상으로 넓혀 2015말 대비 7.4배가 됐습니다.</div></div>
+    <div class="card pill"><div class="ix">3</div><div><h3>사람·범용 하드웨어는 멀티플이 안 붙는다</h3>경비회사 Securitas의 P/S는 0.56배, 가정 경보 ADT는 0.88배입니다. 카메라 1위 Hikvision은 2011→2020 매출 11배 성장으로 10배가 됐지만, 미국 제재 이후 고점 대비 −49%입니다. 2025년 10월 상장한 Verisure도 고점 대비 −43%입니다.</div></div>
+  </div>
+  <div class="callout"><b>그런데 2026년에는 왜 빠졌나?</b> Axon은 3Q26에 매출이 +28%($909M)였지만 시장 기대에 못 미쳤습니다. 2026 매출 전망을 $3.61–3.63B로 낮췄고(연방 counter-drone 프로젝트 약 $130M 지연), FCF 전망도 $450M에서 $350–400M으로 내렸습니다. 여기에 Skydio(드론) $1.2B 투자로 지분을 37%로 늘린다는 발표와 $1.15B 전환사채 발행이 겹쳤습니다. 주가는 한 주에 −27%였습니다(TIKR, 11.10 종가 $302.54). SBC는 2025년 $610M이었고 2026년에도 $590–620M 가이던스입니다. 분석가들은 SaaS 업종 전반의 하락도 이유로 꼽았습니다. Forward P/E는 2025말 ~82배에서 ~36–44배로 내려왔습니다(TIKR 요약). <b>software 성장(+43%)은 유지됐는데도 멀티플이 절반이 됐습니다.</b></div>
+</section>
+
+<section id="how">
+  <h2><span class="num">02</span>작동 원리 — 물리보안은 어떻게 돈을 버나</h2>
+  <p class="sub">같은 '보안'이라도 돈 버는 방식이 넷으로 나뉩니다. 하드웨어를 한 번 팔기, 설치, 월 관제료, 그리고 데이터·software 구독입니다. 멀티플은 오른쪽으로 갈수록 높아집니다.</p>
+  <div class="grid2">
+    <div class="card">
+      <h3>TAM = 보호할 장소·사람 × 장치 수 × (장치값 + 월 구독료) (직접 그린 diagram)</h3>
+      <svg class="diagram" viewBox="0 0 520 290" role="img" aria-label="Physical security TAM equals sites or officers times devices per site times device price plus recurring subscription">
+        <g font-size="12.5" text-anchor="middle">
+          <rect x="10" y="22" width="140" height="66" rx="10" fill="var(--surface-2)" stroke="var(--line)"/><text x="80" y="48" font-weight="700" fill="var(--ink)">장소·사람</text><text x="80" y="70" fill="var(--muted)" font-size="11">건물·가정·경찰관</text>
+          <text x="163" y="60" fill="var(--muted)" font-size="18">×</text>
+          <rect x="176" y="22" width="120" height="66" rx="10" fill="var(--surface-2)" stroke="var(--line)"/><text x="236" y="48" font-weight="700" fill="var(--ink)">장치 수</text><text x="236" y="70" fill="var(--muted)" font-size="11">카메라·자물쇠·무전기</text>
+          <text x="309" y="60" fill="var(--muted)" font-size="18">×</text>
+          <rect x="322" y="22" width="188" height="66" rx="10" fill="var(--brand-soft)" stroke="var(--brand)"/><text x="416" y="46" font-weight="700" fill="var(--ink)">장치값 + 월 구독료</text><text x="416" y="66" fill="var(--ink)" font-size="11">구독 비중이 커질수록</text><text x="416" y="80" fill="var(--ink)" font-size="11">TAM과 멀티플이 같이 커짐</text>
+        </g>
+        <g font-size="12" fill="var(--ink)">
+          <text x="10" y="128" font-weight="700">Axon이 바꾼 것</text>
+          <text x="10" y="152">① 장치(TASER·body cam)를 묶음 구독으로 팝니다. 경찰관 1명당 월 요금입니다.</text>
+          <text x="10" y="174">② 촬영 영상은 Axon 클라우드(Evidence.com)에 쌓입니다. 옮기기 어렵습니다.</text>
+          <text x="10" y="196">③ 그 위에 AI 보고서 작성, 실시간 관제, 드론을 추가로 팝니다.</text>
+          <text x="10" y="218">④ 3Q26 순매출유지율(NRR) 126%: 기존 고객이 매년 26% 더 씁니다.</text>
+          <text x="10" y="240">→ 사이버의 'sensor + platform + module 추가'와 같은 구조입니다.</text>
+        </g>
+        <text x="10" y="276" font-size="11" fill="var(--muted)">직접 그린 diagram · NRR은 Earnings Whispers 요약(3Q26).</text>
+      </svg>
+    </div>
+    <div class="card">
+      <h3>네 가지 수익 모델과 멀티플 (직접 그린 diagram)</h3>
+      <svg class="diagram" viewBox="0 0 520 290" role="img" aria-label="Four business models from low to high multiple: guarding, hardware, alarm monitoring, software and cloud">
+        <defs><marker id="ahs" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--muted)"/></marker></defs>
+        <line x1="20" y1="250" x2="505" y2="250" stroke="var(--muted)" stroke-width="1.6" marker-end="url(#ahs)"/>
+        <text x="500" y="270" text-anchor="end" font-size="11" fill="var(--muted)">반복 매출·마진 ↑ → 멀티플 ↑</text>
+        <g font-size="12" text-anchor="middle">
+          <rect x="15" y="150" width="110" height="88" rx="10" fill="var(--surface-2)" stroke="var(--line)"/><text x="70" y="174" font-weight="700" fill="var(--ink)">경비 인력</text><text x="70" y="194" fill="var(--muted)" font-size="11">Securitas</text><text x="70" y="226" fill="var(--ink)" font-size="12" font-weight="700">P/S 0.56</text>
+          <rect x="135" y="120" width="110" height="118" rx="10" fill="var(--surface-2)" stroke="var(--line)"/><text x="190" y="144" font-weight="700" fill="var(--ink)">경보·관제</text><text x="190" y="164" fill="var(--muted)" font-size="11">ADT · Verisure</text><text x="190" y="180" fill="var(--muted)" font-size="11">가입자 획득비 큼</text><text x="190" y="226" fill="var(--ink)" font-size="12" font-weight="700">P/S 0.9–2.0</text>
+          <rect x="255" y="90" width="110" height="148" rx="10" fill="var(--surface-2)" stroke="var(--line)"/><text x="310" y="114" font-weight="700" fill="var(--ink)">하드웨어</text><text x="310" y="134" fill="var(--muted)" font-size="11">Assa Abloy·Allegion</text><text x="310" y="150" fill="var(--muted)" font-size="11">Hikvision</text><text x="310" y="226" fill="var(--ink)" font-size="12" font-weight="700">P/S 2.4–3.0</text>
+          <rect x="375" y="30" width="130" height="208" rx="10" fill="var(--brand-soft)" stroke="var(--brand)"/><text x="440" y="54" font-weight="700" fill="var(--ink)">설치기반 + SW</text><text x="440" y="74" fill="var(--ink)" font-size="11">Axon · Motorola Sol.</text><text x="440" y="92" fill="var(--muted)" font-size="11">구독·클라우드·AI</text><text x="440" y="226" fill="var(--ink)" font-size="12" font-weight="700">P/S 5.9–11.6</text>
+        </g>
+        <text x="15" y="20" font-size="11" fill="var(--muted)">P/S는 현재값 (companiesmarketcap, 21 Nov 2026). 직접 그린 diagram.</text>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<section id="size">
+  <h2><span class="num">03</span>TAM — 사이버와 비슷한 크기, 느린 성장</h2>
+  <p class="sub">세 리서치사가 2025년 제품 시장을 $121B 안팎으로 거의 같게 봅니다. 성장률 전망은 4.6%에서 7.0%로 갈립니다. 서비스는 정의가 넓어서 $101B부터 $388B까지 흩어지므로, 가장 많이 인용되는 Freedonia 값을 썼습니다.</p>
+  <div class="grid2">
+    <div class="card chart-card">
+      <h3>물리보안 TAM ($B)</h3>
+      <div class="legend"><span><i class="sw d" style="background:var(--s1)"></i>추정치</span><span><i class="sw d" style="border:2px dashed var(--s1)"></i>전망</span></div>
+      <svg id="tam" class="diagram" viewBox="0 0 520 260" role="img" aria-label="Physical security products 121 billion in 2025 rising to 152 billion in 2030; security services 259 billion rising to 311 billion in 2028"></svg>
+      <p class="note">Source: 제품 — MarketsandMarkets($120.8B → 2030 $151.5B, CAGR 4.6%), Fortune Business Insights($120.8B → 2034 $222.3B, 7.0%), GMI($121.1B → 2035 $201.3B, 5.3%). 서비스 — Freedonia($259B, 연 3.8% → 2028 $311B; 기준연도 미확인).</p>
+    </div>
+    <div class="card chart-card">
+      <h3>보안 TAM 비교 ($B, 2025 전후)</h3>
+      <svg id="cmp" class="diagram" viewBox="0 0 520 260" role="img" aria-label="Comparison: physical security services 259, cyber security 249, physical security products 121, cyber insurance 15"></svg>
+      <p class="note">사이버는 자체 cyber 리서치의 Gartner 인용($248.9B), 사이버보험은 Munich Re(2025 ~$15B). 정의가 서로 다르므로 크기 감만 보십시오.</p>
+    </div>
+  </div>
+  <div class="tbl-wrap" style="margin-top:14px"><table>
+    <thead><tr><th>변수</th><th>TAM을 키우는 쪽</th><th>TAM을 줄이는 쪽</th></tr></thead>
+    <tbody>
+      <tr><td>Software 전환</td><td>영상·출입 데이터의 클라우드 구독, AI 분석. Axon software +43%(3Q26)</td><td>카메라 하드웨어 가격 하락(중국 업체)</td></tr>
+      <tr><td>공공 안전</td><td>경찰 body cam, 실시간 관제, counter-drone. MSI backlog $16.6B(+14%, 3Q26)</td><td>지방정부 예산, 연방 프로젝트 지연(Axon $130M)</td></tr>
+      <tr><td>지정학</td><td>미국·유럽의 중국 장비 배제 → 서방 업체 교체 수요</td><td>Hikvision은 미국 NDAA·Entity List 이후 해외 성장 둔화</td></tr>
+      <tr><td>인력</td><td>경비 인건비 상승 → 원격관제·로봇으로 대체 수요</td><td>경비 서비스 자체는 저성장·저마진</td></tr>
+    </tbody>
+  </table></div>
+  <div class="callout"><b>사이버와 크기 비교:</b> 물리보안(제품 + 서비스 ~$380B)은 사이버(~$249B)보다 큽니다. 그런데 업종 대표 P/S는 0.5~3배이고, 사이버 리더는 17~36배입니다. 물리보안에서 사이버만큼 멀티플을 받은 회사는 Axon 하나였고(2024말 P/S 22.4), 그마저 2026년에 절반이 됐습니다.</div>
+</section>
+
+<section id="chain">
+  <h2><span class="num">04</span>Value chain — 누가 이익을 가져가나</h2>
+  <p class="sub">돈은 설치 기반을 가진 회사로 모였습니다. 카메라는 범용품이 됐고, 데이터를 모으는 software 층이 가치를 가져갔습니다. Power는 추론입니다.</p>
+  <div class="tbl-wrap"><table>
+    <thead><tr><th>층</th><th>어떻게 버나</th><th>누가</th><th>Power (추론)</th></tr></thead>
+    <tbody>
+      <tr><td><b>공공안전 platform</b></td><td>장치 + 클라우드 + AI를 묶은 다년 구독. 고객은 경찰·소방</td><td>Axon, Motorola Solutions</td><td><span class="tag b">강함</span> 설치 기반·데이터 lock-in</td></tr>
+      <tr><td><b>출입통제 · 잠금장치</b></td><td>자물쇠·도어 하드웨어. 건축 사양에 들어가면 교체가 어려움. 인수로 성장</td><td>Assa Abloy, Allegion, dormakaba</td><td><span class="tag b">중상</span> 사양·브랜드</td></tr>
+      <tr><td><b>영상감시 하드웨어</b></td><td>카메라·NVR 판매</td><td>Hikvision, Dahua, Axis(Canon)</td><td><span class="tag r">약함</span> 가격 경쟁, 제재</td></tr>
+      <tr><td><b>VMS · 클라우드 영상</b></td><td>영상관리 software 라이선스·구독</td><td>Genetec(비상장), Verkada(비상장), Avigilon(MSI)</td><td><span class="tag k">커지는 중</span></td></tr>
+      <tr><td><b>경보 · 관제</b></td><td>설치 후 월 관제료. 가입자 획득비가 큼</td><td>ADT, Verisure, Secom</td><td><span class="tag">중간</span> 해지율·획득비</td></tr>
+      <tr><td><b>경비 · 현금수송</b></td><td>인력 시간당 요금</td><td>Securitas, Allied Universal(비상장), Brink's</td><td><span class="tag r">약함</span> 인건비 pass-through</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section id="photos">
+  <h2><span class="num">05</span>사진으로 보는 물리보안의 가치 이동</h2>
+  <p class="sub">위쪽 테두리 색은 그 제품을 만든 회사가 10배를 만들었는지를 뜻합니다.</p>
+  <div><span class="key"><i style="background:var(--s1)"></i>10배를 만든 제품</span><span class="key"><i style="background:var(--faint)"></i>멀티플이 안 붙은 제품</span></div>
+  <div class="photos">
+    <figure class="ph keep">
+      <img loading="lazy" referrerpolicy="no-referrer" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Police_issue_X26_TASER-black.jpg/1280px-Police_issue_X26_TASER-black.jpg" alt="Police-issue X26 TASER conducted energy weapon">
+      <figcaption><div class="cap-h">TASER X26 · Axon의 출발점</div>Axon은 1993년 TASER International로 시작했습니다. 2016년까지는 '전기충격기 회사'였고 시총은 $1.3B였습니다. 이 장치는 지금도 Axon 묶음 구독의 입구입니다. 경찰관 한 명에게 TASER를 팔면 camera·클라우드·AI가 따라 붙습니다.<div class="credit">Photo: Junglecat, Wikimedia Commons, CC BY-SA 3.0</div></figcaption>
+    </figure>
+    <figure class="ph keep">
+      <img loading="lazy" referrerpolicy="no-referrer" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Bernalillo-NM-Sheriff-Body-Worn-Camera.jpg/1280px-Bernalillo-NM-Sheriff-Body-Worn-Camera.jpg" alt="Sheriff's deputy wearing a body-worn camera on her vest">
+      <figcaption><div class="cap-h">Body-worn camera · 경찰 (New Mexico)</div>참고 사진입니다(제조사 미확인). 2014년 Ferguson 사건 이후 미국에서 body camera 도입이 정책 과제가 됐습니다. Axon은 2017년 회사 이름을 바꾸고 camera를 사실상 구독에 묶었습니다. 영상이 Axon 클라우드에 쌓이면서 lock-in이 생겼습니다. ARR $1.75B(3Q26, +40%)의 뿌리입니다.<div class="credit">Photo: KJ.creative, Wikimedia Commons, CC BY-SA 4.0</div></figcaption>
+    </figure>
+    <figure class="ph" style="border-top:6px solid var(--faint)">
+      <img loading="lazy" referrerpolicy="no-referrer" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Hikvision_Building_01.jpg/1280px-Hikvision_Building_01.jpg" alt="Hikvision headquarters buildings in Hangzhou">
+      <figcaption><div class="cap-h">Hikvision 본사 · 항저우</div>세계 최대 CCTV 업체입니다(2001년 설립). 2011→2020 시총 10.2배를 멀티플 없이 매출 11배로 만들었습니다. 그런데 미국 FY2019 NDAA의 정부조달 금지와 2019년 Entity List 지정 이후 고점($95.8B, 2021.2) 대비 −49%입니다. 하드웨어 1위도 정치 위험 앞에서는 멀티플을 지키지 못했습니다.<div class="credit">Photo: Huandy618, Wikimedia Commons, CC0</div></figcaption>
+    </figure>
+    <figure class="ph" style="border-top:6px solid var(--faint)">
+      <img loading="lazy" referrerpolicy="no-referrer" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Yale_Company_Smart_lock_Facial_recognition_doorE.jpg/1280px-Yale_Company_Smart_lock_Facial_recognition_doorE.jpg" alt="Yale smart door lock with facial recognition">
+      <figcaption><div class="cap-h">Yale 스마트 도어락 · Assa Abloy 브랜드</div>Assa Abloy는 1994년 Securitas에서 분리된 Assa와 핀란드 Abloy의 합병으로 생겼습니다. 자물쇠 회사를 계속 사들여 2011→2025 시총 4.8배가 됐습니다. 꾸준하지만 10배는 아닙니다. 고점 대비 −15%로 되돌림도 작습니다.<div class="credit">Photo: Wikimedia Commons, CC BY-SA 4.0 (작성자 표기 없음)</div></figcaption>
+    </figure>
+  </div>
+  <p class="note">사진은 원 출처(Wikimedia Commons)에서 직접 불러옵니다. 인터넷 연결이 있어야 보입니다.</p>
+</section>
+
+<section id="ten">
+  <h2><span class="num">06</span>Ten-bagger 해부 — 누가, 왜, 무엇으로 10배가 됐나</h2>
+  <p class="sub">기준은 2016년 말(Axon이 아직 'TASER 회사'였던 때)입니다. 표는 회사별로 의미 있는 출발점을 썼습니다. 시총(USD, companiesmarketcap) 기준이므로 증자·자사주 매입 효과가 섞여 있습니다.</p>
+  <div class="card chart-card">
+    <div class="legend"><span><i class="sw" style="background:var(--s1)"></i>Axon</span><span><i class="sw" style="background:var(--s2)"></i>Motorola Solutions</span><span><i class="sw" style="background:var(--s3)"></i>Securitas</span></div>
+    <svg id="path" class="diagram" viewBox="0 0 900 330" role="img" aria-label="Market cap indexed to end 2016: Axon peaked near 49x in 2025 and is 18.7x now; Motorola Solutions rose steadily to 6.3x; Securitas stayed near 1 to 1.7x"></svg>
+    <p class="note">2016년 12월 말 = 1.0. 분기 샘플이라 주간 고점(Axon 52.2배, 2025.8)과 조금 다릅니다. Source: companiesmarketcap.com, 21 Nov 2026.</p>
+  </div>
+  <div class="card chart-card" style="margin-top:14px">
+    <h3>기준 시점 대비 고점 시총 배수 (괄호 = 현재 배수)</h3>
+    <svg id="peak" class="diagram" viewBox="0 0 760 340" role="img" aria-label="Peak market cap multiples for physical security companies"></svg>
+    <p class="note">기준: Axon 2016말, Motorola Solutions 2015말, ADT 2018말, Allegion 2013말, 그 외 2011말. Source: companiesmarketcap.com 주간 시총, 21 Nov 2026.</p>
+  </div>
+  <div class="tbl-wrap" style="margin-top:14px"><table>
+    <thead><tr><th>회사 (설립)</th><th>원래 위치</th><th>무엇으로 이겼나</th><th class="n">시총 배수</th><th class="n">P/S 배수</th><th class="n">매출 배수 (implied)</th><th class="n">멀티플 비중</th><th class="n">고점 대비 현재</th></tr></thead>
+    <tbody>
+      <tr><td><b>Axon</b> (1993)</td><td>TASER 1위</td><td>Body cam + 클라우드 구독 묶음, AI·드론 추가</td><td class="n">37.0×</td><td class="n">4.7×</td><td class="n">7.8×</td><td class="n">43%</td><td class="n dn">−64%</td></tr>
+      <tr><td><b>Hikvision</b> (2001)</td><td>중국 CCTV</td><td>저가·대량 생산, 해외 확장</td><td class="n">10.2×</td><td class="n">0.9×</td><td class="n">11.4×</td><td class="n">−5%</td><td class="n dn">−49%</td></tr>
+      <tr><td><b>Motorola Solutions</b> (1928)</td><td>경찰 무전기(LMR) 1위</td><td>관제 software·영상(Avigilon 2018) 인수, 서비스 계약</td><td class="n">6.5×</td><td class="n">3.5×</td><td class="n">1.9×</td><td class="n">66%</td><td class="n">고점 근처</td></tr>
+      <tr><td><b>Assa Abloy</b> (1994)</td><td>유럽 자물쇠</td><td>연쇄 인수, 전자식 잠금 전환</td><td class="n">4.8×</td><td class="n">1.9×</td><td class="n">2.5×</td><td class="n">42%</td><td class="n">−15%</td></tr>
+      <tr><td><b>Allegion</b> (2013 분사)</td><td>미국 자물쇠</td><td>가격 인상, 전자식 잠금</td><td class="n">3.3×</td><td class="n">1.7×</td><td class="n">2.0×</td><td class="n">43%</td><td class="n">−5%</td></tr>
+      <tr><td><b>Securitas</b> (1934)</td><td>경비 인력 1위</td><td>규모. 기술 서비스 비중 확대 시도</td><td class="n">2.9×</td><td class="n">1.8×</td><td class="n">1.7×</td><td class="n">53%</td><td class="n">−18%</td></tr>
+      <tr><td><b>ADT</b> (1874)</td><td>미국 가정 경보</td><td>— (2018 재상장 후 정체)</td><td class="n">1.5×</td><td class="n">1.3×</td><td class="n">1.1×</td><td class="n">—</td><td class="n dn">−27%</td></tr>
+      <tr><td>Verisure (1988)</td><td>유럽 가정 경보</td><td>2025.10 상장</td><td class="n">—</td><td class="n">—</td><td class="n">—</td><td class="n">—</td><td class="n dn">−43%</td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">기간: Axon 2016말→2024말, Hikvision 2011말→2020말, MSI 2015말→2024말, Assa Abloy 2011말→2025말, Allegion 2013말→2025말, Securitas 2011말→2025말, ADT 2018말→2025말. 매출 배수(implied) = 시총 배수 ÷ P/S 배수. 멀티플 비중 = ln(P/S 배수) ÷ ln(시총 배수). Axon은 주식 수가 같은 기간 52M → 76M으로 46% 늘어서 주당 상승은 시총 배수보다 작습니다. MSI는 2011–2015년 주식 수가 약 절반으로 줄었고, 2015년 이후는 거의 같습니다.</p>
+  <div class="callout"><b>패턴:</b> ① 10배는 원래 그 장치의 1위였던 회사가 만들었습니다. 경찰은 이미 TASER와 Motorola 무전기를 쓰고 있었고, 그 신뢰 위에 software가 팔렸습니다. ② 멀티플은 '반복 매출의 질'을 따라갔습니다. 경비(Securitas)와 경보(ADT)는 반복 매출이지만 인건비·획득비가 커서 멀티플이 낮았습니다. ③ 하드웨어 1위(Hikvision)는 매출로 10배가 됐지만 멀티플이 붙지 않았고, 정치 위험에 절반을 잃었습니다. ④ Axon의 10배는 매출과 멀티플이 반씩이었습니다. 그래서 성장이 기대에 못 미치자 멀티플 부분이 먼저 사라졌습니다.</div>
+</section>
+
+<section id="mult">
+  <h2><span class="num">07</span>멀티플 — 지금 무엇이 가격에 들어가 있나</h2>
+  <p class="sub">물리보안 안에서 멀티플 차이는 20배가 넘습니다(Securitas 0.56 vs Axon 11.6). 같은 '보안'이라도 수익 모델이 멀티플을 결정한다는 뜻입니다. 사이버와 가장 직접 비교할 수 있는 곳입니다.</p>
+  <div class="grid2">
+    <div class="card chart-card">
+      <h3>P/S 추이 (연말, 2026 = 현재)</h3>
+      <div class="legend"><span><i class="sw" style="background:var(--s1)"></i>Axon</span><span><i class="sw" style="background:var(--s2)"></i>Motorola Solutions</span><span><i class="sw" style="background:var(--s3)"></i>Securitas</span></div>
+      <svg id="pshist" class="diagram" viewBox="0 0 520 290" role="img" aria-label="Price to sales 2013 to 2026: Axon from 6 to 22.4 in 2024 then 11.6; Motorola from 2.3 to 7.2 then 5.9; Securitas below 0.6"></svg>
+      <p class="note">Source: companiesmarketcap.com P/S ratio (TTM 매출), 21 Nov 2026.</p>
+    </div>
+    <div class="card chart-card">
+      <h3>현재 P/S — 물리보안 vs 사이버 리더</h3>
+      <svg id="psnow" class="diagram" viewBox="0 0 520 400" role="img" aria-label="Current price to sales: CrowdStrike 36, Palo Alto 23.6, Fortinet 16.8, Axon 11.6, Motorola 5.9, others below 3.1"></svg>
+      <p class="note">Source: companiesmarketcap.com, 21 Nov 2026.</p>
+    </div>
+  </div>
+  <div class="tbl-wrap" style="margin-top:14px"><table>
+    <thead><tr><th>회사</th><th class="n">시총 ($B)</th><th class="n">P/S 현재</th><th class="n">P/S 고점 (연말)</th><th class="n">P/E 2025말</th><th>한 줄</th></tr></thead>
+    <tbody>
+      <tr><td>Motorola Solutions</td><td class="n">86.0</td><td class="n">5.88</td><td class="n">7.22 (2024)</td><td class="n">29.6</td><td>3Q26 매출 +12%, backlog $16.6B 사상 최대. 2026 가이던스 상향</td></tr>
+      <tr><td>Hikvision</td><td class="n">48.5</td><td class="n">3.01</td><td class="n">8.77 (2017)</td><td class="n">19.3</td><td>제재 이후 멀티플 1/3</td></tr>
+      <tr><td>Assa Abloy</td><td class="n">41.3</td><td class="n">2.44</td><td class="n">3.13 (2021)</td><td class="n">23.0 (2024)</td><td>꾸준한 인수형 compounder</td></tr>
+      <tr><td>Axon</td><td class="n">23.7</td><td class="n">11.6</td><td class="n">22.4 (2024)</td><td class="n">355 ※</td><td>forward P/E ~31–36배(Zacks·TIKR). 5년 내 최저</td></tr>
+      <tr><td>Secom</td><td class="n">17.8</td><td class="n">1.90</td><td class="n">2.08 (2015)</td><td class="n">21.7 (2026)</td><td>일본 경보·관제 1위</td></tr>
+      <tr><td>Allegion</td><td class="n">15.5</td><td class="n">2.99</td><td class="n">4.14 (2021)</td><td class="n">21.3</td><td>고점 근처</td></tr>
+      <tr><td>Verisure</td><td class="n">11.4</td><td class="n">2.03</td><td class="n">3.89 (2025)</td><td class="n">적자</td><td>2025.10 상장 후 −43%</td></tr>
+      <tr><td>Securitas</td><td class="n">8.9</td><td class="n">0.56</td><td class="n">0.61 (2017)</td><td class="n">14.9 (2024)</td><td>인력 사업의 한계</td></tr>
+      <tr><td>ADT</td><td class="n">7.2</td><td class="n">0.88</td><td class="n">1.36 (2022)</td><td class="n">11.2</td><td>가입자 획득비 부담</td></tr>
+      <tr><td>Brink's</td><td class="n">4.7</td><td class="n">0.76</td><td class="n">1.23 (2019)</td><td class="n">n/a</td><td>현금수송</td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">※ Axon의 trailing P/E는 SBC 등으로 GAAP 이익이 작아 의미가 약합니다. Zacks는 forward 12개월 P/E 30.7배(업종 33.1배), TIKR 요약은 11.6 종가 기준 36배로 적었습니다.</p>
+</section>
+
+<section id="deep">
+  <h2><span class="num">08</span>Axon vs Motorola Solutions — 같은 경찰 고객, 다른 돈 버는 방식</h2>
+  <p class="sub">두 회사는 같은 고객(경찰·소방·정부)에게 팔고, 서로의 경쟁사로 10-K에 이름을 올립니다. 그런데 Axon은 <b>하드웨어를 구독에 녹인 SaaS형</b>이고, Motorola Solutions(MSI)는 <b>인프라를 깔고 서비스 계약을 얹는 설치기반형</b>입니다. 아래 숫자는 모두 각 사 FY2025 10-K와 3Q26 10-Q(SEC)에서 직접 가져왔습니다.</p>
+  <div class="grid2">
+    <div class="card">
+      <h3>Axon: 장치 + 클라우드를 묶은 5~10년 구독 (직접 그린 diagram)</h3>
+      <svg class="diagram" viewBox="0 0 520 270" role="img" aria-label="Axon money flow: agency signs multi-year bundle, devices delivered up front, software billed over the contract">
+        <defs><marker id="ahx" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--muted)"/></marker></defs>
+        <g font-size="12" text-anchor="middle">
+          <rect x="10" y="14" width="150" height="56" rx="10" fill="var(--surface-2)" stroke="var(--line)"/><text x="85" y="38" font-weight="700" fill="var(--ink)">경찰서·정부</text><text x="85" y="56" fill="var(--muted)" font-size="11">예산 배정 · 공개입찰</text>
+          <rect x="185" y="14" width="150" height="56" rx="10" fill="var(--brand-soft)" stroke="var(--brand)"/><text x="260" y="38" font-weight="700" fill="var(--ink)">다년 bundle 계약</text><text x="260" y="56" fill="var(--ink)" font-size="11">경찰관 1인당 월 요금</text>
+          <rect x="360" y="14" width="150" height="56" rx="10" fill="var(--surface-2)" stroke="var(--line)"/><text x="435" y="38" font-weight="700" fill="var(--ink)">RPO $10.2B</text><text x="435" y="56" fill="var(--muted)" font-size="11">12개월 내 20–25%만</text>
+          <rect x="60" y="120" width="180" height="58" rx="10" fill="var(--surface-2)" stroke="var(--line)"/><text x="150" y="144" font-weight="700" fill="var(--ink)">Connected Devices 57%</text><text x="150" y="162" fill="var(--muted)" font-size="11">TASER·body cam·드론 · GM 48.7%</text>
+          <rect x="280" y="120" width="180" height="58" rx="10" fill="var(--brand-soft)" stroke="var(--brand)"/><text x="370" y="144" font-weight="700" fill="var(--ink)">Software &amp; Services 43%</text><text x="370" y="162" fill="var(--ink)" font-size="11">Evidence.com·AI · GM 74.0%</text>
+        </g>
+        <g stroke="var(--muted)" stroke-width="1.6" marker-end="url(#ahx)"><line x1="160" y1="42" x2="183" y2="42"/><line x1="335" y1="42" x2="358" y2="42"/><line x1="230" y1="72" x2="170" y2="118"/><line x1="290" y1="72" x2="350" y2="118"/></g>
+        <g font-size="11.5" fill="var(--ink)"><text x="10" y="206">• 장치는 먼저 납품하고 값은 계약 기간에 나눠 받습니다 → contract assets $761M(YE25)</text><text x="10" y="224">• 그래서 성장할수록 현금이 늦게 들어옵니다: 영업현금흐름/매출 7.6%(FY25)</text><text x="10" y="242">• ARR $1.3B(YE25) → $1.75B(3Q26, +40%). ARR에는 warranty·storage가 포함됩니다</text></g>
+        <text x="10" y="264" font-size="10.5" fill="var(--muted)">직접 그린 diagram · Source: Axon FY2025 10-K, 3Q26 10-Q; ARR 3Q26은 Earnings Whispers 요약.</text>
+      </svg>
+    </div>
+    <div class="card">
+      <h3>MSI: 무전 인프라 구축 + 그 위의 서비스·software (직접 그린 diagram)</h3>
+      <svg class="diagram" viewBox="0 0 520 270" role="img" aria-label="Motorola Solutions money flow: systems sold with milestones, then service and software contracts on the installed network">
+        <defs><marker id="ahm" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--muted)"/></marker></defs>
+        <g font-size="12" text-anchor="middle">
+          <rect x="10" y="14" width="150" height="56" rx="10" fill="var(--surface-2)" stroke="var(--line)"/><text x="85" y="38" font-weight="700" fill="var(--ink)">정부·public safety·기업</text><text x="85" y="56" fill="var(--muted)" font-size="11">미국 정부 단일 8%</text>
+          <rect x="185" y="14" width="150" height="56" rx="10" fill="var(--surface-2)" stroke="var(--line)"/><text x="260" y="38" font-weight="700" fill="var(--ink)">시스템 구축 계약</text><text x="260" y="56" fill="var(--muted)" font-size="11">milestone별 매출 인식</text>
+          <rect x="360" y="14" width="150" height="56" rx="10" fill="var(--brand-soft)" stroke="var(--brand)"/><text x="435" y="38" font-weight="700" fill="var(--ink)">Backlog $16.6B</text><text x="435" y="56" fill="var(--ink)" font-size="11">RPO $10.0B (3Q26)</text>
+          <rect x="60" y="120" width="180" height="58" rx="10" fill="var(--surface-2)" stroke="var(--line)"/><text x="150" y="144" font-weight="700" fill="var(--ink)">Products &amp; SI 62%</text><text x="150" y="162" fill="var(--muted)" font-size="11">LMR 무전기·네트워크 · GM 54.0%</text>
+          <rect x="280" y="120" width="180" height="58" rx="10" fill="var(--brand-soft)" stroke="var(--brand)"/><text x="370" y="144" font-weight="700" fill="var(--ink)">Software &amp; Services 38%</text><text x="370" y="162" fill="var(--ink)" font-size="11">관제·영상·유지보수 · GM 47.9%</text>
+        </g>
+        <g stroke="var(--muted)" stroke-width="1.6" marker-end="url(#ahm)"><line x1="160" y1="42" x2="183" y2="42"/><line x1="335" y1="42" x2="358" y2="42"/><line x1="230" y1="72" x2="170" y2="118"/><line x1="290" y1="72" x2="350" y2="118"/></g>
+        <g font-size="11.5" fill="var(--ink)"><text x="10" y="206">• 서비스 GM(47.9%)이 장비(54.0%)보다 낮습니다: 설치·유지보수 인력이 들어갑니다</text><text x="10" y="224">• 그래도 영업이익률은 S&amp;S 27.7% &gt; P&amp;SI 24.3% (판관비가 적음)</text><text x="10" y="242">• 정부 서비스 계약은 해지 편의 조항 때문에 RPO가 backlog보다 작게 잡힙니다</text></g>
+        <text x="10" y="264" font-size="10.5" fill="var(--muted)">직접 그린 diagram · Source: Motorola Solutions FY2025 10-K, 3Q26 10-Q. 세그먼트 GM은 10-K 금액으로 직접 계산.</text>
+      </svg>
+    </div>
+  </div>
+  <div class="tbl-wrap" style="margin-top:14px"><table>
+    <thead><tr><th>항목</th><th>Axon (FY2025)</th><th>Motorola Solutions (FY2025)</th><th>읽는 법</th></tr></thead>
+    <tbody>
+      <tr><td>무엇을 파나</td><td>TASER, body cam·차량 카메라·드론(Connected Devices) + Evidence.com·AI 보고서·실시간 관제 SaaS(Software &amp; Services)</td><td>LMR 무전기·무전 네트워크(Products &amp; Systems Integration) + 911 관제 software·영상보안·유지보수(Software &amp; Services)</td><td>둘 다 '장치 + software' 혼합입니다</td></tr>
+      <tr><td>매출 · 성장</td><td class="mono">$2,780M · +33%</td><td class="mono">$11,682M · +8%</td><td>MSI가 4배 크고, Axon이 4배 빨리 큽니다</td></tr>
+      <tr><td>Software·services 비중</td><td class="mono">43%</td><td class="mono">38%</td><td>비중은 비슷합니다. 차이는 그 안의 마진입니다</td></tr>
+      <tr><td>Gross margin: 장치 / S&amp;S / 전체</td><td class="mono">48.7% / 74.0% / 59.7%</td><td class="mono">54.0% / 47.9% / 51.7%</td><td>Axon의 S&amp;S는 software형(74%), MSI의 S&amp;S는 서비스형(48%)</td></tr>
+      <tr><td>GAAP 영업이익률</td><td class="mono">−2.2% (adj. EBITDA 25.5%)</td><td class="mono">25.6%</td><td>Axon은 R&amp;D 24.6%·SG&amp;A 37.3%로 성장 투자 중</td></tr>
+      <tr><td>SBC (% 매출)</td><td class="mono">$634M · 22.8%</td><td class="mono">$293M · 2.5%</td><td>Axon의 SBC 비율은 CrowdStrike(22.8%)와 같습니다</td></tr>
+      <tr><td>영업현금흐름 (% 매출)</td><td class="mono">$211M · 7.6%</td><td class="mono">$2,837M · 24.3%</td><td>Axon은 장치를 계약 기간에 나눠 받아 현금이 늦습니다</td></tr>
+      <tr><td>RPO (최신)</td><td class="mono">$10.2B (3Q26) · 12개월 내 20–25%</td><td class="mono">$10.0B (3Q26) · 12개월 내 $4.4B(44%)</td><td>금액은 비슷하지만 Axon 쪽 만기가 훨씬 깁니다(최장 ~10년)</td></tr>
+      <tr><td>Backlog / bookings</td><td class="mono">Future contracted bookings $15.8B (3Q26, +39%)</td><td class="mono">Backlog $15.7B (YE25) → $16.6B (3Q26)</td><td>둘 다 매출의 수 년치를 쥐고 있습니다</td></tr>
+      <tr><td>ARR</td><td class="mono">$1.3B (YE25) → $1.75B (3Q26)</td><td>공시 안 함</td><td>MSI는 ARR 대신 backlog로 소통합니다</td></tr>
+      <tr><td>고객</td><td>미국 연방·주·지방 정부, 해외 정부, 기업, 소비자. 미국 매출 83%</td><td>국방 포함 정부, 주·지방 public safety, 기업(학교·병원·경기장). 단일 최대 고객 미국 정부 8%</td><td>둘 다 '세금으로 사는 고객'이 중심입니다</td></tr>
+      <tr><td>계약 위험</td><td>예산 배정(appropriation)·공개입찰, 배치 지연·해지 조항(10-K 명시)</td><td>미국 정부 계약은 모두 해지 편의(termination for convenience) 대상</td><td>2026년 Axon 가이던스 하향 원인이 연방 프로젝트 지연이었습니다</td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">Source: Axon FY2025 10-K(매출·segment gross margin·SBC·현금흐름·RPO $9.9B·ARR 정의), Axon 3Q26 10-Q(RPO $10.2B, 3Q 영업이익 $42.1M), Motorola Solutions FY2025 10-K(segment 매출·gross margin·영업이익·RPO $9.6B·backlog·고객), MSI 3Q26 10-Q(RPO $10.0B). Axon 3Q26 bookings·ARR은 회사 발표 요약(Earnings Whispers·Panabee). MSI 세그먼트 gross margin = 세그먼트 gross margin 금액 ÷ 세그먼트 매출로 직접 계산.</p>
+  <div class="grid2" style="margin-top:14px">
+    <div class="card"><span class="tag k">Axon</span><h3>"하드웨어 할부가 붙은 CrowdStrike"</h3><ul class="note">
+      <li>성장(+33%), SBC 비율(22.8%), GAAP 적자라는 점은 CrowdStrike와 거의 같습니다.</li>
+      <li>다른 점은 매출의 57%가 하드웨어(GM 48.7%)라는 것과, 장치값을 계약 기간에 나눠 받아 현금 전환이 느리다는 것입니다(영업현금흐름/매출 7.6% vs CRWD 33.5%).</li>
+      <li>대신 계약 만기가 길어 RPO가 연환산 매출의 2.8배입니다. 가시성은 사이버보다 높습니다.</li>
+    </ul></div>
+    <div class="card"><span class="tag">Motorola Solutions</span><h3>"정부판 Fortinet"</h3><ul class="note">
+      <li>장비(무전기)가 입구이고, 그 위에 서비스와 software를 얹습니다. 장비 비중이 높고 이익률이 높다는 점에서 Fortinet(장비 33%, 영업이익률 30.7%)과 닮았습니다.</li>
+      <li>성장은 8%로 느리지만 GAAP 영업이익률 25.6%, SBC 2.5%, 영업현금흐름 24.3%로 '이익의 질'은 사이버 리더보다 좋습니다.</li>
+      <li>그래서 P/S 5.9배로, Axon(11.6배)보다 낮고 사이버 대비 훨씬 낮지만 2026년에 무너지지 않았습니다.</li>
+    </ul></div>
+  </div>
+</section>
+
+<section id="vscyber">
+  <h2><span class="num">09</span>사이버와 비교 — 구독 비중, RPO·ARR, 마진, 고객</h2>
+  <p class="sub">질문은 "물리보안 리더도 사이버처럼 구독 기반이고 RPO·ARR이 쌓이는가"입니다. 답은 <b>Axon은 그렇고, MSI는 절반만, 경보·경비 업체는 '반복'이지만 'software'는 아니다</b>입니다. 사이버 3사(CRWD·PANW·FTNT)와 물리보안 5사를 같은 기준으로 놓았습니다.</p>
+  <div class="grid2" style="grid-template-columns:repeat(auto-fit,minmax(min(440px,100%),1fr))">
+    <div class="card chart-card">
+      <h3>반복 매출 비중 (최근 회계연도, %)</h3>
+      <div class="legend"><span><i class="sw d" style="background:var(--s1)"></i>구독·서비스(반복)</span><span><i class="sw d" style="background:var(--faint)"></i>장비·일회성</span></div>
+      <svg id="mixcmp" class="diagram" viewBox="0 0 520 300" role="img" aria-label="Recurring revenue share: CrowdStrike 95, ADT 85, Palo Alto 80, Alarm.com 68, Fortinet 67, Napco 48, Axon 43, Motorola Solutions 38"></svg>
+      <p class="note">CRWD subscription, PANW subscription &amp; support, FTNT service, ADT monitoring &amp; related services, Alarm.com SaaS &amp; license, Napco recurring services(매출총이익에서 역산), Axon·MSI Software &amp; Services. Source: 각 사 최신 10-K.</p>
+    </div>
+    <div class="card chart-card">
+      <h3>RPO ÷ 연환산 분기 매출 (몇 년치 매출이 계약돼 있나)</h3>
+      <svg id="rpocmp" class="diagram" viewBox="0 0 520 300" role="img" aria-label="RPO coverage: Axon 2.8x, CrowdStrike 1.8x, Palo Alto 1.5x, Fortinet 1.1x, Motorola Solutions 0.7x"></svg>
+      <p class="note">RPO ÷ (최근 분기 매출 × 4). Axon 3Q26 $10.2B, CRWD 3Q FY27 $11.7B, PANW 1Q FY27 $21.0B, MSI 3Q26 $10.0B; FTNT는 FY25 RPO $7.18B ÷ FY25 매출. 괄호 = 12개월 안에 매출로 인식될 비중. Source: 각 사 10-Q/10-K.</p>
+    </div>
+    <div class="card chart-card">
+      <h3>GAAP 영업이익률 (최근 회계연도, %)</h3>
+      <svg id="opmcmp" class="diagram" viewBox="0 0 520 260" role="img" aria-label="GAAP operating margin: Fortinet 30.7, Motorola 25.6, ADT 25.5, Alarm.com 13.2, Palo Alto 6.1, Axon -2.2, CrowdStrike -6.1"></svg>
+      <p class="note">FTNT·MSI·ADT·Alarm.com·Axon은 FY2025, CRWD는 FY26(2026.1), PANW는 FY26(2026.7). Source: 각 사 10-K.</p>
+    </div>
+    <div class="card chart-card">
+      <h3>SBC ÷ 매출 (%)</h3>
+      <svg id="sbccmp" class="diagram" viewBox="0 0 520 260" role="img" aria-label="Stock-based compensation as percent of revenue: CrowdStrike 22.8, Axon 22.8, Palo Alto 15.8, Fortinet 4.1, Alarm.com 3.3, Motorola 2.5"></svg>
+      <p class="note">GAAP 적자 뒤에는 SBC가 있습니다. Axon은 이 지표에서 사이버 성장주와 같은 그룹입니다. Source: 각 사 10-K.</p>
+    </div>
+  </div>
+  <div class="tbl-wrap" style="margin-top:14px"><table>
+    <thead><tr><th>회사 (회계연도)</th><th class="n">매출 성장</th><th class="n">반복 비중</th><th class="n">GM 전체 · 반복</th><th class="n">GAAP OPM</th><th class="n">SBC %</th><th class="n">OCF %</th><th class="n">RPO (12개월 내)</th><th>ARR / RMR</th><th class="n">P/S</th></tr></thead>
+    <tbody>
+      <tr><td><b>CrowdStrike</b><br><span class="note">FY26 (1/2026)</span></td><td class="n">+22%</td><td class="n">95%</td><td class="n">74.7% · 79%*</td><td class="n">−6.1%</td><td class="n">22.8%</td><td class="n">33.5%</td><td class="n">$11.7B (46%)</td><td>ARR $6.26B (+27%)</td><td class="n">36.0×</td></tr>
+      <tr><td><b>Palo Alto Networks</b><br><span class="note">FY26 (7/2026)</span></td><td class="n">+24%</td><td class="n">80%</td><td class="n">70.4% · —</td><td class="n">6.1%</td><td class="n">15.8%</td><td class="n">39.7%</td><td class="n">$21.0B (45%)</td><td>NGS ARR (공시)</td><td class="n">23.6×</td></tr>
+      <tr><td><b>Fortinet</b><br><span class="note">FY25 (12/2025)</span></td><td class="n">+14%</td><td class="n">67%</td><td class="n">80.5% · 86.8%</td><td class="n">30.7%</td><td class="n">4.1%</td><td class="n">38.1%</td><td class="n">$7.18B</td><td>—</td><td class="n">16.8×</td></tr>
+      <tr><td><b>Axon</b><br><span class="note">FY25 (12/2025)</span></td><td class="n">+33%</td><td class="n">43%</td><td class="n">59.7% · 74.0%</td><td class="n">−2.2%</td><td class="n">22.8%</td><td class="n">7.6%</td><td class="n">$10.2B (20–25%)</td><td>ARR $1.75B (+40%)</td><td class="n">11.6×</td></tr>
+      <tr><td><b>Motorola Solutions</b><br><span class="note">FY25 (12/2025)</span></td><td class="n">+8%</td><td class="n">38%</td><td class="n">51.7% · 47.9%</td><td class="n">25.6%</td><td class="n">2.5%</td><td class="n">24.3%</td><td class="n">$10.0B (44%)</td><td>— (backlog $16.6B)</td><td class="n">5.9×</td></tr>
+      <tr><td>Alarm.com<br><span class="note">FY25 (12/2025)</span></td><td class="n">+8%</td><td class="n">68%</td><td class="n">66.1% · 86.0%</td><td class="n">13.2%</td><td class="n">3.3%</td><td class="n">n/a</td><td class="n">미공시</td><td>월 과금</td><td class="n">확인 안 함</td></tr>
+      <tr><td>ADT<br><span class="note">FY25 (12/2025)</span></td><td class="n">+5%</td><td class="n">85%</td><td class="n">n/m · ~85%**</td><td class="n">25.5%</td><td class="n">n/a</td><td class="n">n/a</td><td class="n">—</td><td>RMR $359M/월</td><td class="n">0.9×</td></tr>
+      <tr><td>Napco<br><span class="note">FY26 (6/2026)</span></td><td class="n">n/a</td><td class="n">~48%</td><td class="n">59.2% · 90.3%</td><td class="n">n/a</td><td class="n">n/a</td><td class="n">n/a</td><td class="n">—</td><td>월 과금</td><td class="n">~5.4×***</td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">* CRWD subscription GM은 3Q FY27(2026.10) 값. ** ADT의 monitoring 매출 대비 직접원가 기준이며, 가입자 획득비 상각(D&amp;A, 매출의 26.7%)이 빠져 있어 사이버 GM과 비교하면 안 됩니다. *** Napco 시총 $1.10B ÷ FY26 매출 ~$202M(매출총이익과 마진으로 역산), 직접 계산. PANW NGS ARR은 10-K에 공시되지만 이번 추출에서 금액을 확인하지 못했습니다. OCF = 영업현금흐름 ÷ 매출. P/S는 companiesmarketcap(2026.11).</p>
+
+  <div class="tbl-wrap" style="margin-top:14px"><table>
+    <thead><tr><th>고객 유형</th><th>누구</th><th>돈의 성격</th><th>계약 구조</th><th>리스크</th></tr></thead>
+    <tbody>
+      <tr><td><b>사이버 (CRWD·PANW·FTNT)</b></td><td>모든 산업의 기업 + 정부. FTNT는 SMB·통신사도 큼</td><td>IT·보안 운영예산(opex). 사고가 나면 예산이 늘어남</td><td>보통 1–3년 구독. CRWD 비유동 RPO 대부분이 13–36개월 안에 인식</td><td>경기·IT 예산, 경쟁 platform 통합</td></tr>
+      <tr><td><b>Axon · MSI</b></td><td>경찰·소방·911센터·정부(Axon 미국 83%, MSI 미국 정부 8%)</td><td>세금으로 짜인 예산. 의회·시의회 배정(appropriation) 필요</td><td>Axon 5–10년 bundle, MSI 다년 서비스. 정부는 해지 편의 조항</td><td>예산 지연(Axon 2026 연방 $130M 지연), 정치</td></tr>
+      <tr><td><b>Alarm.com · ADT · Napco</b></td><td>가정·소상공인(최종 사용자), dealer·service provider 경유</td><td>가계·소상공인의 월 지출</td><td>월 과금 또는 3년 안팎 관제 계약</td><td>이탈(ADT 연 13.1%), 가입자 획득비</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3 style="margin-top:22px">Axon·MSI 외에 넣은 회사와 이유</h3>
+  <div class="grid3">
+    <div class="card"><span class="tag k">Alarm.com (NASDAQ: ALRM)</span><h3>물리보안에서 가장 '순수 SaaS'</h3><ul class="note">
+      <li><b>왜:</b> 매출의 68%가 SaaS &amp; license이고 그 GM이 86.0%입니다. R&amp;D가 매출의 27%입니다. 숫자만 보면 사이버 회사와 가장 비슷합니다.</li>
+      <li><b>차이:</b> 최종 고객을 직접 갖지 않고 경보 dealer(service provider)를 통해 가입자 수 × 기능으로 월 과금합니다(B2B2C). 성장은 +8%입니다.</li>
+      <li><b>시사점:</b> SaaS 마진만으로는 사이버 멀티플이 안 나옵니다. 성장률과 직접 고객관계가 같이 필요합니다.</li>
+    </ul></div>
+    <div class="card"><span class="tag">ADT (NYSE: ADT)</span><h3>반복 85%인데 P/S 0.9배</h3><ul class="note">
+      <li><b>왜:</b> 반복 매출 비중(85%)이 PANW(80%)보다 높습니다. '구독'이라는 말만으로 멀티플이 정해지지 않는다는 반례입니다.</li>
+      <li><b>차이:</b> 가입자를 얻을 때 장비·설치비를 회사가 대고 자산화한 뒤 상각합니다. D&amp;A가 매출의 26.7%입니다. 매년 매출의 13.1%가 이탈합니다(gross revenue attrition).</li>
+      <li><b>시사점:</b> 사이버에서 볼 것은 구독 비중보다 획득비 회수 기간과 retention(NRR)입니다.</li>
+    </ul></div>
+    <div class="card"><span class="tag">Napco (NASDAQ: NSSC)</span><h3>하드웨어에 구독을 붙인 소형 hybrid</h3><ul class="note">
+      <li><b>왜:</b> 화재·침입 경보용 통신 모듈을 팔고 월 통신 서비스를 붙였습니다(2012년 시작). 서비스는 매출의 ~48%지만 GM 90.3%로 매출총이익의 ~73%입니다.</li>
+      <li><b>차이:</b> 규모가 작고(FY26 매출 ~$202M) dealer·distributor를 통해 팝니다.</li>
+      <li><b>시사점:</b> Axon·Fortinet과 같은 '장비 → 구독' 경로가 작은 회사에서도 멀티플(~5.4배)을 올린다는 사례입니다.</li>
+    </ul></div>
+  </div>
+  <p class="note">비상장이라 표에서 뺀 회사: Verkada(cloud 영상·출입), Genetec(VMS·관제). 둘 다 software 중심 경쟁자로 Axon 10-K 경쟁사 목록에 Genetec이 나옵니다. Hikvision·Assa Abloy·Securitas는 반복 매출 지표(ARR·RPO)를 이런 방식으로 공시하지 않아 이 표에서는 제외했습니다(위 멀티플 섹션 참고).</p>
+
+  <div class="callout"><b>결론:</b> ① <b>구독 기반인가?</b> Axon은 예(software 43%, ARR $1.75B, NRR 126%). MSI는 절반(서비스 38%, ARR 미공시, backlog 중심). 사이버 리더는 80–95%입니다. ② <b>RPO가 쌓이나?</b> 오히려 Axon의 RPO가 연환산 매출의 2.8배로 사이버(1.1–1.8배)보다 많이 쌓여 있습니다. 정부가 5–10년 계약을 하기 때문입니다. 대신 12개월 안에 매출이 되는 비중은 20–25%로 사이버(~45%)의 절반입니다. ③ <b>마진은?</b> 사이버 GM(70–80%)이 물리보안(52–66%)보다 높습니다. 하드웨어 비중 차이입니다. 그런데 GAAP 영업이익률과 현금흐름은 MSI·Fortinet 같은 '장비 + 서비스' 회사가 가장 좋습니다. ④ <b>사이버 멀티플에 주는 뜻:</b> CRWD는 Axon과 SBC·GAAP 수익성이 같은데, 반복 비중·GM·현금전환이 더 좋아 P/S가 3배 높습니다. 그 프리미엄이 정당한지는 결국 ARR 성장(+27%)이 Axon(+40%)보다 느린데도 유지될 수 있느냐에 달려 있습니다.</div>
+</section>
+
+<section id="bloom">
+  <h2><span class="num">10</span>Bloom 패턴 — 10배가 나오는 조건과 물리보안의 대응</h2>
+  <p class="sub">Bloom Energy(2001년 설립)는 AI 데이터센터 전력 부족으로 2년 만에 28배가 됐다가 −55%가 됐습니다. Axon의 경로도 비슷했습니다. 다만 Axon은 충격 하나가 아니라 8년에 걸친 전환이었습니다.</p>
+  <div class="grid2">
+    <div class="card chart-card">
+      <h3>Bloom Energy 시총 (2023말 = 1.0)</h3>
+      <svg id="bloomline" class="diagram" viewBox="0 0 520 260" role="img" aria-label="Bloom Energy market cap indexed to end 2023 rising to about 28x in June 2026 and 12.7x now"></svg>
+      <p class="note">주간 고점 2026-06-20 $93.6B, 현재 $42.1B(−55%). P/S 2.49(2023) → 22.2(현재). Source: companiesmarketcap.com, Fortune(2025.10).</p>
+    </div>
+    <div class="tbl-wrap"><table>
+      <thead><tr><th>조건</th><th>Bloom</th><th>Axon</th></tr></thead>
+      <tbody>
+        <tr><td>① 오래된 리더, 검증된 제품</td><td>2001 설립</td><td>1993 설립, TASER 1위</td></tr>
+        <tr><td>② 비선형 수요 충격</td><td>AI DC 전력</td><td>2014 Ferguson 이후 body cam 정책 수요</td></tr>
+        <tr><td>③ 병목 속 '지금 납품'</td><td>time-to-power</td><td>경찰이 이미 쓰는 공급사, 묶음 구독</td></tr>
+        <tr><td>④ 낮은 출발 멀티플</td><td>P/S 2.5</td><td>P/S 4.7 (2016)</td></tr>
+        <tr><td>⑤ 결과</td><td>28배 → −55%</td><td>52배 → −64%</td></tr>
+      </tbody>
+    </table></div>
+  </div>
+  <div class="callout"><b>읽는 법:</b> Axon은 Bloom 패턴에 하나가 더 있었습니다. 하드웨어를 구독으로 바꿔 <b>매출의 질</b>을 바꿨습니다. 그래서 매출도 7.8배가 됐습니다. 그래도 고점 P/S 22배는 지키지 못했습니다. CrowdStrike의 현재 P/S(36배)는 Axon 고점보다 높습니다.</div>
+</section>
+
+<section id="cyber">
+  <h2><span class="num">11</span>사이버에 주는 교훈 — 3개 산업 나란히</h2>
+  <p class="sub">세 primer에 같은 표를 넣었습니다. 물리보안은 사이버의 '형제 산업'입니다. 하드웨어 → platform → 구독이라는 PANW의 전환과 Axon의 전환이 같은 모양입니다.</p>
+  <div class="tbl-wrap"><table>
+    <thead><tr><th>산업</th><th>TAM (2025)</th><th>10배 리더 (설립)</th><th class="n">출발 P/S</th><th class="n">고점 P/S</th><th>10배의 원천</th><th>고점 후</th></tr></thead>
+    <tbody>
+      <tr><td><b>국방</b></td><td>$2.89T</td><td>Rheinmetall (1889), Hanwha Aero (1977), Saab (1937)</td><td class="n">0.4–0.7</td><td class="n">1.8–8.1</td><td>멀티플 57–86%</td><td class="dn">−27 ~ −75%</td></tr>
+      <tr><td><b>보험</b></td><td>비생명 $4.8T</td><td>Progressive (1937), AJG (1927), Kinsale (2009)</td><td class="n">0.8–5.0</td><td class="n">1.9–9.9</td><td>이익 성장 (멀티플 12–43%)</td><td class="dn">−20 ~ −27%</td></tr>
+      <tr><td><b>물리보안</b></td><td>제품 ~$121B + 서비스 ~$259B</td><td>Axon (1993), Motorola Sol. (1928), Hikvision (2001)</td><td class="n">2.1–8.3</td><td class="n">7.2–22.4</td><td>Axon 매출 7.8× + 멀티플 4.7×</td><td class="dn">−49 ~ −64%</td></tr>
+      <tr><td>참고: Bloom</td><td>AI DC 전력</td><td>Bloom (2001)</td><td class="n">2.5</td><td class="n">22.2</td><td>멀티플 82%</td><td class="dn">−55%</td></tr>
+      <tr><td><b>사이버</b></td><td>~$249B</td><td>PANW (2005), CRWD (2011), FTNT (2000)</td><td class="n">13.3 / 25.0</td><td class="n">현재 23.6 / 36.0</td><td>매출 (멀티플 4–7%)</td><td>−17 ~ −36% (2026.10 고점 대비)</td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">사이버 행: PANW 2012→2025 시총 35.9배 = P/S 1.2배 × 매출 30.6배. CRWD 2019→2025 시총 11.5배 = P/S 1.2배 × 매출 9.6배. Source: companiesmarketcap.com, 21 Nov 2026. 사이버 TAM은 자체 cyber 리서치(Gartner 인용).</p>
+  <div class="grid2" style="margin-top:14px">
+    <div class="card">
+      <h3>물리보안에서 사이버로 옮길 수 있는 것</h3>
+      <ul class="note">
+        <li><b>설치 기반 + 구독 = 멀티플.</b> Axon(TASER → 클라우드)과 PANW(방화벽 장비 → 구독 80%+, 자체 리서치)는 같은 길을 걸었습니다. 같은 보안 TAM 안에서도 이 전환을 한 회사만 높은 멀티플을 받았습니다.</li>
+        <li><b>신뢰가 진입장벽이다.</b> 경찰은 이미 쓰던 공급사에서 새 software를 샀습니다. 사이버에서도 이미 sensor를 깐 platform이 module을 더 팔기 쉽습니다(CRWD Falcon Flex).</li>
+        <li><b>범용 하드웨어는 진다.</b> 카메라(Hikvision)는 매출 11배에도 멀티플이 줄었습니다. 사이버에서 범용 방화벽·안티바이러스가 같은 위치입니다.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>옮길 수 없는 것 (그리고 경고)</h3>
+      <ul class="note">
+        <li><b>사이버 리더는 이미 Axon 고점보다 비싸다.</b> CRWD P/S 36배, PANW 23.6배입니다. Axon은 22.4배(2024말)에서 성장 +28%를 내면서도 절반이 됐습니다.</li>
+        <li><b>SBC.</b> Axon은 2025년 SBC $610M로 매출 대비 크게 희석했고, 이것이 하락 이유로 꼽혔습니다. 사이버 리더도 SBC 비중이 높아 같은 비판에 노출됩니다(회사별 확인 필요).</li>
+        <li><b>사이버는 '적'이 계속 진화한다.</b> 물리보안의 위협(절도·폭력)은 천천히 바뀌지만, 사이버 공격은 AI로 빨라집니다(자체 리서치: breakout 27초). 그래서 사이버 TAM 성장(~10%)이 물리보안(4~7%)보다 빠를 근거가 있습니다.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="tbl-wrap" style="margin-top:14px"><table>
+    <thead><tr><th>CRWD (P/S 36배)가 시총 10배가 되려면</th><th class="n">10년 뒤 P/S</th><th class="n">필요 매출 배수</th><th class="n">연 25% 성장 시 걸리는 기간</th></tr></thead>
+    <tbody>
+      <tr><td>멀티플 유지</td><td class="n">36×</td><td class="n">10×</td><td class="n">10.3년</td></tr>
+      <tr><td>Axon 고점 수준으로 하락</td><td class="n">20×</td><td class="n">18×</td><td class="n">13.0년</td></tr>
+      <tr><td>Axon 현재 수준으로 하락</td><td class="n">12×</td><td class="n">30×</td><td class="n">15.2년</td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">계산: 필요 매출 배수 = 10 × 36 ÷ 미래 P/S. 기간 = ln(배수) ÷ ln(1.25). 희석(SBC)은 무시했습니다. 투자 조언이 아니라 산수입니다.</p>
+</section>
+
+<section id="debate">
+  <h2><span class="num">12</span>Bull vs Bear — 물리보안 업종, 지금</h2>
+  <div class="tbl-wrap deb"><table>
+    <thead><tr><th>Debate</th><th>Bull</th><th>Bear</th><th>What to watch</th></tr></thead>
+    <tbody>
+      <tr><td>Axon 성장</td><td>software +43%, ARR $1.75B(+40%), NRR 126%, AI ARR $100M+ 돌파</td><td>2026 매출 가이던스 하향, 하드웨어 마진 52.1% → 44.6%(counter-drone·메모리 비용)</td><td>4Q26 bookings, 2027 가이던스</td></tr>
+      <tr><td>Axon 자본배분</td><td>Skydio 지분 37%로 드론 platform 확보</td><td>$1.2B 투자 + $1.15B 전환사채, 순부채 ~$1.2B. FCF 전망 하향</td><td>FCF와 SBC 추이</td></tr>
+      <tr><td>Motorola Solutions</td><td>backlog $16.6B 사상 최대, 2026 가이던스 두 번째 상향</td><td>P/S 5.9배로 업종 대비 비쌈. 4Q 가이던스 일부 기대 하회(StockStory)</td><td>software·서비스 비중</td></tr>
+      <tr><td>하드웨어</td><td>서방 공급망 재편으로 비중국 업체 수요</td><td>카메라 가격 경쟁, 메모리 원가 상승</td><td>Hikvision 해외 매출</td></tr>
+      <tr><td>경보·관제</td><td>Verisure 상장으로 업종 재평가 기대</td><td>상장 후 −43%. 가입자 획득비 부담</td><td>해지율, 가입자당 매출</td></tr>
+    </tbody>
+  </table></div>
+  <div class="callout"><b>결정 변수:</b> 물리보안에서 높은 멀티플은 'software 비중 × 성장률'이 유지되는 동안만 지켜졌습니다. 사이버에서도 볼 지표는 TAM 숫자보다 <b>ARR 성장률과 NRR이 둔화되지 않는가</b>입니다.</div>
+</section>
+
+<section id="watch">
+  <h2><span class="num">13</span>Signposts</h2>
+  <div class="tbl-wrap"><table>
+    <thead><tr><th>시점</th><th>이벤트</th><th>왜 중요한가</th></tr></thead>
+    <tbody>
+      <tr><td class="mono">2027.2 전후</td><td>Axon 4Q26 실적, 2027 가이던스 (날짜는 회사 공지 확인)</td><td>멀티플 재평가가 끝났는지</td></tr>
+      <tr><td class="mono">2027.2 전후</td><td>Motorola Solutions 4Q26 실적</td><td>backlog와 software 성장</td></tr>
+      <tr><td class="mono">2027 상반기</td><td>미국 연방·지방 공공안전 예산</td><td>Axon 연방 counter-drone 프로젝트 회복 여부</td></tr>
+      <tr><td class="mono">수시</td><td>Verisure·ADT 가입자 지표</td><td>경보 업종의 멀티플 바닥</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section id="gloss">
+  <h2><span class="num">14</span>약어표 · Who's who</h2>
+  <details class="gl" open><summary>펼치기/접기</summary><div class="gl-grid">
+    <div><b>TAM</b> Total Addressable Market. 이론상 최대 시장 규모.</div>
+    <div><b>ARR</b> Annual Recurring Revenue. 연간 반복 매출.</div>
+    <div><b>NRR</b> Net Revenue Retention. 기존 고객의 올해 매출 ÷ 작년 매출. 100% 초과면 고객당 매출 증가.</div>
+    <div><b>SBC</b> Stock-Based Compensation. 주식보상. 주주 지분을 희석합니다.</div>
+    <div><b>FCF</b> Free Cash Flow. 영업현금흐름 − 설비투자.</div>
+    <div><b>LMR</b> Land Mobile Radio. 경찰·소방용 무전 시스템.</div>
+    <div><b>VMS</b> Video Management Software. 영상관리 software.</div>
+    <div><b>NVR</b> Network Video Recorder. 영상 저장 장치.</div>
+    <div><b>NDAA</b> National Defense Authorization Act. FY2019 NDAA Section 889가 Hikvision 등 장비의 미국 정부조달을 금지.</div>
+    <div><b>Entity List</b> 미국 상무부 수출통제 대상 목록. Hikvision은 2019년 지정.</div>
+    <div><b>Counter-drone</b> 드론 탐지·무력화. Axon은 Dedrone을 인수해 진출.</div>
+    <div><b>P/S · P/E</b> 시가총액 ÷ 매출 · 순이익.</div>
+    <div><b>Axon</b> 1993년 TASER International로 설립, 2017년 Axon으로 개명. TASER·body cam·Evidence.com.</div>
+    <div><b>Motorola Solutions</b> 1928년 Galvin Manufacturing에서 시작한 Motorola의 공공안전 부문. 2011년 분할 후 존속.</div>
+    <div><b>Avigilon</b> 영상감시 업체. 2018년 Motorola Solutions가 인수.</div>
+    <div><b>Skydio</b> 미국 드론 업체(비상장). Axon이 지분 37%로 확대 발표(2026.11).</div>
+    <div><b>Hikvision</b> 2001년 설립된 중국 항저우의 CCTV 업체.</div>
+    <div><b>Assa Abloy</b> 1994년 스웨덴 Assa와 핀란드 Abloy 합병. 세계 최대 잠금장치 업체.</div>
+    <div><b>Allegion</b> 2013년 Ingersoll Rand에서 분사한 잠금장치 업체.</div>
+    <div><b>Securitas</b> 1934년 스웨덴 설립 경비 업체.</div>
+    <div><b>ADT</b> 1874년 American District Telegraph로 시작한 미국 경보 업체.</div>
+    <div><b>Verisure</b> 1988년 Securitas에서 시작한 유럽 가정 경보 업체. 2025년 10월 상장.</div>
+    <div><b>Bloom Energy</b> 2001년 설립 연료전지 업체. 2018년 상장.</div>
+    <div><b>PANW / CRWD / FTNT</b> Palo Alto Networks / CrowdStrike / Fortinet.</div>
+    <div><b>RPO</b> Remaining Performance Obligations. 계약은 됐지만 아직 매출로 인식하지 않은 금액(ASC 606 기준, 10-K/10-Q 주석).</div>
+    <div><b>Backlog</b> 수주잔고. MSI는 해지 가능한 정부 서비스 계약까지 넣어 RPO보다 큽니다.</div>
+    <div><b>Future contracted bookings</b> Axon이 쓰는 지표. 계약된 미래 매출 총액(RPO보다 넓은 정의).</div>
+    <div><b>Contract assets</b> 이미 매출로 인식했지만 아직 청구하지 못한 금액. Axon은 장치를 먼저 주고 계약 기간에 나눠 청구해 이 자산이 큽니다.</div>
+    <div><b>Termination for convenience</b> 정부가 사유 없이 계약을 끝낼 수 있는 조항.</div>
+    <div><b>Appropriation</b> 의회·시의회의 예산 배정. 배정이 늦으면 계약이 있어도 배치가 늦어집니다.</div>
+    <div><b>RMR</b> Recurring Monthly Revenue. ADT의 월 반복 매출.</div>
+    <div><b>Gross revenue attrition</b> 1년 동안 해지로 사라진 반복 매출 비율(ADT 13.1%).</div>
+    <div><b>B2B2C</b> 회사 → 중간 판매자(dealer·service provider) → 최종 소비자로 파는 구조(Alarm.com).</div>
+    <div><b>OCF</b> Operating Cash Flow. 영업활동 현금흐름.</div>
+    <div><b>LMR · P&amp;SI · S&amp;S</b> Land Mobile Radio · Products and Systems Integration · Software and Services (MSI·Axon 세그먼트 이름).</div>
+    <div><b>Alarm.com</b> 2000년 설립 경보·스마트홈 SaaS 플랫폼. dealer를 통해 판매.</div>
+    <div><b>Napco</b> 1969년 설립 미국 경보·출입통제·통신 모듈 업체.</div>
+  </div></details>
+</section>
+
+<section id="sources">
+  <h2><span class="num">15</span>Sources</h2>
+  <div class="grid2">
+    <div class="card"><h3>Internal Research Notes</h3><ul class="src">
+      <li>자체 Cybersecurity Industry Primer 리서치 노트 — 구조, 사이버 TAM($248.9B, Gartner 인용), PANW 구독 80%+, CRWD Falcon Flex, breakout 27초</li>
+    </ul></div>
+    <div class="card"><h3>Online (2025–2026)</h3><ul class="src">
+      <li><a href="https://www.marketsandmarkets.com/Market-Reports/physical-security-market-1014.html">MarketsandMarkets — Physical security market</a></li>
+      <li><a href="https://www.gminsights.com/industry-analysis/physical-security-market/amp">Global Market Insights — Physical security market</a></li>
+      <li><a href="https://freedoniagroup.com/industry-study/global-security-services-market-by-type-market-and-region-12th-edition-3451.htm">Freedonia — Global security services</a></li>
+      <li><a href="https://finviz.com/news/417562/axon-reports-record-q3-2026-revenue-of-909-million-up-28-year-over-year">Axon Q3 2026 press release (via Finviz)</a></li>
+      <li><a href="https://www.earningswhispers.com/article/AXON/r2138">Earnings Whispers — Axon Q3 2026 (ARR, NRR, Skydio)</a></li>
+      <li><a href="https://www.tikr.com/blog/axon-sinks-27-in-a-week-to-a-new-52-week-low-is-the-selling-overdone">TIKR — Axon sinks 27% in a week (2026.11)</a></li>
+      <li><a href="https://zacks.com/stock/news/3025433/axon-enterprise-q3-earnings-miss-estimates-as-margins-narrow">Zacks — Axon Q3 miss, margins</a></li>
+      <li><a href="https://www.sec.gov/Archives/edgar/data/0000068505/000006850526000041/msiq32026pressrelease.htm">SEC 8-K — Motorola Solutions Q3 2026</a></li>
+      <li><a href="https://fortune.com/2025/10/16/bloom-energy-stock-fuel-cells-ai-data-center-power/">Fortune — Bloom Energy (2025.10)</a></li>
+      <li><a href="https://companiesmarketcap.com/security-protection-services/largest-companies-by-market-cap/">companiesmarketcap.com — 시총·P/S·P/E·주식 수 이력 (21 Nov 2026 조회)</a></li>
+      <li><a href="https://www.sec.gov/Archives/edgar/data/1069183/000162828026011360/axon-20251231.htm">Axon FY2025 10-K</a> · <a href="https://www.sec.gov/Archives/edgar/data/1069183/000162828026071242/axon-20260930.htm">3Q26 10-Q</a></li>
+      <li><a href="https://www.sec.gov/Archives/edgar/data/68505/000006850526000010/msi-20251231.htm">Motorola Solutions FY2025 10-K</a> · <a href="https://www.sec.gov/Archives/edgar/data/68505/000006850526000044/msi-20261003.htm">3Q26 10-Q</a></li>
+      <li><a href="https://www.sec.gov/Archives/edgar/data/1535527/000153552726000010/crwd-20260131.htm">CrowdStrike FY26 10-K</a> · <a href="https://www.sec.gov/Archives/edgar/data/1535527/000153552726000038/crwd-20261031.htm">3Q FY27 10-Q</a></li>
+      <li><a href="https://www.sec.gov/Archives/edgar/data/1327567/000132756726000023/panw-20260731.htm">Palo Alto Networks FY26 10-K</a> · <a href="https://www.sec.gov/Archives/edgar/data/1327567/000132756726000033/panw-20261031.htm">1Q FY27 10-Q</a></li>
+      <li><a href="https://www.sec.gov/Archives/edgar/data/1262039/000126203926000007/ftnt-20251231.htm">Fortinet FY2025 10-K</a></li>
+      <li><a href="https://www.sec.gov/Archives/edgar/data/1459200/000145920026000005/alrm-20251231.htm">Alarm.com FY2025 10-K</a> · <a href="https://www.sec.gov/Archives/edgar/data/1703056/000170305626000022/adt-20251231.htm">ADT FY2025 10-K</a> · <a href="https://www.sec.gov/Archives/edgar/data/69633/000110465926100081/nssc-20260630x10k.htm">Napco FY2026 10-K</a></li>
+      <li><a href="https://www.panabee.com/news/axon-enterprise-earnings-q3-2026">Panabee — Axon 3Q26 (future contracted bookings $15.8B)</a></li>
+    </ul><p class="note">리서치사 시장 규모는 유료 보고서의 공개 요약입니다. Freedonia $259B의 기준연도는 확인하지 못했습니다. StockAnalysis는 bot 확인 화면 때문에 열지 못했습니다.</p></div>
+  </div>
+  <footer>중요 고지사항: IGS Partners 및 IGS Research는 교육·분석 및 개인 포트폴리오 목적의 가상 사모펀드(PE) 모델 플랫폼이며, 등록·인가된 자산운용사 또는 투자자문업자가 아닙니다. 본 리포트는 교육·연구용 요약이며 투자 권유가 아닙니다. 수치는 출처의 정의(명목 USD, TTM 매출, reported EPS)를 따르며 데이터 제공처마다 정의가 다릅니다.</footer>
+</section>
+
+</main>
+
+<script>
+/* ---------- Primer: tiny static chart library. Draws once; redraws on colour-scheme change. ---------- */
+const Primer=(function(){
+  const NS="http://www.w3.org/2000/svg";
+  const css=n=>getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+  const col=c=>c&&c.startsWith('--')?css(c):c;
+  const el=(tag,a,p,txt)=>{const e=document.createElementNS(NS,tag);for(const k in a)e.setAttribute(k,a[k]);if(txt!=null)e.textContent=txt;if(p)p.appendChild(e);return e;};
+  const vb=s=>s.viewBox.baseVal;
+  const fmt=(v,d)=>typeof v==='number'?v.toFixed(d==null?(Math.abs(v)<20&&v%1?2:0):d):v;
+  const jobs=[];const reg=f=>{jobs.push(f);f();};
+
+  /* bars(id,{data:[[label,value,'a'|'f']], max, ticks:[..], band:{at:label,lo,hi,label}, color:'--s1', dec}) */
+  function bars(id,o){reg(()=>{const s=document.getElementById(id);s.innerHTML='';const {width:W,height:H}=vb(s);
+    const L=40,R=o.band?80:10,T=18,B=32,max=o.max||Math.max(...o.data.map(d=>d[1]))*1.15,c=col(o.color||'--s1');
+    const y=v=>T+(H-T-B)*(1-v/max);
+    (o.ticks||[0,max/2,max]).forEach(g=>{el('line',{x1:L,x2:W-R,y1:y(g),y2:y(g),stroke:css('--grid')},s);el('text',{x:L-6,y:y(g)+4,'text-anchor':'end','font-size':11,fill:css('--muted')},s,fmt(g,0));});
+    const bw=(W-L-R)/o.data.length;
+    o.data.forEach((d,i)=>{const [lab,v,k]=d;const x=L+i*bw+bw*.2,w=bw*.6,a=k!=='f';
+      el('rect',{x,y:y(v),width:w,height:y(0)-y(v),rx:4,fill:a?c:'transparent',stroke:c,'stroke-width':a?0:2,'stroke-dasharray':a?'':'5 4'},s);
+      el('text',{x:x+w/2,y:y(v)-6,'text-anchor':'middle','font-size':12,'font-weight':700,fill:css('--ink')},s,fmt(v,o.dec));
+      el('text',{x:x+w/2,y:H-B+18,'text-anchor':'middle','font-size':11.5,fill:css('--muted')},s,lab);
+      if(o.band&&o.band.at===lab){el('rect',{x:x-3,y:y(o.band.hi),width:w+6,height:y(o.band.lo)-y(o.band.hi),rx:3,fill:css('--s2'),opacity:.85},s);
+        el('text',{x:x+w+8,y:y((o.band.lo+o.band.hi)/2)+4,'font-size':11,fill:css('--ink')},s,o.band.label);}
+    });});}
+
+  /* line(id,{x0,x1 (ms or numbers), y0,y1, yTicks:[..], yFmt, xTicks:[[x,label]], series:[{color,points:[[x,y]]}],
+            markers:[[x,y,label,dx,dy,anchor]], markerColor, notes:[[x,y,text,dx,dy]], refs:[{y,label,color,labelX}], band:{x0,x1,y0,y1,color}}) */
+  function line(id,o){reg(()=>{const s=document.getElementById(id);s.innerHTML='';const {width:W,height:H}=vb(s);
+    const L=46,R=16,T=16,B=36;const X=v=>typeof v==='string'?Date.parse(v):v;
+    const x=v=>L+(W-L-R)*(X(v)-X(o.x0))/(X(o.x1)-X(o.x0)), y=v=>T+(H-T-B)*(1-(v-o.y0)/(o.y1-o.y0));
+    (o.yTicks||[]).forEach(g=>{el('line',{x1:L,x2:W-R,y1:y(g),y2:y(g),stroke:css('--grid')},s);el('text',{x:L-8,y:y(g)+4,'text-anchor':'end','font-size':11,fill:css('--muted')},s,(o.yFmt||(v=>v))(g));});
+    (o.xTicks||[]).forEach(t=>{const xx=x(t[0]);el('line',{x1:xx,x2:xx,y1:T,y2:H-B,stroke:css('--grid'),'stroke-dasharray':'2 4'},s);el('text',{x:xx+4,y:H-B+18,'font-size':11.5,fill:css('--muted')},s,t[1]);});
+    if(o.band){const b=o.band;el('rect',{x:x(b.x0),y:y(b.y1),width:x(b.x1)-x(b.x0),height:y(b.y0)-y(b.y1),fill:col(b.color||'--s2'),opacity:.08},s);}
+    (o.refs||[]).forEach(r=>{el('line',{x1:L,x2:W-R,y1:y(r.y),y2:y(r.y),stroke:col(r.color||'--s2'),'stroke-dasharray':'6 5','stroke-width':1.5},s);
+      el('text',{x:r.labelX!=null?x(r.labelX):L+6,y:y(r.y)-8,'text-anchor':r.labelX!=null?'middle':'start','font-size':11.5,fill:css('--ink')},s,r.label);});
+    (o.series||[]).forEach(se=>{const c=col(se.color||'--s1');
+      el('path',{d:se.points.map((p,i)=>(i?'L':'M')+x(p[0]).toFixed(1)+' '+y(p[1]).toFixed(1)).join(' '),fill:'none',stroke:c,'stroke-width':2.5,'stroke-linejoin':'round','stroke-dasharray':se.dashed?'7 5':''},s);
+      se.points.forEach(p=>el('circle',{cx:x(p[0]),cy:y(p[1]),r:3.5,fill:c,stroke:css('--surface'),'stroke-width':2},s));
+      if(se.endLabel){const p=se.points[se.points.length-1];el('text',{x:x(p[0])-6,y:y(p[1])+20,'text-anchor':'end','font-size':12,'font-weight':700,fill:css('--ink')},s,se.endLabel);}});
+    (o.notes||[]).forEach(n=>el('text',{x:x(n[0])+(n[3]||0),y:y(n[1])+(n[4]||0),'text-anchor':'middle','font-size':11,fill:css('--muted')},s,n[2]));
+    (o.markers||[]).forEach(m=>{el('circle',{cx:x(m[0]),cy:y(m[1]),r:5,fill:col(o.markerColor||'--s2'),stroke:css('--surface'),'stroke-width':2},s);
+      el('text',{x:x(m[0])+(m[3]==null?10:m[3]),y:y(m[1])+(m[4]==null?4:m[4]),'text-anchor':m[5]||'start','font-size':11,fill:css('--ink')},s,m[2]);});
+    (o.texts||[]).forEach(t=>el('text',{x:x(t[0])+(t[3]||0),y:y(t[1])+(t[4]||0),'font-size':12,'font-weight':700,fill:css('--ink'),'text-anchor':t[5]||'start'},s,t[2]));
+  });}
+
+  /* dots(id,{rows:[[label,value]], v0,v1, ticks:[..], tickFmt, current:{v,label}, avg:{v,label}, fmt:(v)=>string, L,R (margins), fs (font size)})
+     sorted by caller; values below current are labelled on the left so text never sits on the connector */
+  function dots(id,o){reg(()=>{const s=document.getElementById(id);s.innerHTML='';const {width:W,height:H}=vb(s);
+    const L=o.L||96,R=o.R||80,T=12,B=30;const x=v=>L+(W-L-R)*(v-o.v0)/(o.v1-o.v0);const rh=(H-T-B)/o.rows.length;
+    (o.ticks||[]).forEach(g=>{el('line',{x1:x(g),x2:x(g),y1:T,y2:H-B,stroke:css('--grid')},s);el('text',{x:x(g),y:H-B+18,'text-anchor':'middle','font-size':11,fill:css('--muted')},s,(o.tickFmt||(v=>v))(g));});
+    if(o.current)el('line',{x1:x(o.current.v),x2:x(o.current.v),y1:T,y2:H-B,stroke:css('--ink'),'stroke-width':2},s);
+    if(o.avg)el('line',{x1:x(o.avg.v),x2:x(o.avg.v),y1:T,y2:H-B,stroke:css('--s2'),'stroke-width':2,'stroke-dasharray':'6 5'},s);
+    o.rows.forEach((r,i)=>{const cy=T+rh*i+rh/2;
+      el('text',{x:L-10,y:cy+4,'text-anchor':'end','font-size':o.fs||12.5,'font-weight':600,fill:css('--ink')},s,r[0]);
+      if(o.current)el('line',{x1:x(o.current.v),x2:x(r[1]),y1:cy,y2:cy,stroke:css('--s1'),'stroke-width':2,opacity:.45},s);
+      el('circle',{cx:x(r[1]),cy,r:7,fill:css('--s1'),stroke:css('--surface'),'stroke-width':2},s);
+      const lab=o.fmt?o.fmt(r[1]):fmt(r[1],2)+(o.current?'  '+((r[1]/o.current.v-1)*100>=0?'+':'')+Math.round((r[1]/o.current.v-1)*100)+'%':'');
+      const left=o.current&&r[1]<o.current.v;el('text',{x:x(r[1])+(left?-14:14),y:cy+4,'text-anchor':left?'end':'start','font-size':o.fs||12,fill:css('--ink'),'font-family':css('--f-mono')},s,lab);});
+  });}
+
+  /* waterfall(id,{items:[[label,value,'d'|'t']], max, min, ticks, caption}) */
+  function waterfall(id,o){reg(()=>{const s=document.getElementById(id);s.innerHTML='';const {width:W,height:H}=vb(s);
+    const L=40,R=10,T=20,B=44,max=o.max,min=o.min||0;const y=v=>T+(H-T-B)*(1-(v-min)/(max-min));
+    (o.ticks||[]).forEach(g=>{el('line',{x1:L,x2:W-R,y1:y(g),y2:y(g),stroke:css('--grid')},s);el('text',{x:L-6,y:y(g)+4,'text-anchor':'end','font-size':11,fill:css('--muted')},s,g);});
+    const bw=(W-L-R)/o.items.length;let run=0;
+    o.items.forEach((it,i)=>{const [lab,v,k]=it;let a,b,c;
+      if(k==='t'){a=0;b=v;run=v;c=css('--ink');}else{a=run;b=run+v;run=b;c=v>=0?css('--s1'):css('--bear');}
+      const top=y(Math.max(a,b)),bot=y(Math.min(a,b)),x=L+i*bw+bw*.18,w=bw*.64;
+      el('rect',{x,y:top,width:w,height:Math.max(2,bot-top),rx:4,fill:c},s);
+      el('text',{x:x+w/2,y:top-6,'text-anchor':'middle','font-size':12,'font-weight':700,fill:css('--ink')},s,(v>0&&k!=='t'?'+':'')+v);
+      el('text',{x:x+w/2,y:H-B+18,'text-anchor':'middle','font-size':11.5,fill:css('--muted')},s,lab);
+      if(i<o.items.length-1){const nx=L+(i+1)*bw+bw*.18;el('line',{x1:x+w,x2:nx,y1:y(run),y2:y(run),stroke:css('--faint'),'stroke-dasharray':'3 3'},s);}});
+    el('text',{x:L,y:H-6,'font-size':11,fill:css('--muted')},s,o.caption||'버건디 = 이익, 블랙 = 손실, 차콜 = 합계');
+  });}
+
+  /* stacked(id,{rows:[[label,[v1,v2,v3],endLabel]], colors:['--s1','--s2','--s3'], max, ticks, tickFmt, dec, L,R}) — horizontal; raise L for long row labels */
+  function stacked(id,o){reg(()=>{const s=document.getElementById(id);s.innerHTML='';const {width:W,height:H}=vb(s);
+    const L=o.L||60,R=o.R||80,T=14,B=26;const cols=(o.colors||['--s1','--s2','--s3']).map(col);
+    const max=o.max||Math.max(...o.rows.map(r=>r[1].reduce((a,b)=>a+b,0)));const x=v=>L+(W-L-R)*v/max;const rh=(H-T-B)/o.rows.length;
+    (o.ticks||[0,max/2,max]).forEach(g=>{el('line',{x1:x(g),x2:x(g),y1:T,y2:H-B,stroke:css('--grid')},s);el('text',{x:x(g),y:H-8,'text-anchor':'middle','font-size':11,fill:css('--muted')},s,(o.tickFmt||(v=>fmt(v,0)))(g));});
+    o.rows.forEach((r,i)=>{const cy=T+rh*i+rh*.2,h=rh*.6;let acc=0;
+      el('text',{x:L-8,y:cy+h/2+4,'text-anchor':'end','font-size':13,'font-weight':700,fill:css('--ink')},s,r[0]);
+      r[1].forEach((v,j)=>{if(!v)return;const xx=x(acc),w=x(acc+v)-x(acc)-2;
+        el('rect',{x:xx,y:cy,width:Math.max(1,w),height:h,rx:3,fill:cols[j]},s);
+        if(w>34)el('text',{x:xx+w/2,y:cy+h/2+4,'text-anchor':'middle','font-size':11.5,'font-weight':700,fill:'#fff'},s,fmt(v,o.dec));
+        acc+=v;});
+      if(r[2])el('text',{x:x(acc)+6,y:cy+h/2+4,'font-size':12,fill:css('--ink'),'font-family':css('--f-mono')},s,r[2]);});
+  });}
+
+  matchMedia('(prefers-color-scheme: dark)').addEventListener('change',()=>jobs.forEach(f=>f()));
+  return {bars,line,dots,waterfall,stacked};
+})();
+
+
+Primer.bars('tam',{data:[["제품 2025",121,"a"],["제품 2030F",151.5,"f"],["서비스",259,"a"],["서비스 2028F",311,"f"]],max:350,ticks:[0,100,200,300]});
+Primer.bars('cmp',{data:[["보안 서비스",259,"a"],["사이버 보안",249,"a"],["물리보안 제품",121,"a"],["사이버보험",15,"a"]],max:300,ticks:[0,100,200,300]});
+Primer.line('path',{x0:'2016-12-01',x1:'2027-06-01',y0:0,y1:54,yTicks:[0,10,20,30,40,50],yFmt:v=>v+'×',
+  xTicks:[['2017-01-01','2017'],['2019-01-01','2019'],['2021-01-01','2021'],['2023-01-01','2023'],['2025-01-01','2025']],
+  series:[{color:'--s1',points:[["2017-01-31",1.03],["2017-04-28",1.02],["2017-07-31",1.03],["2017-10-31",0.96],["2018-01-31",1.11],["2018-04-30",1.77],["2018-07-31",3.13],["2018-10-31",2.85],["2019-01-31",2.37],["2019-04-30",2.96],["2019-07-31",3.28],["2019-10-31",2.39],["2020-01-31",3.61],["2020-04-30",3.43],["2020-07-14",4.38],["2020-10-08",4.86],["2021-01-08",6.29],["2021-04-30",7.74],["2021-07-30",9.64],["2021-10-02",9.26],["2022-01-01",8.48],["2022-04-02",7.8],["2022-07-02",5.22],["2022-10-01",6.49],["2023-01-07",9.6],["2023-04-01",13.0],["2023-07-01",11.38],["2023-10-07",11.78],["2024-01-06",14.44],["2024-04-06",18.45],["2024-07-06",17.77],["2024-10-05",25.15],["2025-01-04",36.17],["2025-04-05",30.46],["2025-07-05",48.87],["2025-10-04",44.32],["2026-01-03",35.32],["2026-04-04",26.19],["2026-07-04",37.97],["2026-10-03",26.5],["2026-11-21",18.71]]},{color:'--s2',points:[["2017-01-31",0.97],["2017-04-28",1.02],["2017-07-31",1.07],["2017-10-31",1.07],["2018-01-31",1.17],["2018-04-30",1.29],["2018-07-31",1.43],["2018-10-31",1.46],["2019-01-31",1.39],["2019-04-30",1.74],["2019-07-31",2.01],["2019-10-31",2.07],["2020-01-31",2.19],["2020-04-30",1.84],["2020-07-14",1.64],["2020-10-08",2.01],["2021-01-15",2.14],["2021-04-01",2.31],["2021-07-09",2.77],["2021-10-02",2.88],["2022-01-01",3.34],["2022-04-02",2.91],["2022-07-02",2.55],["2022-10-01",2.72],["2023-01-07",3.21],["2023-04-01",3.48],["2023-07-01",3.58],["2023-10-07",3.35],["2024-01-06",3.73],["2024-04-06",4.27],["2024-07-06",4.69],["2024-10-05",5.46],["2025-01-04",5.61],["2025-04-05",4.88],["2025-07-05",5.15],["2025-10-04",5.48],["2026-01-03",4.61],["2026-04-04",5.31],["2026-07-04",5.1],["2026-10-03",5.38],["2026-11-21",6.25]]},{color:'--s3',points:[["2017-01-31",0.95],["2017-04-28",1.05],["2017-07-31",1.05],["2017-10-31",1.11],["2018-01-31",1.12],["2018-04-30",0.98],["2018-07-31",1.09],["2018-10-31",1.08],["2019-01-31",0.97],["2019-04-30",1.11],["2019-07-31",0.98],["2019-10-31",1.01],["2020-01-31",0.95],["2020-04-30",0.75],["2020-07-31",0.94],["2020-10-29",0.9],["2021-01-08",0.99],["2021-04-30",1.03],["2021-07-30",1.07],["2021-10-29",1.0],["2022-01-31",0.75],["2022-04-29",0.72],["2022-07-29",0.61],["2022-10-13",0.53],["2023-01-31",0.87],["2023-04-28",0.85],["2023-07-01",0.78],["2023-10-07",0.78],["2024-01-06",0.91],["2024-04-06",0.98],["2024-07-06",0.96],["2024-10-05",1.15],["2025-01-04",1.16],["2025-04-05",1.29],["2025-07-05",1.43],["2025-10-04",1.43],["2026-01-03",1.5],["2026-04-04",1.63],["2026-07-04",1.69],["2026-10-03",1.45],["2026-11-21",1.47]]}],
+  texts:[['2025-07-05',48.87,'Axon 48.9× (2025.7, 분기 샘플)',-10,-6,'end'],['2026-11-21',18.71,'18.7×',8,4,'start'],['2026-11-21',6.25,'MSI 6.3×',8,-2,'start'],['2026-11-21',1.47,'Securitas 1.5×',-6,18,'end']]});
+Primer.dots('peak',{rows:[["Axon",52.5],["Hikvision",14.1],["Motorola Solutions",7.4],["Assa Abloy",5.4],["Allegion",3.9],["Securitas",3.5],["Secom",2.2],["ADT",2.1]],
+  v0:0,v1:60,ticks:[0,10,20,30,40,50,60],tickFmt:v=>v+'×',L:140,R:150,
+  fmt:v=>({52.5:'52.5× (현재 18.8×)',14.1:'14.1× (현재 7.1×)',7.4:'7.4× (현재 7.2×)',5.4:'5.4× (현재 4.6×)',3.9:'3.9× (현재 3.7×)',3.5:'3.5× (현재 2.8×)',2.2:'2.2× (현재 1.8×)',2.1:'2.1× (현재 1.6×)'})[v]});
+Primer.line('pshist',{x0:2013,x1:2026.5,y0:0,y1:24,yTicks:[0,5,10,15,20],yFmt:v=>v+'×',
+  xTicks:[[2013,'2013'],[2016,'2016'],[2019,'2019'],[2022,'2022'],[2025,'2025']],
+  series:[{color:'--s1',points:[[2013,6.07],[2014,8.53],[2015,4.69],[2016,4.72],[2017,4.08],[2018,6.13],[2019,8.21],[2020,11.5],[2021,12.5],[2022,9.92],[2023,12.4],[2024,22.4],[2025,16.1],[2026,11.6]]},
+          {color:'--s2',points:[[2013,2.29],[2014,2.51],[2015,2.09],[2016,2.28],[2017,2.29],[2018,2.56],[2019,3.48],[2020,3.89],[2021,5.62],[2022,4.73],[2023,5.21],[2024,7.22],[2025,5.43],[2026,5.88]]},
+          {color:'--s3',points:[[2013,0.39],[2014,0.44],[2015,0.59],[2016,0.59],[2017,0.61],[2018,0.50],[2019,0.54],[2020,0.50],[2021,0.43],[2022,0.37],[2023,0.38],[2024,0.47],[2025,0.57],[2026,0.56]]}],
+  texts:[[2024,22.4,'22.4×',0,-12,'middle'],[2026,11.6,'11.6×',6,16,'start'],[2016,4.72,'4.72×',0,-12,'middle']]});
+Primer.dots('psnow',{rows:[["CrowdStrike",36.0],["Palo Alto",23.6],["Fortinet",16.8],["Axon",11.6],["Motorola Sol.",5.88],["Hikvision",3.01],["Allegion",2.99],["Assa Abloy",2.44],["Verisure",2.03],["Secom",1.90],["ADT",0.88],["Brink's",0.76],["Securitas",0.56]],
+  v0:0,v1:40,ticks:[0,10,20,30,40],tickFmt:v=>v+'×',L:120,R:60,fmt:v=>v.toFixed(v<10?2:1)+'×'});
+Primer.line('bloomline',{x0:'2023-12-01',x1:'2027-03-01',y0:0,y1:30,yTicks:[0,10,20,30],yFmt:v=>v+'×',
+  xTicks:[['2024-01-01','2024'],['2025-01-01','2025'],['2026-01-01','2026']],
+  series:[{color:'--s1',points:[["2024-01-06",0.93],["2024-04-06",0.8],["2024-07-06",0.83],["2024-10-05",0.75],["2025-01-04",1.68],["2025-04-05",1.15],["2025-07-05",1.7],["2025-10-04",6.37],["2026-01-03",7.04],["2026-04-04",11.48],["2026-07-04",23.24],["2026-10-03",25.68],["2026-11-21",12.7]]}],
+  markers:[['2026-06-20',28.2,'주간 고점 28.2× (2026.6)',-10,-2,'end']],
+  texts:[['2026-11-21',12.7,'12.7×',8,4,'start']]});
+Primer.stacked('mixcmp',{rows:[["CrowdStrike",[95,5],""],["ADT",[85,15],""],["Palo Alto",[80,20],""],["Alarm.com",[68,32],""],["Fortinet",[67,33],""],["Napco",[48,52],""],["Axon",[43,57],""],["Motorola Sol.",[38,62],""]],
+  colors:['--s1','--faint'],max:100,ticks:[0,50,100],tickFmt:v=>v+'%',dec:0,L:100,R:16});
+Primer.dots('rpocmp',{rows:[["Axon",2.81],["CrowdStrike",1.85],["Palo Alto",1.52],["Fortinet",1.06],["Motorola Sol.",0.74]],
+  v0:0,v1:3.4,ticks:[0,1,2,3],tickFmt:v=>v+'×',L:100,R:150,
+  fmt:v=>({2.81:'2.8× (12개월 내 20–25%)',1.85:'1.8× (46%)',1.52:'1.5× (45%)',1.06:'1.1× (n/a)',0.74:'0.7× (44%)'})[v]});
+Primer.dots('opmcmp',{rows:[["Fortinet",30.7],["Motorola Sol.",25.6],["ADT",25.5],["Alarm.com",13.2],["Palo Alto",6.1],["Axon",-2.2],["CrowdStrike",-6.1]],
+  v0:-10,v1:35,ticks:[-10,0,10,20,30],tickFmt:v=>v+'%',L:100,R:70,fmt:v=>(v>0?'':'')+v.toFixed(1)+'%'});
+Primer.dots('sbccmp',{rows:[["CrowdStrike",22.8],["Axon",22.75],["Palo Alto",15.8],["Fortinet",4.1],["Alarm.com",3.3],["Motorola Sol.",2.5]],
+  v0:0,v1:26,ticks:[0,5,10,15,20,25],tickFmt:v=>v+'%',L:100,R:70,fmt:v=>v.toFixed(1)+'%'});
+
+</script>
+</body>
+</html>
+{% endraw %}

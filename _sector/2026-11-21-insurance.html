@@ -1,0 +1,630 @@
+---
+layout: none
+title: "Insurance: 보험의 10배는 데이터를 먼저 쓴 기존 회사가 이익 성장으로 만들었다"
+title_en: "Insurance: Data-First Incumbents Built 10x Returns Through Earnings Compounding"
+title_zh: "保险行业深度框架：数据领先的传统巨头依靠盈利复利造就十倍股"
+subtitle: "$4.8T 비생명보험 TAM, hard/soft 요율 사이클과 E&S 성장, 그리고 Progressive·AJG·Kinsale의 복리 10배가 사이버 보안에 주는 시사점"
+subtitle_en: "The $4.8T non-life TAM, hard/soft pricing cycles, E&S expansion, and what Progressive, Gallagher, and Kinsale's earnings-led compounding teaches cybersecurity investors"
+subtitle_zh: "剖析 $4.8 万亿非寿险市场、费率硬软周期与 E&S 扩容，以及 Progressive、AJG 与 Kinsale 盈利驱动复利对网安行业的启示"
+date: 2026-11-21
+sector: "Financials / Insurance"
+cover_type: "Industry Primer"
+deal_size: "$4.8T 비생명보험 TAM"
+deal_size_en: "$4.8T Non-Life TAM"
+deal_size_zh: "$4.8万亿 非寿险市场"
+summary: "세계 비생명보험료는 $4.8T로 사이버 보안의 약 19배지만, 위험을 대차대조표에 안는 구조 탓에 멀티플은 낮습니다. 그럼에도 Progressive(11.7배), Arthur J. Gallagher(19.0배), Kinsale(15.4배) 같은 기존 강자는 데이터·언더라이팅 규율과 이익 복리(멀티플 기여 12–43%)로 10배를 만들며, 2025–26년 soft market에서도 낙폭이 제한적이었습니다."
+summary_en: "Global non-life premiums reach $4.8T—19x cybersecurity—yet balance-sheet risk keeps multiples modest. Incumbents like Progressive (11.7x), AJG (19.0x), and Kinsale (15.4x) compounded 10x+ primarily via earnings rather than re-rating (12–43% multiple share), outlasting insurtech challengers and limiting 2026 soft-market drawdowns."
+summary_zh: "全球非寿险保费达$4.8万亿，约为网络安全的19倍，但因资产负债表承保风险，行业估值偏低。Progressive、AJG与Kinsale等传统龙头凭借数据定价与承保纪律，以盈利复利而非估值扩张实现十倍以上增长，在2026年软市场周期中回撤也更为温和。"
+---
+{% raw %}<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Insurance Industry Primer — IGS Research</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23FFFFFF'/%3E%3Crect x='1' y='1' width='62' height='62' fill='none' stroke='%23141414' stroke-width='2'/%3E%3Crect x='0' y='58' width='64' height='6' fill='%236E0D25'/%3E%3Ctext x='32' y='38' text-anchor='middle' fill='%230A0A0A' font-family='Georgia,serif' font-size='21' font-weight='600' letter-spacing='2'%3EIGS%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;600;700&family=Noto+Serif+KR:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#FFFFFF; --surface:#FFFFFF; --surface-2:#F6F6F6; --ink:#0A0A0A; --muted:#5C5C5C; --faint:#858585;
+  --line:rgba(10,10,10,0.12); --grid:rgba(10,10,10,0.07);
+  --brand:#6E0D25; --brand-dark:#0A0A0A; --brand-soft:rgba(110,13,37,0.08);
+  --s1:#6E0D25; --s1-soft:rgba(110,13,37,0.12); --s2:#181818; --s2-soft:rgba(10,10,10,0.08); --s3:#767676; --s3-soft:rgba(10,10,10,0.06);
+  --good:#6E0D25; --warn:#555555; --crit:#0A0A0A;
+  --bull:#6E0D25; --bull-soft:rgba(110,13,37,0.10); --bear:#1A1A1A; --bear-soft:rgba(10,10,10,0.08);
+  --f-serif:"Cormorant Garamond","Noto Serif KR",Georgia,serif;
+  --f-body:"Inter","Noto Sans KR","Noto Sans SC",system-ui,-apple-system,sans-serif;
+  --f-mono:ui-monospace,"SF Mono",Menlo,monospace;
+  color-scheme:light;
+}
+:root[data-theme="dark"]{
+  --bg:#0E0D0E; --surface:#161516; --surface-2:#1E1C1D; --ink:#F2F0EE; --muted:#B2AEAB; --faint:#86827F;
+  --line:rgba(255,255,255,0.14); --grid:rgba(255,255,255,0.08);
+  --brand:#C84764; --brand-dark:#E06B86; --brand-soft:rgba(152,27,57,0.22);
+  --s1:#C84764; --s1-soft:rgba(152,27,57,0.22); --s2:#E2DEDB; --s2-soft:rgba(255,255,255,0.10); --s3:#8E8A87; --s3-soft:rgba(255,255,255,0.08);
+  --bull:#E06B86; --bull-soft:rgba(152,27,57,0.22); --bear:#B8B4B0; --bear-soft:rgba(255,255,255,0.10);
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:15.5px;line-height:1.65;word-break:keep-all}
+a{color:var(--s1)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 16px 80px}
+header.hero{background:linear-gradient(135deg,var(--brand-dark),var(--brand));color:#fff;padding:40px 0 30px}
+header.hero .wrap{padding-bottom:0}
+.kicker{font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;opacity:.85}
+h1{font-size:clamp(26px,4.4vw,40px);line-height:1.2;margin:8px 0 10px;letter-spacing:-.01em}
+.hero p.lede{max-width:760px;font-size:16.5px;opacity:.95;margin:0 0 22px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.tile{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);border-radius:10px;padding:12px 14px}
+.tile .v{font-size:26px;font-weight:700;font-family:var(--f-mono);line-height:1.15}
+.tile .l{font-size:12.5px;opacity:.9}
+nav.toc{position:sticky;top:0;z-index:5;background:var(--surface);border-bottom:1px solid var(--line)}
+nav.toc .wrap{display:flex;gap:4px;overflow-x:auto;padding:8px 16px;scrollbar-width:none}
+nav.toc a{flex:none;font-size:13px;color:var(--muted);text-decoration:none;padding:5px 10px;border-radius:999px}
+nav.toc a:hover{background:var(--grid);color:var(--ink)}
+section{margin-top:44px}
+h2{font-size:23px;margin:0 0 4px;letter-spacing:-.01em}
+h2 .num{color:var(--brand);font-family:var(--f-mono);font-size:15px;margin-right:8px;vertical-align:2px}
+.sub{color:var(--muted);margin:0 0 18px;max-width:820px}
+h3{font-size:17px;margin:0 0 6px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px}
+.chart-card{padding:14px 14px 8px}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.tag{display:inline-block;font-size:11.5px;font-weight:600;padding:1px 8px;border-radius:999px;background:var(--grid);color:var(--muted);margin:0 4px 4px 0;white-space:nowrap}
+.tag.b{background:var(--bull-soft);color:var(--bull)} .tag.r{background:var(--bear-soft);color:var(--bear)} .tag.k{background:var(--brand-soft);color:var(--brand)}
+.mono{font-family:var(--f-mono);font-variant-numeric:tabular-nums}
+.note{font-size:13px;color:var(--muted)}
+.callout{border-left:4px solid var(--brand);background:var(--surface);padding:14px 16px;border-radius:0 10px 10px 0;margin:14px 0}
+/* TL;DR pills */
+.pill{display:flex;gap:12px;align-items:flex-start}
+.pill .ix{flex:none;width:34px;height:34px;border-radius:50%;background:var(--brand);color:#fff;display:grid;place-items:center;font-weight:700}
+/* bets */
+.meter{height:10px;background:var(--grid);border-radius:999px;overflow:hidden;margin:10px 0 4px}
+.meter > i{display:block;height:100%;background:var(--s1);border-radius:999px}
+.status{font-size:12.5px;font-weight:600;display:inline-flex;align-items:center;gap:6px}
+.dot{width:10px;height:10px;border-radius:50%;display:inline-block}
+/* tables */
+.tbl-wrap{overflow-x:auto;background:var(--surface);border:1px solid var(--line);border-radius:12px}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{padding:10px 12px;text-align:left;vertical-align:top;border-bottom:1px solid var(--grid)}
+th{font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);background:var(--surface-2)}
+td.mono{white-space:nowrap}
+td.n,th.n{text-align:right;font-family:var(--f-mono);font-variant-numeric:tabular-nums;white-space:nowrap}
+tr:last-child td{border-bottom:0}
+.up{color:var(--bull);font-weight:700} .dn{color:var(--bear);font-weight:700}
+.deb td:nth-child(2){background:color-mix(in srgb,var(--bull-soft) 55%,transparent)}
+.deb td:nth-child(3){background:color-mix(in srgb,var(--bear-soft) 55%,transparent)}
+/* charts & diagrams */
+svg text{font-family:var(--f-body)}
+.diagram{width:100%;height:auto;display:block}
+.legend{display:flex;flex-wrap:wrap;gap:14px;font-size:13px;color:var(--muted);margin:0 0 6px}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.sw{width:14px;height:3px;border-radius:2px;display:inline-block}
+.sw.d{width:10px;height:10px;border-radius:50%}
+/* timeline */
+.tl{position:relative;margin-left:8px;padding-left:22px;border-left:2px solid var(--line)}
+.tl .ev{position:relative;margin-bottom:14px}
+.tl .ev::before{content:"";position:absolute;left:-29px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--surface);border:3px solid var(--faint)}
+.tl .ev.pos::before{border-color:var(--bull)} .tl .ev.neg::before{border-color:var(--bear)} .tl .ev.neu::before{border-color:var(--s1)}
+.tl .d{font-family:var(--f-mono);font-size:12.5px;color:var(--muted)}
+/* photos */
+.photos{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+figure.ph{margin:0;background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
+figure.ph.keep{border-top:6px solid var(--s1)}
+figure.ph.sell{border-top:6px solid var(--bear)}
+figure.ph img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block;background:var(--grid)}
+figure.ph.fit img{object-fit:contain;background:#fff}
+figure.ph.wide{grid-column:1/-1}
+figure.ph.wide img{aspect-ratio:auto;max-height:340px}
+figure.ph figcaption{padding:12px 14px 14px;font-size:14px}
+.cap-h{font-weight:700;margin-bottom:4px;font-size:15px}
+.credit{font-size:11.5px;color:var(--faint);margin-top:8px}
+.grp-h{display:flex;align-items:center;gap:10px;margin:26px 0 10px;font-weight:700;font-size:16px}
+.key{display:inline-flex;align-items:center;gap:6px;font-size:13px;color:var(--muted);margin-right:14px}
+.key i{display:inline-block;width:22px;height:6px;border-radius:2px}
+/* glossary */
+details.gl{background:var(--surface);border:1px solid var(--line);border-radius:12px}
+details.gl summary{cursor:pointer;padding:14px 18px;font-weight:700}
+.gl-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:0 22px;padding:0 18px 16px}
+.gl-grid div{padding:8px 0;border-top:1px solid var(--grid);font-size:14px}
+.gl-grid b{font-family:var(--f-mono);color:var(--brand)}
+.src li{margin-bottom:6px;font-size:14px}
+footer{margin-top:50px;font-size:12.5px;color:var(--faint)}
+@media (max-width:600px){ body{font-size:15px} .tile .v{font-size:22px} th,td{padding:8px 9px} }
+h1,h2{font-family:var(--f-serif);font-weight:500}
+.card,.tbl-wrap,details.gl,figure.ph{border-radius:0}
+.tile{border-radius:0;background:rgba(110,13,37,0.32);border:1px solid rgba(255,255,255,0.20)}
+.callout{border-radius:0;border-left:3px solid var(--brand);background:var(--brand-soft)}
+.igs-subbar{background:rgba(10,10,10,0.94);border-bottom:1px solid rgba(152,27,57,0.42);padding:10px 24px;display:flex;align-items:center;gap:12px;flex-wrap:wrap;color:#fff;font:500 11px/1 var(--f-body);letter-spacing:.12em;text-transform:uppercase}
+.igs-subbar a{color:#fff;text-decoration:none;padding:5px 10px;border:1px solid rgba(255,255,255,0.20);background:rgba(255,255,255,0.05)}
+.igs-subbar a.p{border-color:rgba(180,56,85,0.65);background:rgba(110,13,37,0.45)}
+.igs-subbar a:hover{border-color:#fff;background:#981B39}
+header.hero{background:linear-gradient(112deg,#060506 0%,#14060A 48%,#6E0D25 100%);border-bottom:1px solid rgba(152,27,57,0.5)}
+</style>
+</head>
+<body>
+<div class="igs-subbar">
+  <a class="p" href="https://ingyu-song.github.io/igs-partners/">← IGS Partners</a>
+  <a href="/igs-research/#sector">← IGS Research</a>
+  <span style="margin-left:auto;opacity:.72">IGS PARTNERS · RESEARCH DIVISION</span>
+</div>
+<header class="hero">
+  <div class="wrap">
+    <div class="kicker">Industry primer · Insurance (P&amp;C · broker · specialty) · 사이버 멀티플 비교용 analog · 21 Nov 2026 기준</div>
+    <h1>보험의 10배는 데이터를 먼저 쓴 기존 회사가 이익 성장으로 만들었다</h1>
+    <p class="lede">보험은 300년 넘은 산업이고 TAM은 사이버의 약 19배입니다. 그래도 멀티플은 낮습니다. 위험을 자기 balance sheet에 떠안기 때문입니다. 그런데도 Progressive(1937), Arthur J. Gallagher(1927), Kinsale(2009) 같은 기존 player는 10~20배가 됐습니다. 이 페이지는 TAM이 어떻게 생기는지, 왜 멀티플이 낮은지, 10배가 어디서 나왔는지, 그리고 이것이 사이버의 높은 멀티플에 주는 의미를 정리합니다.</p>
+    <div class="tiles">
+      <div class="tile"><div class="v">$4.8T</div><div class="l">2025 세계 비생명보험료 (Swiss Re sigma)</div></div>
+      <div class="tile"><div class="v">0.6%</div><div class="l">2026 비생명 실질 성장 전망 (cycle 저점)</div></div>
+      <div class="tile"><div class="v">$143B</div><div class="l">2025 미국 E&amp;S 보험료 (AM Best, +10.4%)</div></div>
+      <div class="tile"><div class="v">~$15B</div><div class="l">2025 세계 사이버보험료 (Munich Re)</div></div>
+      <div class="tile"><div class="v">11.7×</div><div class="l">Progressive 시총, 2011말 → 2024말</div></div>
+    </div>
+  </div>
+</header>
+
+<nav class="toc" aria-label="Sections"><div class="wrap">
+  <a href="#tldr">TL;DR</a><a href="#how">작동 원리</a><a href="#size">TAM</a><a href="#chain">Value chain</a><a href="#photos">사진</a><a href="#ten">Ten-bagger 해부</a><a href="#mult">멀티플</a><a href="#bloom">Bloom 패턴</a><a href="#cyber">사이버 교훈</a><a href="#debate">Bull vs Bear</a><a href="#watch">Signposts</a><a href="#gloss">약어표</a><a href="#sources">Sources</a>
+  <a href="/igs-research/sector/defense/">↗ 국방</a><a href="/igs-research/sector/physical-security/">↗ 물리보안</a>
+</div></nav>
+
+<main class="wrap">
+
+<section id="tldr">
+  <h2><span class="num">01</span>TL;DR — 30초 요약</h2>
+  <p class="sub">보험 TAM은 '보호할 자산 × 위험의 가격'입니다. 거대하지만 경기순환(hard/soft market)을 탑니다. 10배는 그 순환 속에서 <b>가격을 더 정확히 매긴 회사</b>가 점유율을 뺏으며 만들었습니다.</p>
+  <div class="grid3">
+    <div class="card pill"><div class="ix">1</div><div><h3>TAM은 사이버의 약 19배</h3>세계 비생명보험료는 2025년 $4.8T이고 2026년 $5.0T로 예상됩니다(Swiss Re sigma 2/2026). 미국 시장만 생명 포함 $3.8T입니다. 사이버 지출 ~$249B(자체 리서치, Gartner 인용)보다 약 19배 큽니다. 반면 사이버보험은 ~$15B로 아직 작습니다.</div></div>
+    <div class="card pill"><div class="ix">2</div><div><h3>10배는 기존 player가 가져갔다</h3>2011말→2024말 시총은 Arthur J. Gallagher 19.0배, Progressive 11.7배, Brown &amp; Brown 9.1배였습니다. Kinsale은 2016 상장 후 2024말까지 15.4배입니다. 반면 2020년 상장한 insurtech Root는 상장 연도 말 대비 0.14배, Lemonade는 0.40배입니다.</div></div>
+    <div class="card pill"><div class="ix">3</div><div><h3>10배의 원천은 멀티플이 아니라 이익</h3>Progressive의 P/S는 0.78배에서 1.87배로 2.4배 올랐고, 매출은 4.9배 늘었습니다. Kinsale은 매출이 11.3배 늘었고 멀티플 기여는 12%뿐입니다. 국방(멀티플 57~86%)과 정반대입니다. 그래서 고점 대비 낙폭도 −20~−27%로 작습니다.</div></div>
+  </div>
+  <div class="callout"><b>그런데 2025~2026년에는 왜 빠졌나?</b> Soft market(요율 하락기)입니다. Swiss Re는 2026년 비생명 실질 성장을 0.6%로 봅니다. 장기 추세(2015–2024)는 3.6%였습니다. 미국 E&amp;S 성장도 2025년 7.8%로 8년 만에 가장 낮았습니다(S&amp;P, 미국 domiciled 기준). Progressive는 3Q26 보험료 성장이 약 4%로 둔화됐습니다. 경쟁사의 낮은 요율을 따라가지 않았기 때문입니다. 시장은 멀티플부터 낮췄습니다. Progressive P/B는 5.52(2024말)에서 4.10(2025말)이 됐고, 2026년 기사들은 ~3.5배로 적습니다. Broker의 P/S도 내려왔습니다. AJG는 6.19에서 3.54, Brown &amp; Brown은 6.31에서 2.94입니다(companiesmarketcap).</div>
+</section>
+
+<section id="how">
+  <h2><span class="num">02</span>작동 원리 — 보험은 어떻게 돈을 버나</h2>
+  <p class="sub">보험사는 돈을 먼저 받고(보험료) 나중에 냅니다(보험금). 그 사이에 쥐고 있는 돈이 float입니다. 이익은 두 갈래입니다. 하나는 underwriting 이익(100 − combined ratio)이고, 다른 하나는 float 투자수익입니다.</p>
+  <div class="grid2">
+    <div class="card">
+      <h3>TAM = 보호할 자산 × 위험의 가격 × 가입률 (직접 그린 diagram)</h3>
+      <svg class="diagram" viewBox="0 0 520 290" role="img" aria-label="Insurance premiums equal insured exposure times rate times penetration; profit equals underwriting margin plus investment income on float">
+        <defs><marker id="ahi" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--muted)"/></marker></defs>
+        <g font-size="12.5" text-anchor="middle">
+          <rect x="10" y="22" width="140" height="66" rx="10" fill="var(--surface-2)" stroke="var(--line)"/><text x="80" y="48" font-weight="700" fill="var(--ink)">보호할 자산·활동</text><text x="80" y="70" fill="var(--muted)" font-size="11">차·집·공장·책임·데이터</text>
+          <text x="163" y="60" fill="var(--muted)" font-size="18">×</text>
+          <rect x="176" y="22" width="150" height="66" rx="10" fill="var(--brand-soft)" stroke="var(--brand)"/><text x="251" y="48" font-weight="700" fill="var(--ink)">요율 (위험의 가격)</text><text x="251" y="70" fill="var(--ink)" font-size="11">hard ↑ / soft ↓ cycle</text>
+          <text x="339" y="60" fill="var(--muted)" font-size="18">×</text>
+          <rect x="352" y="22" width="158" height="66" rx="10" fill="var(--surface-2)" stroke="var(--line)"/><text x="431" y="48" font-weight="700" fill="var(--ink)">가입률 (penetration)</text><text x="431" y="70" fill="var(--muted)" font-size="11">의무보험·신종 위험</text>
+          <rect x="10" y="140" width="150" height="56" rx="10" fill="var(--surface-2)" stroke="var(--line)"/><text x="85" y="164" font-weight="700" fill="var(--ink)">보험료 유입</text><text x="85" y="182" fill="var(--muted)" font-size="11">먼저 받음</text>
+          <rect x="185" y="140" width="150" height="56" rx="10" fill="var(--brand-soft)" stroke="var(--brand)"/><text x="260" y="164" font-weight="700" fill="var(--ink)">Float 운용</text><text x="260" y="182" fill="var(--ink)" font-size="11">채권 이자 = 2번째 이익</text>
+          <rect x="360" y="140" width="150" height="56" rx="10" fill="var(--surface-2)" stroke="var(--line)"/><text x="435" y="164" font-weight="700" fill="var(--ink)">보험금·비용 지급</text><text x="435" y="182" fill="var(--muted)" font-size="11">나중에 냄 (CR)</text>
+        </g>
+        <g stroke="var(--muted)" stroke-width="1.6" marker-end="url(#ahi)"><line x1="160" y1="168" x2="183" y2="168"/><line x1="335" y1="168" x2="358" y2="168"/><line x1="260" y1="90" x2="260" y2="138"/></g>
+        <g font-size="11.5" fill="var(--ink)"><text x="10" y="226">이익 = (100 − combined ratio) × 보험료 + float × 투자수익률</text><text x="10" y="246">예: Progressive 3Q26 combined ratio 88.7 → 보험료의 11.3%가 underwriting 이익</text></g>
+        <text x="10" y="276" font-size="11" fill="var(--muted)">직접 그린 diagram · 위험이 balance sheet에 남으므로 자본이 필요합니다. 그래서 P/B로 평가합니다.</text>
+      </svg>
+    </div>
+    <div class="card">
+      <h3>Hard / soft market cycle (직접 그린 diagram)</h3>
+      <svg class="diagram" viewBox="0 0 520 290" role="img" aria-label="Cycle: large losses reduce capital, rates rise in hard market, profits attract new capital, competition cuts rates in soft market, then losses again">
+        <defs><marker id="ahc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--muted)"/></marker></defs>
+        <g font-size="12" text-anchor="middle">
+          <rect x="185" y="14" width="150" height="48" rx="10" fill="var(--bear-soft)" stroke="var(--bear)"/><text x="260" y="36" font-weight="700" fill="var(--ink)">① 큰 손실</text><text x="260" y="53" fill="var(--muted)" font-size="11">재해·소송·인플레</text>
+          <rect x="360" y="100" width="150" height="48" rx="10" fill="var(--surface-2)" stroke="var(--line)"/><text x="435" y="122" font-weight="700" fill="var(--ink)">② Hard market</text><text x="435" y="139" fill="var(--muted)" font-size="11">자본 부족 → 요율 ↑</text>
+          <rect x="185" y="186" width="150" height="48" rx="10" fill="var(--bull-soft)" stroke="var(--bull)"/><text x="260" y="208" font-weight="700" fill="var(--ink)">③ 높은 이익</text><text x="260" y="225" fill="var(--muted)" font-size="11">신규 자본 유입</text>
+          <rect x="10" y="100" width="150" height="48" rx="10" fill="var(--surface-2)" stroke="var(--line)"/><text x="85" y="122" font-weight="700" fill="var(--ink)">④ Soft market</text><text x="85" y="139" fill="var(--muted)" font-size="11">경쟁 → 요율 ↓ (2026)</text>
+        </g>
+        <g stroke="var(--muted)" stroke-width="1.6" fill="none" marker-end="url(#ahc)">
+          <path d="M335 40 Q420 45 432 98"/><path d="M432 150 Q420 205 337 210"/><path d="M185 210 Q100 205 88 150"/><path d="M88 98 Q100 45 183 40"/>
+        </g>
+        <text x="260" y="122" text-anchor="middle" font-size="11.5" fill="var(--ink)" font-weight="700">10배의 기회</text>
+        <text x="260" y="140" text-anchor="middle" font-size="10.5" fill="var(--muted)">soft market에서 요율을</text>
+        <text x="260" y="155" text-anchor="middle" font-size="10.5" fill="var(--muted)">덜 깎은 회사가 살아남고,</text>
+        <text x="260" y="170" text-anchor="middle" font-size="10.5" fill="var(--muted)">hard market에서 점유율을 가져감</text>
+        <text x="10" y="276" font-size="11" fill="var(--muted)">직접 그린 diagram · Swiss Re는 이번 soft cycle이 과거보다 얕을 것으로 봅니다(sigma 2026).</text>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<section id="size">
+  <h2><span class="num">03</span>TAM — 크지만 느리고, 안쪽에서 자리가 바뀐다</h2>
+  <p class="sub">전체 보험료는 GDP와 비슷하게 자랍니다. 빠르게 큰 것은 그 안의 한 구간이었습니다. 표준 보험사가 받기 싫어하는 복잡한 위험을 맡는 E&amp;S(Excess &amp; Surplus lines) 시장입니다.</p>
+  <div class="grid2">
+    <div class="card chart-card">
+      <h3>미국 P&amp;C 보험료 중 E&amp;S 비중 (%)</h3>
+      <svg id="es" class="diagram" viewBox="0 0 520 240" role="img" aria-label="Surplus lines share of US P and C direct premiums written rose from 3.6 percent in 2000 to 12.9 percent in 2025"></svg>
+      <p class="note">Source: AM Best(2025 E&amp;S 보험료 $143.3B, +10.4%, 외국 보험사 포함). S&amp;P Global은 미국 domiciled 기준 $105.3B, +7.8%(8년 만의 최저 성장)로 집계합니다. 정의가 달라 숫자가 다릅니다.</p>
+    </div>
+    <div class="card chart-card">
+      <h3>세계 사이버보험료 ($B)</h3>
+      <div class="legend"><span><i class="sw d" style="background:var(--s1)"></i>실제</span><span><i class="sw d" style="border:2px dashed var(--s1)"></i>전망</span></div>
+      <svg id="cyins" class="diagram" viewBox="0 0 520 240" role="img" aria-label="Global cyber insurance premiums about 15 billion in 2025, forecast 28 to 32 billion by 2030"></svg>
+      <p class="note">Source: Munich Re Global Cyber Risk and Insurance Survey 2026(2025년 "거의 $15B", 3년째 성장 둔화). 2030 전망은 Munich Re 자료마다 $28B–$32.4B입니다. Swiss Re는 2025년 요율 −13%로 봅니다.</p>
+    </div>
+  </div>
+  <div class="tbl-wrap" style="margin-top:14px"><table>
+    <thead><tr><th>변수</th><th>TAM을 키우는 쪽</th><th>TAM을 줄이는 쪽</th></tr></thead>
+    <tbody>
+      <tr><td>노출 (자산)</td><td>자산 가치와 재건축비 상승, 기후 재해 증가</td><td>자율주행이 사고 빈도를 줄이면 자동차보험 TAM이 줄어듦(장기)</td></tr>
+      <tr><td>요율</td><td>Hard market(2019–2024)에 요율 상승</td><td>2025–26 soft market. 비생명 실질 성장 0.6%(2026E)</td></tr>
+      <tr><td>새 위험</td><td>사이버·AI 책임·기후. 사이버보험 2030년 2배 전망</td><td>사이버보험은 3년째 성장 둔화, 요율 하락</td></tr>
+      <tr><td>유통</td><td>MGA(Managing General Agent) 보험료 $108.7B(2025, Risk &amp; Insurance)</td><td>보험사가 자본 효율 때문에 MGA 위탁을 재점검</td></tr>
+    </tbody>
+  </table></div>
+  <div class="callout"><b>사이버와 크기 비교:</b> 기업은 사이버 '예방'(보안 제품, ~$249B)에 사이버 '이전'(보험, ~$15B)보다 약 16배를 씁니다. 보험 업계 전체는 사이버 보안보다 19배 크지만, 대표 멀티플은 P/S 1.3~3.9배, P/B 1.5~4.7배입니다. 크기와 멀티플은 거의 무관합니다.</div>
+</section>
+
+<section id="chain">
+  <h2><span class="num">04</span>Value chain — 누가 이익을 가져가나</h2>
+  <p class="sub">위험을 떠안지 않고 수수료만 받는 broker가 가장 높은 멀티플을 받았습니다. 위험을 떠안는 보험사 중에서는 가격 자유가 있는 specialty(E&amp;S)가 높았습니다. Power는 추론입니다.</p>
+  <div class="tbl-wrap"><table>
+    <thead><tr><th>층</th><th>어떻게 버나</th><th>누가</th><th>Power (추론)</th></tr></thead>
+    <tbody>
+      <tr><td><b>Broker</b></td><td>보험료의 일정 % 수수료. 자본이 거의 필요 없음. 소형 broker 인수(roll-up)로 성장</td><td>Marsh McLennan, Aon, Arthur J. Gallagher, Brown &amp; Brown</td><td><span class="tag b">강함</span> capital-light, 반복 수수료</td></tr>
+      <tr><td><b>Specialty / E&amp;S</b></td><td>요율·약관 규제가 느슨한 시장에서 복잡한 위험 인수</td><td>Kinsale, RLI, W.R. Berkley</td><td><span class="tag b">강함</span> 가격 자유</td></tr>
+      <tr><td><b>표준 보험사 (personal · commercial)</b></td><td>자동차·주택·기업 보험. 규모와 데이터가 경쟁력</td><td>Progressive, Travelers, Chubb, Allstate</td><td><span class="tag">중간</span> 요율 신고·규제</td></tr>
+      <tr><td><b>재보험</b></td><td>보험사의 위험을 다시 인수. 재해 cycle의 최전선</td><td>Munich Re, Swiss Re, Hannover Re</td><td><span class="tag">cycle</span></td></tr>
+      <tr><td><b>Insurtech</b></td><td>앱·AI 기반 직판</td><td>Lemonade, Root</td><td><span class="tag r">약함</span> 데이터·자본·유통 부족</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section id="photos">
+  <h2><span class="num">05</span>사진으로 보는 보험의 300년</h2>
+  <p class="sub">보험 TAM은 큰 재해가 날 때마다 새로 정의됐습니다. 재해 뒤에 보험금을 끝까지 낸 회사가 신뢰와 점유율을 가져갔습니다.</p>
+  <div class="photos">
+    <figure class="ph" style="border-top:6px solid var(--faint)">
+      <img loading="lazy" referrerpolicy="no-referrer" src="https://upload.wikimedia.org/wikipedia/commons/e/e8/Chicago-fire1.jpg" alt="Engraving of the Great Chicago Fire of 1871 with crowds fleeing">
+      <figcaption><div class="cap-h">1871 Chicago 대화재</div>도시 중심부가 불탔고 다수의 보험사가 지급불능에 빠졌습니다. 보험금을 끝까지 낸 회사들이 이후 평판을 얻었다는 일화가 널리 인용됩니다(예: Hartford). 1666년 런던 대화재 뒤에 근대 화재보험이 생긴 것과 같은 패턴입니다. 큰 손실이 TAM과 업계 순위를 다시 짭니다.<div class="credit">Image: John R. Chapin (Harper's Weekly, 1871), Wikimedia Commons, Public domain</div></figcaption>
+    </figure>
+    <figure class="ph" style="border-top:6px solid var(--faint)">
+      <img loading="lazy" referrerpolicy="no-referrer" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Lloyd%27s_Building_-_Underwriting_Room.jpg/1280px-Lloyd%27s_Building_-_Underwriting_Room.jpg" alt="Underwriting Room inside the Lloyd's building in London">
+      <figcaption><div class="cap-h">Lloyd's of London Underwriting Room</div>1688년 커피하우스에서 시작한 시장입니다. 지금도 복잡한 위험(해상·항공·사이버)이 여기서 거래됩니다. Insurance Business 보도에 따르면 London 시장이 미국 E&amp;S에서 인수하는 규모는 약 $24B입니다. 오래된 시장이 새 위험(사이버)을 가장 먼저 받아들였습니다.<div class="credit">Photo: Colin, Wikimedia Commons, CC BY-SA 4.0</div></figcaption>
+    </figure>
+    <figure class="ph" style="border-top:6px solid var(--faint)">
+      <img loading="lazy" referrerpolicy="no-referrer" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Damage_in_the_Times_Square_district_of_Fort_Myers_Beach%2C_Florida%2C_after_Category_4_Hurricane_Ian_struck_the_area.png/1280px-Damage_in_the_Times_Square_district_of_Fort_Myers_Beach%2C_Florida%2C_after_Category_4_Hurricane_Ian_struck_the_area.png" alt="Aerial view of destroyed buildings in Fort Myers Beach after Hurricane Ian">
+      <figcaption><div class="cap-h">Hurricane Ian 이후 Fort Myers Beach (2022)</div>항공 사진입니다. 2022년 재해 손실과 인플레이션이 2023–24 hard market을 만들었습니다. 그 시기에 E&amp;S 비중이 커졌고, Kinsale·Progressive의 이익이 뛰었습니다. 지금은 그 이익이 신규 자본을 불러와 soft market이 됐습니다.<div class="credit">Photo: NOAA, Wikimedia Commons, Public domain</div></figcaption>
+    </figure>
+  </div>
+  <p class="note">사진은 원 출처(Wikimedia Commons)에서 직접 불러옵니다. 인터넷 연결이 있어야 보입니다.</p>
+</section>
+
+<section id="ten">
+  <h2><span class="num">06</span>Ten-bagger 해부 — 누가, 왜, 무엇으로 10배가 됐나</h2>
+  <p class="sub">기준은 2011년 말(금융위기 후 정상화) 또는 상장 연도 말 시총(USD, companiesmarketcap)입니다. 시총은 자사주 매입·증자를 반영하므로 주당 수익률과 다를 수 있습니다.</p>
+  <div class="card chart-card">
+    <div class="legend"><span><i class="sw" style="background:var(--s1)"></i>Progressive</span><span><i class="sw" style="background:var(--s2)"></i>Kinsale</span><span><i class="sw" style="background:var(--s3)"></i>Travelers</span></div>
+    <svg id="path" class="diagram" viewBox="0 0 900 330" role="img" aria-label="Market cap indexed to end-2016: Kinsale peaked near 16x, Progressive near 7.5x, Travelers rose slowly to 2.3x"></svg>
+    <p class="note">2016년 12월 말 = 1.0(Kinsale 상장 첫 해 말). 분기 샘플. Source: companiesmarketcap.com, 21 Nov 2026.</p>
+  </div>
+  <div class="card chart-card" style="margin-top:14px">
+    <h3>기준 시점 대비 고점 시총 배수 (괄호 = 현재 배수)</h3>
+    <svg id="peak" class="diagram" viewBox="0 0 760 380" role="img" aria-label="Peak market cap multiples for insurers and brokers versus insurtech entrants"></svg>
+    <p class="note">기준: 2011년 말. Kinsale은 2016년 말(상장 연도), Root·Lemonade는 2020년 말(상장 연도). Source: companiesmarketcap.com 주간 시총, 21 Nov 2026.</p>
+  </div>
+  <div class="tbl-wrap" style="margin-top:14px"><table>
+    <thead><tr><th>회사 (설립)</th><th>원래 위치</th><th>무엇으로 이겼나</th><th class="n">시총 배수</th><th class="n">P/S 배수</th><th class="n">매출 배수 (implied)</th><th class="n">멀티플 비중</th><th class="n">고점 대비 현재</th></tr></thead>
+    <tbody>
+      <tr><td><b>Arthur J. Gallagher</b> (1927)</td><td>미국 중견 broker</td><td>소형 broker 수백 곳 인수, capital-light 수수료</td><td class="n">19.0×</td><td class="n">3.5×</td><td class="n">5.4×</td><td class="n">43%</td><td class="n dn">−20%</td></tr>
+      <tr><td><b>Kinsale</b> (2009)</td><td>E&amp;S 소형 계약 전문</td><td>낮은 비용률, E&amp;S 비중 확대, hard market</td><td class="n">15.4×</td><td class="n">1.4×</td><td class="n">11.3×</td><td class="n">12%</td><td class="n dn">−27%</td></tr>
+      <tr><td><b>Progressive</b> (1937)</td><td>비표준 자동차보험</td><td>세분화된 가격, 직판·온라인, telematics 데이터</td><td class="n">11.7×</td><td class="n">2.4×</td><td class="n">4.9×</td><td class="n">36%</td><td class="n dn">−20%</td></tr>
+      <tr><td><b>Brown &amp; Brown</b> (1939)</td><td>미국 broker</td><td>인수 + 유기적 성장</td><td class="n">9.1×</td><td class="n">2.0×</td><td class="n">4.6×</td><td class="n">31%</td><td class="n dn">−33%</td></tr>
+      <tr><td><b>RLI</b> (1965)</td><td>specialty 보험</td><td>틈새 위험, 꾸준한 underwriting 이익</td><td class="n">5.0×</td><td class="n">1.7×</td><td class="n">2.9×</td><td class="n">34%</td><td class="n dn">−20%</td></tr>
+      <tr><td><b>Chubb</b> (ACE 1985)</td><td>글로벌 commercial</td><td>2016 ACE–Chubb 합병, 규모</td><td class="n">4.7×</td><td class="n">1.4×</td><td class="n">3.3×</td><td class="n">23%</td><td class="n">−1%</td></tr>
+      <tr><td><b>Travelers</b> (1864)</td><td>미국 commercial 대형사</td><td>꾸준함. 큰 변화 없음</td><td class="n">2.2×</td><td class="n">1.2×</td><td class="n">1.8×</td><td class="n">26%</td><td class="n">−3%</td></tr>
+      <tr><td>Root (2015)</td><td>신규 insurtech</td><td>앱·운전 데이터 직판</td><td class="n">0.14×*</td><td class="n">—</td><td class="n">—</td><td class="n">—</td><td class="n dn">−86%*</td></tr>
+      <tr><td>Lemonade (2015)</td><td>신규 insurtech</td><td>AI 청구·앱 직판</td><td class="n">0.40×*</td><td class="n">—</td><td class="n">—</td><td class="n">—</td><td class="n dn">−60%*</td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">기간: 2011말→2024말(Kinsale 2016말→2024말). 매출 배수(implied) = 시총 배수 ÷ P/S 배수. 멀티플 비중 = ln(P/S 배수) ÷ ln(시총 배수). * Root·Lemonade는 2020말(상장 연도) 대비 현재. Travelers 설립연도는 Travelers Insurance Company(1864) 기준이며, 지금 회사는 여러 번의 합병을 거쳤습니다.</p>
+  <div class="callout"><b>패턴:</b> ① 10배는 모두 그 시장에 이미 있던 회사였습니다. Kinsale도 신생 법인이지만 창업자는 E&amp;S 업계 출신이고, 새로운 기술이 아니라 같은 사업을 더 싸게 했습니다. ② "기술로 보험을 바꾸겠다"던 insurtech는 상장 후 −60~−86%였습니다. 데이터·자본·유통을 가진 기존 회사가 이겼습니다. ③ 10배는 13년 동안 이익이 쌓여서 생겼습니다. Progressive 시총은 연 약 21%, AJG는 연 약 25% 복리였습니다. 멀티플 확장이 작았기 때문에 되돌림도 작았습니다.</div>
+</section>
+
+<section id="mult">
+  <h2><span class="num">07</span>멀티플 — 왜 보험은 싸고, 지금 무엇이 들어가 있나</h2>
+  <p class="sub">보험사는 위험을 자기 자본으로 떠안습니다. 그래서 시장은 P/B(자본 대비)로 평가합니다. 좋은 보험사는 ROE가 높아 P/B가 높습니다. 그래도 software 멀티플까지는 가지 않습니다.</p>
+  <div class="grid2">
+    <div class="card chart-card">
+      <h3>P/B 추이 (연말)</h3>
+      <div class="legend"><span><i class="sw" style="background:var(--s1)"></i>Progressive</span><span><i class="sw" style="background:var(--s2)"></i>Travelers</span><span><i class="sw" style="background:var(--s3)"></i>Chubb</span></div>
+      <svg id="pbhist" class="diagram" viewBox="0 0 520 290" role="img" aria-label="Price to book 2010 to 2025: Progressive from 2.2 to 5.5 in 2024 then 4.1; Travelers and Chubb from about 1 to 2"></svg>
+      <p class="note">Source: companiesmarketcap.com P/B ratio, 연말 기준. 2026 연말 값은 아직 없습니다(2026년 기사: Progressive ~3.5배).</p>
+    </div>
+    <div class="card chart-card">
+      <h3>현재 P/S — 보험 vs 사이버 리더</h3>
+      <svg id="psnow" class="diagram" viewBox="0 0 520 400" role="img" aria-label="Current price to sales: CrowdStrike 36, Palo Alto 23.6, Fortinet 16.8, insurers and brokers between 0.5 and 4.6"></svg>
+      <p class="note">Source: companiesmarketcap.com, 21 Nov 2026. 보험사의 '매출'은 보험료와 투자수익이 섞여 있어 P/S 비교는 거칠다는 점을 감안하십시오.</p>
+    </div>
+  </div>
+  <div class="tbl-wrap" style="margin-top:14px"><table>
+    <thead><tr><th>회사</th><th class="n">시총 ($B)</th><th class="n">P/S 현재</th><th class="n">P/E 2025말</th><th class="n">P/B 2025말</th><th class="n">P/B 2021말</th><th>한 줄</th></tr></thead>
+    <tbody>
+      <tr><td>Berkshire Hathaway</td><td class="n">1,210</td><td class="n">2.56</td><td class="n">16.2</td><td class="n">1.49</td><td class="n">1.30</td><td>GEICO·재보험 + 지주사</td></tr>
+      <tr><td>Chubb</td><td class="n">142.0</td><td class="n">2.04</td><td class="n">12.0</td><td class="n">1.55</td><td class="n">1.39</td><td>고점 근처. 가장 안정적</td></tr>
+      <tr><td>Progressive</td><td class="n">133.7</td><td class="n">1.33</td><td class="n">11.9</td><td class="n">4.10</td><td class="n">3.29</td><td>ROE가 높아 P/B 프리미엄. soft market에 하락</td></tr>
+      <tr><td>Marsh McLennan</td><td class="n">98.1</td><td class="n">2.85</td><td class="n">21.8</td><td class="n">5.87</td><td class="n">7.80</td><td>최대 broker. P/S 4.27(2024) → 2.85</td></tr>
+      <tr><td>Travelers</td><td class="n">80.6</td><td class="n">1.54</td><td class="n">10.4</td><td class="n">1.95</td><td class="n">1.31</td><td>2026년 사상 최고 시총(soft market에도)</td></tr>
+      <tr><td>Arthur J. Gallagher</td><td class="n">71.6</td><td class="n">3.54</td><td class="n">44.3</td><td class="n">2.82</td><td class="n">4.13</td><td>P/S 6.19(2024) → 3.54</td></tr>
+      <tr><td>Aon</td><td class="n">70.7</td><td class="n">3.23</td><td class="n">20.6</td><td class="n">7.77</td><td class="n">n/m</td><td>자사주 매입으로 자본이 작아 P/B 왜곡</td></tr>
+      <tr><td>Brown &amp; Brown</td><td class="n">24.2</td><td class="n">2.94</td><td class="n">23.4</td><td class="n">2.11</td><td class="n">4.73</td><td>고점 대비 −33%</td></tr>
+      <tr><td>Kinsale</td><td class="n">9.0</td><td class="n">3.85</td><td class="n">18.0</td><td class="n">4.67</td><td class="n">7.76</td><td>P/E 50(2020) → 18. 성장은 계속</td></tr>
+      <tr><td>RLI</td><td class="n">6.6</td><td class="n">2.64</td><td class="n">14.6</td><td class="n">3.23</td><td class="n">4.13</td><td>specialty</td></tr>
+      <tr><td>Lemonade</td><td class="n">2.8</td><td class="n">4.64</td><td class="n">적자</td><td class="n">10.6</td><td class="n">2.63</td><td>insurtech 중 그나마 반등</td></tr>
+      <tr><td>Root</td><td class="n">0.6</td><td class="n">0.46</td><td class="n">29.0</td><td class="n">3.87</td><td class="n">1.46</td><td>상장 연도 대비 −86%</td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">P/E는 companiesmarketcap의 연말 trailing 값(reported EPS)입니다. AJG의 44배는 인수 관련 상각 때문에 높게 나옵니다. 보험 업계는 보통 adjusted EPS로 봅니다.</p>
+</section>
+
+<section id="bloom">
+  <h2><span class="num">08</span>Bloom 패턴 — 보험에는 왜 '폭발형' 10배가 없었나</h2>
+  <p class="sub">Bloom Energy(2001년 설립)는 AI 데이터센터 전력 부족이라는 충격으로 2년 만에 28배가 됐습니다(2023말 → 2026.6 주간 고점). 보험에는 그런 폭발형이 없었습니다. 조건을 비교하면 이유가 보입니다.</p>
+  <div class="grid2">
+    <div class="card chart-card">
+      <h3>Bloom Energy 시총 (2023말 = 1.0)</h3>
+      <svg id="bloomline" class="diagram" viewBox="0 0 520 260" role="img" aria-label="Bloom Energy market cap indexed to end 2023 rising to about 28x in June 2026 and 12.7x now"></svg>
+      <p class="note">주간 고점 2026-06-20 $93.6B, 현재 $42.1B(−55%). P/S 2.49(2023) → 22.2(현재). Source: companiesmarketcap.com, Fortune(2025.10).</p>
+    </div>
+    <div class="tbl-wrap"><table>
+      <thead><tr><th>조건</th><th>Bloom</th><th>보험 (Progressive·Kinsale)</th></tr></thead>
+      <tbody>
+        <tr><td>① 오래된 리더, 검증된 제품</td><td>있음 (2001)</td><td>있음 (1937, E&amp;S 업계 출신 창업)</td></tr>
+        <tr><td>② 비선형 수요 충격</td><td>AI DC 전력</td><td>약함. 재해·인플레가 요율을 몇 년에 걸쳐 올림</td></tr>
+        <tr><td>③ 병목 속 '지금 납품'</td><td>time-to-power</td><td>자본이 병목. hard market에 자본 있는 회사가 수혜</td></tr>
+        <tr><td>④ 낮은 출발 멀티플</td><td>P/S 2.5</td><td>P/S 0.8 (PGR) · 5.0 (KNSL)</td></tr>
+        <tr><td>⑤ 결과</td><td>2년에 28배 → −55%</td><td>13년에 12~19배 → −20~−27%</td></tr>
+      </tbody>
+    </table></div>
+  </div>
+  <div class="callout"><b>읽는 법:</b> 보험의 수요 충격은 요율 cycle을 통해 천천히 들어옵니다. 그리고 자본 규제가 성장 속도를 묶습니다. 그래서 10배는 나왔지만 '폭발'이 아니라 '복리'였습니다. 사이버는 이 점에서 보험보다 Bloom·국방에 가깝습니다. 공격 사건 하나가 예산을 한 번에 바꿀 수 있기 때문입니다.</div>
+</section>
+
+<section id="cyber">
+  <h2><span class="num">09</span>사이버에 주는 교훈 — 3개 산업 나란히</h2>
+  <p class="sub">세 primer에 같은 표를 넣었습니다. 보험은 사이버와 '위험'이라는 같은 수요를 다른 방식으로 파는 산업입니다. 보안은 손실을 막고, 보험은 손실을 떠안습니다.</p>
+  <div class="tbl-wrap"><table>
+    <thead><tr><th>산업</th><th>TAM (2025)</th><th>10배 리더 (설립)</th><th class="n">출발 P/S</th><th class="n">고점 P/S</th><th>10배의 원천</th><th>고점 후</th></tr></thead>
+    <tbody>
+      <tr><td><b>국방</b></td><td>$2.89T</td><td>Rheinmetall (1889), Hanwha Aero (1977), Saab (1937)</td><td class="n">0.4–0.7</td><td class="n">1.8–8.1</td><td>멀티플 57–86%</td><td class="dn">−27 ~ −75%</td></tr>
+      <tr><td><b>보험</b></td><td>비생명 $4.8T</td><td>Progressive (1937), AJG (1927), Kinsale (2009)</td><td class="n">0.8–5.0</td><td class="n">1.9–9.9</td><td>이익 성장 (멀티플 12–43%)</td><td class="dn">−20 ~ −27%</td></tr>
+      <tr><td><b>물리보안</b></td><td>제품 ~$121B + 서비스 ~$259B</td><td>Axon (1993), Motorola Sol. (1928), Hikvision (2001)</td><td class="n">2.1–8.3</td><td class="n">7.2–22.4</td><td>Axon 매출 7.8× + 멀티플 4.7×</td><td class="dn">−49 ~ −64%</td></tr>
+      <tr><td>참고: Bloom</td><td>AI DC 전력</td><td>Bloom (2001)</td><td class="n">2.5</td><td class="n">22.2</td><td>멀티플 82%</td><td class="dn">−55%</td></tr>
+      <tr><td><b>사이버</b></td><td>~$249B</td><td>PANW (2005), CRWD (2011), FTNT (2000)</td><td class="n">13.3 / 25.0</td><td class="n">현재 23.6 / 36.0</td><td>매출 (멀티플 4–7%)</td><td>−17 ~ −36% (2026.10 고점 대비)</td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">사이버 행: PANW 2012→2025 시총 35.9배 = P/S 1.2배 × 매출 30.6배. CRWD 2019→2025 시총 11.5배 = P/S 1.2배 × 매출 9.6배. Source: companiesmarketcap.com, 21 Nov 2026. 사이버 TAM은 자체 cyber 리서치(Gartner 인용).</p>
+  <div class="grid2" style="margin-top:14px">
+    <div class="card">
+      <h3>보험에서 사이버로 옮길 수 있는 것</h3>
+      <ul class="note">
+        <li><b>데이터를 가진 기존 회사가 이긴다.</b> Progressive는 수십 년의 운전·청구 데이터로 가격을 매겼고, 앱만 가진 insurtech는 졌습니다. 사이버에서는 CrowdStrike의 endpoint telemetry나 PANW의 network 데이터가 그 역할입니다. AI-native 신생 보안 회사가 넘어야 할 벽입니다.</li>
+        <li><b>10배는 복리로도 나온다.</b> 연 21~25% 이익 성장 13년이면 10~19배입니다. 사이버 리더(PANW·CRWD)의 지난 10배도 이 방식이었습니다(멀티플 기여 4~7%).</li>
+        <li><b>Cycle은 있다.</b> 보험의 hard/soft market처럼 사이버 예산에도 검증 강화기(2022–23 deal 지연)가 있었습니다.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>옮길 수 없는 것 (그리고 위험 신호)</h3>
+      <ul class="note">
+        <li><b>사이버 vendor는 손실을 떠안지 않는다.</b> 그래서 P/S 17~36배가 가능합니다. 보험사는 손실을 떠안기 때문에 P/B 1.5~4.7배입니다.</li>
+        <li><b>그런데 보안 회사가 '결과 보장'을 팔기 시작하면</b>(예: endpoint 업체들의 breach·ransomware warranty), 경제학이 보험 쪽으로 이동합니다. 보장 범위가 커질수록 멀티플 논리가 약해질 수 있습니다(추론).</li>
+        <li><b>사이버보험의 둔화.</b> 사이버보험은 3년째 성장이 둔화되고 요율이 하락 중입니다(Munich Re·Swiss Re). '사이버 위험이 폭증한다'는 thesis와 보험 가격 데이터가 아직 일치하지 않습니다. 사이버 TAM thesis를 쓸 때 반론으로 다뤄야 할 숫자입니다.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="tbl-wrap" style="margin-top:14px"><table>
+    <thead><tr><th>CRWD (P/S 36배)가 시총 10배가 되려면</th><th class="n">10년 뒤 P/S</th><th class="n">필요 매출 배수</th><th class="n">연 25% 성장 시 걸리는 기간</th></tr></thead>
+    <tbody>
+      <tr><td>멀티플 유지</td><td class="n">36×</td><td class="n">10×</td><td class="n">10.3년</td></tr>
+      <tr><td>Axon 고점 수준으로 하락</td><td class="n">20×</td><td class="n">18×</td><td class="n">13.0년</td></tr>
+      <tr><td>FTNT 현재 수준으로 하락</td><td class="n">12×</td><td class="n">30×</td><td class="n">15.2년</td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">계산: 필요 매출 배수 = 10 × 36 ÷ 미래 P/S. 기간 = ln(배수) ÷ ln(1.25). 희석(SBC)은 무시했습니다. 비교: Progressive는 P/S 0.78배에서 출발해 13년 만에 시총 11.7배가 됐습니다. 투자 조언이 아니라 산수입니다.</p>
+</section>
+
+<section id="debate">
+  <h2><span class="num">10</span>Bull vs Bear — 보험 업종, 지금</h2>
+  <div class="tbl-wrap deb"><table>
+    <thead><tr><th>Debate</th><th>Bull</th><th>Bear</th><th>What to watch</th></tr></thead>
+    <tbody>
+      <tr><td>요율 cycle</td><td>Swiss Re: 이번 soft cycle은 과거보다 얕음. 2027 1.0%, 2028 2.0% 실질 회복 전망</td><td>2026 비생명 실질 0.6%로 cycle 저점. E&amp;S 성장 8년 만의 최저</td><td>1/1 재보험 갱신 요율</td></tr>
+      <tr><td>Progressive</td><td>3Q26 combined ratio 88.7로 개선, 자사주 매입 $1.6B(2026 1~3Q)</td><td>보험료 성장 ~4%로 둔화, 경쟁사 요율 인하</td><td>월간 실적(Progressive는 매월 공시)</td></tr>
+      <tr><td>Broker</td><td>capital-light, 인수 pipeline</td><td>P/S가 2024 대비 30~50% 하락. 원인은 soft market에 따른 유기적 성장 둔화로 흔히 설명됨(직접 검증 안 함)</td><td>4Q26 organic growth</td></tr>
+      <tr><td>새 위험</td><td>사이버보험 2030년 2배 전망, AI 책임보험</td><td>사이버보험 요율 하락·성장 둔화</td><td>Munich Re·Swiss Re 업데이트</td></tr>
+      <tr><td>AI</td><td>데이터 많은 기존사가 underwriting·청구 효율 개선</td><td>AI가 broker 중개 기능을 일부 대체할 수 있다는 우려(추론)</td><td>expense ratio 추이</td></tr>
+    </tbody>
+  </table></div>
+  <div class="callout"><b>결정 변수:</b> 보험은 TAM이 아니라 <b>요율 cycle과 underwriting 규율</b>이 주가를 결정합니다. 사이버도 TAM 숫자보다 '가격을 유지하면서 점유율을 늘리는가'(Progressive 방식)가 더 중요한 지표일 수 있습니다.</div>
+</section>
+
+<section id="watch">
+  <h2><span class="num">11</span>Signposts</h2>
+  <div class="tbl-wrap"><table>
+    <thead><tr><th>시점</th><th>이벤트</th><th>왜 중요한가</th></tr></thead>
+    <tbody>
+      <tr><td class="mono">2027.1.1</td><td>1/1 재보험 갱신</td><td>soft market의 깊이를 확인하는 첫 가격 신호</td></tr>
+      <tr><td class="mono">2027.1~2</td><td>4Q26 실적 (Travelers·Chubb·Progressive·broker)</td><td>2027 요율·organic growth 가이던스</td></tr>
+      <tr><td class="mono">매월</td><td>Progressive 월간 실적</td><td>업계에서 가장 빠른 요율·성장 신호</td></tr>
+      <tr><td class="mono">2027 중</td><td>Swiss Re sigma, Munich Re cyber survey</td><td>TAM 전망과 사이버보험 성장률 갱신</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section id="gloss">
+  <h2><span class="num">12</span>약어표 · Who's who</h2>
+  <details class="gl" open><summary>펼치기/접기</summary><div class="gl-grid">
+    <div><b>TAM</b> Total Addressable Market. 이론상 최대 시장 규모.</div>
+    <div><b>P&amp;C</b> Property &amp; Casualty. 재산·배상책임 보험(비생명).</div>
+    <div><b>E&amp;S</b> Excess &amp; Surplus lines. 표준 보험사가 받지 않는 복잡한 위험. 요율·약관 규제가 느슨함.</div>
+    <div><b>DPW</b> Direct Premiums Written. 원수 보험료.</div>
+    <div><b>CR</b> Combined Ratio. (손해 + 비용) ÷ 보험료. 100 미만이면 underwriting 이익.</div>
+    <div><b>Float</b> 보험료를 받고 보험금을 내기 전까지 보험사가 운용하는 돈.</div>
+    <div><b>Hard / soft market</b> 요율 상승기 / 하락기.</div>
+    <div><b>MGA</b> Managing General Agent. 보험사 대신 인수 권한을 가진 대리점.</div>
+    <div><b>P/B</b> Price-to-Book. 시가총액 ÷ 자기자본.</div>
+    <div><b>P/S · P/E</b> 시가총액 ÷ 매출 · 순이익.</div>
+    <div><b>ROE</b> Return on Equity. 순이익 ÷ 자기자본.</div>
+    <div><b>Telematics</b> 차량 운행 데이터를 보험료 산정에 쓰는 기술(Progressive Snapshot).</div>
+    <div><b>Swiss Re sigma</b> Swiss Re Institute의 연례 세계 보험시장 보고서.</div>
+    <div><b>AM Best</b> 미국 보험 전문 신용평가·통계 기관.</div>
+    <div><b>Progressive</b> 1937년 Ohio 설립. 미국 대형 자동차보험사. 직판·데이터 가격 책정.</div>
+    <div><b>Arthur J. Gallagher (AJG)</b> 1927년 Chicago 설립 broker. 인수로 성장.</div>
+    <div><b>Kinsale</b> 2009년 Virginia 설립, 2016년 상장. E&amp;S 전문.</div>
+    <div><b>Brown &amp; Brown</b> 1939년 Florida 설립 broker.</div>
+    <div><b>Root / Lemonade</b> 2015년 설립, 2020년 상장한 insurtech.</div>
+    <div><b>Lloyd's</b> 1688년 London 커피하우스에서 시작한 보험 시장.</div>
+    <div><b>SBC</b> Stock-Based Compensation. 주식보상(희석).</div>
+    <div><b>PANW / CRWD / FTNT</b> Palo Alto Networks / CrowdStrike / Fortinet.</div>
+  </div></details>
+</section>
+
+<section id="sources">
+  <h2><span class="num">13</span>Sources</h2>
+  <div class="grid2">
+    <div class="card"><h3>Internal Research Notes</h3><ul class="src">
+      <li>자체 Cybersecurity Industry Primer 리서치 노트 — 구조, 사이버 TAM($248.9B, Gartner 인용)</li>
+      <li>Travelers 10-K (FY01–FY25) 아카이브는 향후 개별 보험사 심화 분석 단계에서 활용 예정입니다.</li>
+    </ul></div>
+    <div class="card"><h3>Online (2025–2026)</h3><ul class="src">
+      <li><a href="https://www.swissre.com/institute/research/sigma-research/sigma-2026-07-world-insurance.html">Swiss Re Institute — sigma 2/2026 World insurance (2026.7)</a></li>
+      <li><a href="https://www.insurancebusinessmag.com/us/news/excess-surplus/surplus-lines-hit-143bn-record-as-placement-market-shifts-589475.aspx">Insurance Business — Surplus lines hit $143bn record (AM Best)</a></li>
+      <li><a href="https://www.spglobal.com/market-intelligence/en/news-insights/research/2026/04/us-e-and-s-industry-growth-rate-dips-into-single-digits-in-2025">S&amp;P Global — US E&amp;S growth dips into single digits (2026.4)</a></li>
+      <li><a href="https://riskandinsurance.com/mga-premiums-hit-108-7-billion-in-2025-as-capacity-scrutiny-tightens/">Risk &amp; Insurance — MGA premiums $108.7B (2025)</a></li>
+      <li><a href="https://www.munichre.com/en/insights/cyber/global-cyber-risk-and-insurance-survey-2026.html">Munich Re — Global Cyber Risk and Insurance Survey 2026</a></li>
+      <li><a href="https://www.insurancebusinessmag.com/us/news/breaking-news/progressives-q3-profit-slips-3-despite-better-underwriting-margin-593580.aspx">Insurance Business — Progressive Q3 2026</a></li>
+      <li><a href="https://www.fool.com/investing/2026/01/11/down-21-from-all-time-highs-is-progressive-stock-a">Motley Fool — Progressive P/B (2026.1)</a></li>
+      <li><a href="https://fortune.com/2025/10/16/bloom-energy-stock-fuel-cells-ai-data-center-power/">Fortune — Bloom Energy (2025.10)</a></li>
+      <li><a href="https://companiesmarketcap.com/insurance/largest-insurance-companies-by-market-cap/">companiesmarketcap.com — 시총·P/S·P/E·P/B 이력 (21 Nov 2026 조회)</a></li>
+    </ul><p class="note">Swiss Re의 2025년 생명+비생명 합계 보험료는 찾지 못해 비생명($4.8T)만 썼습니다. StockAnalysis는 bot 확인 화면 때문에 열지 못했습니다. 1871 Chicago 대화재의 보험사 일화는 널리 인용되는 이야기이며, 1차 사료로 확인하지 않았습니다.</p></div>
+  </div>
+  <footer>중요 고지사항: IGS Partners 및 IGS Research는 교육·분석 및 개인 포트폴리오 목적의 가상 사모펀드(PE) 모델 플랫폼이며, 등록·인가된 자산운용사 또는 투자자문업자가 아닙니다. 본 리포트는 교육·연구용 요약이며 투자 권유가 아닙니다. 수치는 출처의 정의(명목 USD, TTM 매출, reported EPS, 연말 P/B)를 따르며 데이터 제공처마다 정의가 다릅니다.</footer>
+</section>
+
+</main>
+
+<script>
+/* ---------- Primer: tiny static chart library. Draws once; redraws on colour-scheme change. ---------- */
+const Primer=(function(){
+  const NS="http://www.w3.org/2000/svg";
+  const css=n=>getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+  const col=c=>c&&c.startsWith('--')?css(c):c;
+  const el=(tag,a,p,txt)=>{const e=document.createElementNS(NS,tag);for(const k in a)e.setAttribute(k,a[k]);if(txt!=null)e.textContent=txt;if(p)p.appendChild(e);return e;};
+  const vb=s=>s.viewBox.baseVal;
+  const fmt=(v,d)=>typeof v==='number'?v.toFixed(d==null?(Math.abs(v)<20&&v%1?2:0):d):v;
+  const jobs=[];const reg=f=>{jobs.push(f);f();};
+
+  /* bars(id,{data:[[label,value,'a'|'f']], max, ticks:[..], band:{at:label,lo,hi,label}, color:'--s1', dec}) */
+  function bars(id,o){reg(()=>{const s=document.getElementById(id);s.innerHTML='';const {width:W,height:H}=vb(s);
+    const L=40,R=o.band?80:10,T=18,B=32,max=o.max||Math.max(...o.data.map(d=>d[1]))*1.15,c=col(o.color||'--s1');
+    const y=v=>T+(H-T-B)*(1-v/max);
+    (o.ticks||[0,max/2,max]).forEach(g=>{el('line',{x1:L,x2:W-R,y1:y(g),y2:y(g),stroke:css('--grid')},s);el('text',{x:L-6,y:y(g)+4,'text-anchor':'end','font-size':11,fill:css('--muted')},s,fmt(g,0));});
+    const bw=(W-L-R)/o.data.length;
+    o.data.forEach((d,i)=>{const [lab,v,k]=d;const x=L+i*bw+bw*.2,w=bw*.6,a=k!=='f';
+      el('rect',{x,y:y(v),width:w,height:y(0)-y(v),rx:4,fill:a?c:'transparent',stroke:c,'stroke-width':a?0:2,'stroke-dasharray':a?'':'5 4'},s);
+      el('text',{x:x+w/2,y:y(v)-6,'text-anchor':'middle','font-size':12,'font-weight':700,fill:css('--ink')},s,fmt(v,o.dec));
+      el('text',{x:x+w/2,y:H-B+18,'text-anchor':'middle','font-size':11.5,fill:css('--muted')},s,lab);
+      if(o.band&&o.band.at===lab){el('rect',{x:x-3,y:y(o.band.hi),width:w+6,height:y(o.band.lo)-y(o.band.hi),rx:3,fill:css('--s2'),opacity:.85},s);
+        el('text',{x:x+w+8,y:y((o.band.lo+o.band.hi)/2)+4,'font-size':11,fill:css('--ink')},s,o.band.label);}
+    });});}
+
+  /* line(id,{x0,x1 (ms or numbers), y0,y1, yTicks:[..], yFmt, xTicks:[[x,label]], series:[{color,points:[[x,y]]}],
+            markers:[[x,y,label,dx,dy,anchor]], markerColor, notes:[[x,y,text,dx,dy]], refs:[{y,label,color,labelX}], band:{x0,x1,y0,y1,color}}) */
+  function line(id,o){reg(()=>{const s=document.getElementById(id);s.innerHTML='';const {width:W,height:H}=vb(s);
+    const L=46,R=16,T=16,B=36;const X=v=>typeof v==='string'?Date.parse(v):v;
+    const x=v=>L+(W-L-R)*(X(v)-X(o.x0))/(X(o.x1)-X(o.x0)), y=v=>T+(H-T-B)*(1-(v-o.y0)/(o.y1-o.y0));
+    (o.yTicks||[]).forEach(g=>{el('line',{x1:L,x2:W-R,y1:y(g),y2:y(g),stroke:css('--grid')},s);el('text',{x:L-8,y:y(g)+4,'text-anchor':'end','font-size':11,fill:css('--muted')},s,(o.yFmt||(v=>v))(g));});
+    (o.xTicks||[]).forEach(t=>{const xx=x(t[0]);el('line',{x1:xx,x2:xx,y1:T,y2:H-B,stroke:css('--grid'),'stroke-dasharray':'2 4'},s);el('text',{x:xx+4,y:H-B+18,'font-size':11.5,fill:css('--muted')},s,t[1]);});
+    if(o.band){const b=o.band;el('rect',{x:x(b.x0),y:y(b.y1),width:x(b.x1)-x(b.x0),height:y(b.y0)-y(b.y1),fill:col(b.color||'--s2'),opacity:.08},s);}
+    (o.refs||[]).forEach(r=>{el('line',{x1:L,x2:W-R,y1:y(r.y),y2:y(r.y),stroke:col(r.color||'--s2'),'stroke-dasharray':'6 5','stroke-width':1.5},s);
+      el('text',{x:r.labelX!=null?x(r.labelX):L+6,y:y(r.y)-8,'text-anchor':r.labelX!=null?'middle':'start','font-size':11.5,fill:css('--ink')},s,r.label);});
+    (o.series||[]).forEach(se=>{const c=col(se.color||'--s1');
+      el('path',{d:se.points.map((p,i)=>(i?'L':'M')+x(p[0]).toFixed(1)+' '+y(p[1]).toFixed(1)).join(' '),fill:'none',stroke:c,'stroke-width':2.5,'stroke-linejoin':'round','stroke-dasharray':se.dashed?'7 5':''},s);
+      se.points.forEach(p=>el('circle',{cx:x(p[0]),cy:y(p[1]),r:3.5,fill:c,stroke:css('--surface'),'stroke-width':2},s));
+      if(se.endLabel){const p=se.points[se.points.length-1];el('text',{x:x(p[0])-6,y:y(p[1])+20,'text-anchor':'end','font-size':12,'font-weight':700,fill:css('--ink')},s,se.endLabel);}});
+    (o.notes||[]).forEach(n=>el('text',{x:x(n[0])+(n[3]||0),y:y(n[1])+(n[4]||0),'text-anchor':'middle','font-size':11,fill:css('--muted')},s,n[2]));
+    (o.markers||[]).forEach(m=>{el('circle',{cx:x(m[0]),cy:y(m[1]),r:5,fill:col(o.markerColor||'--s2'),stroke:css('--surface'),'stroke-width':2},s);
+      el('text',{x:x(m[0])+(m[3]==null?10:m[3]),y:y(m[1])+(m[4]==null?4:m[4]),'text-anchor':m[5]||'start','font-size':11,fill:css('--ink')},s,m[2]);});
+    (o.texts||[]).forEach(t=>el('text',{x:x(t[0])+(t[3]||0),y:y(t[1])+(t[4]||0),'font-size':12,'font-weight':700,fill:css('--ink'),'text-anchor':t[5]||'start'},s,t[2]));
+  });}
+
+  /* dots(id,{rows:[[label,value]], v0,v1, ticks:[..], tickFmt, current:{v,label}, avg:{v,label}, fmt:(v)=>string, L,R (margins), fs (font size)})
+     sorted by caller; values below current are labelled on the left so text never sits on the connector */
+  function dots(id,o){reg(()=>{const s=document.getElementById(id);s.innerHTML='';const {width:W,height:H}=vb(s);
+    const L=o.L||96,R=o.R||80,T=12,B=30;const x=v=>L+(W-L-R)*(v-o.v0)/(o.v1-o.v0);const rh=(H-T-B)/o.rows.length;
+    (o.ticks||[]).forEach(g=>{el('line',{x1:x(g),x2:x(g),y1:T,y2:H-B,stroke:css('--grid')},s);el('text',{x:x(g),y:H-B+18,'text-anchor':'middle','font-size':11,fill:css('--muted')},s,(o.tickFmt||(v=>v))(g));});
+    if(o.current)el('line',{x1:x(o.current.v),x2:x(o.current.v),y1:T,y2:H-B,stroke:css('--ink'),'stroke-width':2},s);
+    if(o.avg)el('line',{x1:x(o.avg.v),x2:x(o.avg.v),y1:T,y2:H-B,stroke:css('--s2'),'stroke-width':2,'stroke-dasharray':'6 5'},s);
+    o.rows.forEach((r,i)=>{const cy=T+rh*i+rh/2;
+      el('text',{x:L-10,y:cy+4,'text-anchor':'end','font-size':o.fs||12.5,'font-weight':600,fill:css('--ink')},s,r[0]);
+      if(o.current)el('line',{x1:x(o.current.v),x2:x(r[1]),y1:cy,y2:cy,stroke:css('--s1'),'stroke-width':2,opacity:.45},s);
+      el('circle',{cx:x(r[1]),cy,r:7,fill:css('--s1'),stroke:css('--surface'),'stroke-width':2},s);
+      const lab=o.fmt?o.fmt(r[1]):fmt(r[1],2)+(o.current?'  '+((r[1]/o.current.v-1)*100>=0?'+':'')+Math.round((r[1]/o.current.v-1)*100)+'%':'');
+      const left=o.current&&r[1]<o.current.v;el('text',{x:x(r[1])+(left?-14:14),y:cy+4,'text-anchor':left?'end':'start','font-size':o.fs||12,fill:css('--ink'),'font-family':css('--f-mono')},s,lab);});
+  });}
+
+  /* waterfall(id,{items:[[label,value,'d'|'t']], max, min, ticks, caption}) */
+  function waterfall(id,o){reg(()=>{const s=document.getElementById(id);s.innerHTML='';const {width:W,height:H}=vb(s);
+    const L=40,R=10,T=20,B=44,max=o.max,min=o.min||0;const y=v=>T+(H-T-B)*(1-(v-min)/(max-min));
+    (o.ticks||[]).forEach(g=>{el('line',{x1:L,x2:W-R,y1:y(g),y2:y(g),stroke:css('--grid')},s);el('text',{x:L-6,y:y(g)+4,'text-anchor':'end','font-size':11,fill:css('--muted')},s,g);});
+    const bw=(W-L-R)/o.items.length;let run=0;
+    o.items.forEach((it,i)=>{const [lab,v,k]=it;let a,b,c;
+      if(k==='t'){a=0;b=v;run=v;c=css('--ink');}else{a=run;b=run+v;run=b;c=v>=0?css('--s1'):css('--bear');}
+      const top=y(Math.max(a,b)),bot=y(Math.min(a,b)),x=L+i*bw+bw*.18,w=bw*.64;
+      el('rect',{x,y:top,width:w,height:Math.max(2,bot-top),rx:4,fill:c},s);
+      el('text',{x:x+w/2,y:top-6,'text-anchor':'middle','font-size':12,'font-weight':700,fill:css('--ink')},s,(v>0&&k!=='t'?'+':'')+v);
+      el('text',{x:x+w/2,y:H-B+18,'text-anchor':'middle','font-size':11.5,fill:css('--muted')},s,lab);
+      if(i<o.items.length-1){const nx=L+(i+1)*bw+bw*.18;el('line',{x1:x+w,x2:nx,y1:y(run),y2:y(run),stroke:css('--faint'),'stroke-dasharray':'3 3'},s);}});
+    el('text',{x:L,y:H-6,'font-size':11,fill:css('--muted')},s,o.caption||'버건디 = 이익, 블랙 = 손실, 차콜 = 합계');
+  });}
+
+  /* stacked(id,{rows:[[label,[v1,v2,v3],endLabel]], colors:['--s1','--s2','--s3'], max, ticks, tickFmt, dec, L,R}) — horizontal; raise L for long row labels */
+  function stacked(id,o){reg(()=>{const s=document.getElementById(id);s.innerHTML='';const {width:W,height:H}=vb(s);
+    const L=o.L||60,R=o.R||80,T=14,B=26;const cols=(o.colors||['--s1','--s2','--s3']).map(col);
+    const max=o.max||Math.max(...o.rows.map(r=>r[1].reduce((a,b)=>a+b,0)));const x=v=>L+(W-L-R)*v/max;const rh=(H-T-B)/o.rows.length;
+    (o.ticks||[0,max/2,max]).forEach(g=>{el('line',{x1:x(g),x2:x(g),y1:T,y2:H-B,stroke:css('--grid')},s);el('text',{x:x(g),y:H-8,'text-anchor':'middle','font-size':11,fill:css('--muted')},s,(o.tickFmt||(v=>fmt(v,0)))(g));});
+    o.rows.forEach((r,i)=>{const cy=T+rh*i+rh*.2,h=rh*.6;let acc=0;
+      el('text',{x:L-8,y:cy+h/2+4,'text-anchor':'end','font-size':13,'font-weight':700,fill:css('--ink')},s,r[0]);
+      r[1].forEach((v,j)=>{if(!v)return;const xx=x(acc),w=x(acc+v)-x(acc)-2;
+        el('rect',{x:xx,y:cy,width:Math.max(1,w),height:h,rx:3,fill:cols[j]},s);
+        if(w>34)el('text',{x:xx+w/2,y:cy+h/2+4,'text-anchor':'middle','font-size':11.5,'font-weight':700,fill:'#fff'},s,fmt(v,o.dec));
+        acc+=v;});
+      if(r[2])el('text',{x:x(acc)+6,y:cy+h/2+4,'font-size':12,fill:css('--ink'),'font-family':css('--f-mono')},s,r[2]);});
+  });}
+
+  matchMedia('(prefers-color-scheme: dark)').addEventListener('change',()=>jobs.forEach(f=>f()));
+  return {bars,line,dots,waterfall,stacked};
+})();
+
+
+Primer.bars('es',{data:[["2000",3.6,"a"],["2025",12.9,"a"]],max:15,ticks:[0,5,10,15],dec:1});
+Primer.bars('cyins',{data:[["2025",15,"a"],["2030F (Munich Re 28–32 중간값)",30,"f"]],max:38,ticks:[0,10,20,30]});
+Primer.line('path',{x0:'2016-12-01',x1:'2027-06-01',y0:0,y1:18,yTicks:[0,5,10,15],yFmt:v=>v+'×',
+  xTicks:[['2017-01-01','2017'],['2019-01-01','2019'],['2021-01-01','2021'],['2023-01-01','2023'],['2025-01-01','2025']],
+  series:[{color:'--s1',points:[["2017-01-31",1.06],["2017-04-28",1.12],["2017-07-31",1.33],["2017-10-31",1.37],["2018-01-31",1.53],["2018-04-30",1.71],["2018-07-31",1.7],["2018-10-31",1.97],["2019-01-31",1.91],["2019-04-30",2.22],["2019-07-31",2.3],["2019-10-18",1.99],["2020-01-31",2.29],["2020-04-23",2.32],["2020-07-02",2.25],["2020-10-15",2.77],["2021-01-04",2.76],["2021-04-09",2.72],["2021-07-09",2.83],["2021-10-02",2.59],["2022-01-01",2.91],["2022-04-02",3.27],["2022-07-02",3.37],["2022-10-01",3.3],["2023-01-07",3.83],["2023-04-01",4.07],["2023-07-01",3.76],["2023-10-07",4.06],["2024-01-06",4.63],["2024-04-06",6.0],["2024-07-06",5.98],["2024-10-05",7.27],["2025-01-04",6.89],["2025-04-05",7.34],["2025-07-05",7.45],["2025-10-04",7.0],["2026-01-03",6.04],["2026-04-04",5.56],["2026-07-04",6.57],["2026-10-03",5.93],["2026-11-21",6.49]]},{color:'--s2',points:[["2017-01-31",0.86],["2017-04-28",1.06],["2017-07-31",1.14],["2017-10-31",1.28],["2018-01-31",1.41],["2018-04-30",1.52],["2018-07-31",1.76],["2018-10-31",1.78],["2019-01-31",1.73],["2019-04-30",2.17],["2019-07-31",2.69],["2019-10-31",3.29],["2020-01-31",3.56],["2020-04-30",3.39],["2020-07-13",4.9],["2020-10-08",6.26],["2021-01-04",6.43],["2021-04-09",5.42],["2021-07-09",5.39],["2021-10-02",5.23],["2022-01-01",7.61],["2022-04-02",7.44],["2022-07-02",7.59],["2022-10-01",8.2],["2023-01-07",8.8],["2023-04-01",9.85],["2023-07-01",12.15],["2023-10-07",14.01],["2024-01-06",11.65],["2024-04-06",14.57],["2024-07-06",12.47],["2024-10-05",15.9],["2025-01-04",13.99],["2025-04-05",14.99],["2025-07-05",15.57],["2025-10-04",15.23],["2026-01-03",12.82],["2026-04-04",11.25],["2026-07-04",11.48],["2026-10-03",10.53],["2026-11-21",12.58]]},{color:'--s3',points:[["2017-01-31",0.95],["2017-04-28",0.98],["2017-07-31",1.02],["2017-10-31",1.04],["2018-01-31",1.17],["2018-04-30",1.02],["2018-07-31",1.0],["2018-10-31",0.95],["2019-01-31",0.95],["2019-04-30",1.08],["2019-07-31",1.1],["2019-10-24",0.98],["2020-01-31",0.97],["2020-04-23",0.73],["2020-07-09",0.8],["2020-10-08",0.84],["2021-01-08",1.02],["2021-04-01",1.09],["2021-07-09",1.11],["2021-10-02",1.09],["2022-01-01",1.11],["2022-04-02",1.29],["2022-07-02",1.18],["2022-10-01",1.05],["2023-01-07",1.31],["2023-04-01",1.14],["2023-07-01",1.15],["2023-10-07",1.07],["2024-01-06",1.27],["2024-04-06",1.52],["2024-07-06",1.33],["2024-10-05",1.55],["2025-01-04",1.58],["2025-04-05",1.58],["2025-07-05",1.72],["2025-10-04",1.84],["2026-01-03",1.85],["2026-04-04",1.89],["2026-07-04",2.09],["2026-10-03",2.16],["2026-11-21",2.32]]}],
+  texts:[['2024-10-05',15.9,'Kinsale 15.9× (2024.10)',-10,-8,'end'],['2025-07-05',7.45,'Progressive 7.5×',0,-14,'middle'],['2026-11-21',12.58,'12.6×',8,4,'start'],['2026-11-21',6.49,'6.5×',8,4,'start'],['2026-11-21',2.32,'Travelers 2.3×',8,4,'start']]});
+Primer.dots('peak',{rows:[["Arthur J. Gallagher",23.6],["Kinsale*",17.2],["Progressive",13.9],["Brown & Brown",11.2],["Chubb",6.1],["RLI",5.3],["Travelers",3.4],["Lemonade**",0.40],["Root**",0.14]],
+  v0:0,v1:28,ticks:[0,5,10,15,20,25],tickFmt:v=>v+'×',L:140,R:150,
+  fmt:v=>({23.6:'23.6× (현재 19.0×)',17.2:'17.2× (현재 12.6×)',13.9:'13.9× (현재 11.0×)',11.2:'11.2× (현재 7.5×)',6.4:'6.4× (현재 고점)',6.1:'6.1× (현재 6.0×)',5.3:'5.3× (현재 4.3×)',3.4:'3.4× (현재 3.3×)',0.40:'현재 0.40×',0.14:'현재 0.14×'})[v]});
+Primer.line('pbhist',{x0:2010,x1:2025.6,y0:0,y1:6,yTicks:[0,1,2,3,4,5,6],yFmt:v=>v+'×',
+  xTicks:[[2010,'2010'],[2013,'2013'],[2016,'2016'],[2019,'2019'],[2022,'2022'],[2025,'2025']],
+  series:[{color:'--s1',points:[[2010,2.18],[2011,2.09],[2012,2.12],[2013,2.63],[2014,2.29],[2015,2.55],[2016,2.59],[2017,3.53],[2018,3.25],[2019,3.10],[2020,3.40],[2021,3.29],[2022,4.78],[2023,4.60],[2024,5.52],[2025,4.10]]},
+          {color:'--s2',points:[[2010,0.95],[2011,1.00],[2012,1.07],[2013,1.29],[2014,1.37],[2015,1.42],[2016,1.50],[2017,1.56],[2018,1.38],[2019,1.35],[2020,1.22],[2021,1.31],[2022,2.04],[2023,1.75],[2024,1.97],[2025,1.95]]},
+          {color:'--s3',points:[[2010,0.91],[2011,0.97],[2012,0.99],[2013,1.22],[2014,1.28],[2015,1.30],[2016,1.27],[2017,1.33],[2018,1.18],[2019,1.27],[2020,1.17],[2021,1.39],[2022,1.81],[2023,1.45],[2024,1.64],[2025,1.55]]}],
+  texts:[[2024,5.52,'5.52×',0,-12,'middle'],[2025,4.10,'4.10×',4,16,'middle']]});
+Primer.dots('psnow',{rows:[["CrowdStrike",36.0],["Palo Alto",23.6],["Fortinet",16.8],["Lemonade",4.64],["Kinsale",3.85],["Gallagher",3.54],["Aon",3.23],["Brown & Brown",2.94],["Marsh McLennan",2.85],["RLI",2.64],["Berkshire",2.56],["Chubb",2.04],["Travelers",1.54],["Progressive",1.33],["Root",0.46]],
+  v0:0,v1:40,ticks:[0,10,20,30,40],tickFmt:v=>v+'×',L:120,R:60,fmt:v=>v.toFixed(v<10?2:1)+'×'});
+Primer.line('bloomline',{x0:'2023-12-01',x1:'2027-03-01',y0:0,y1:30,yTicks:[0,10,20,30],yFmt:v=>v+'×',
+  xTicks:[['2024-01-01','2024'],['2025-01-01','2025'],['2026-01-01','2026']],
+  series:[{color:'--s1',points:[["2024-01-06",0.93],["2024-04-06",0.8],["2024-07-06",0.83],["2024-10-05",0.75],["2025-01-04",1.68],["2025-04-05",1.15],["2025-07-05",1.7],["2025-10-04",6.37],["2026-01-03",7.04],["2026-04-04",11.48],["2026-07-04",23.24],["2026-10-03",25.68],["2026-11-21",12.7]]}],
+  markers:[['2026-06-20',28.2,'주간 고점 28.2× (2026.6)',-10,-2,'end']],
+  texts:[['2026-11-21',12.7,'12.7×',8,4,'start']]});
+
+</script>
+</body>
+</html>
+{% endraw %}

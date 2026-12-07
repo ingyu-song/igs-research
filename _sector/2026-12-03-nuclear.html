@@ -1,0 +1,845 @@
+---
+layout: none
+title: "Nuclear (원전): 우라늄 계약가는 사상 최고, 원전주는 반토막"
+title_en: "Nuclear Power: Uranium Term Prices at All-Time Highs, Nuclear Equities Cut in Half"
+title_zh: "核电行业深度框架：铀长期合约价创历史新高，核电股却腰斩"
+subtitle: "사상 최고 실물 지표와 30–83% 주가 하락의 간극 — 금리(할인율), 증자 희석, 병목 IP와 기관 수급으로 본 원전 밸류체인"
+subtitle_en: "Bridging record physical fundamentals and 30–83% equity drawdowns through interest rates, dilution, bottleneck IP economics, and institutional flows"
+subtitle_zh: "解析创纪录的实物基本面与股价大跌 30–83% 之间的背离——从利率折现、股权稀释、核心瓶颈 IP 与机构资金流透视核电产业链"
+date: 2026-12-03
+sector: "Energy / Nuclear Power"
+cover_type: "Industry Primer"
+deal_size: "~400 GWe · 81 GW 건설 중"
+deal_size_en: "~400 GWe · 81 GW Building"
+deal_size_zh: "约400 GWe · 在建81 GW"
+summary: "원전 발전량은 2년 연속 사상 최고이고 건설 중 용량은 35년 만에 최대, 우라늄 장기 계약가는 $99/lb로 사상 최고입니다. 그러나 원전주는 2026년 1월 고점 대비 30–83% 하락했습니다. 수요가 아니라 미 10년물 5%대 금리(할인율)와 자금 조달(증자 희석)이 주가를 눌렀으며, 이익은 연료·설계 IP(Westinghouse)와 감가상각이 끝난 기존 원전에 집중됩니다."
+summary_en: "Nuclear generation hit back-to-back records, reactors under construction reached a 35-year high, and long-term uranium hit $99/lb—yet nuclear equities fell 30–83% from January 2026 peaks. Driven by 5%+ US 10Y yields and equity dilution rather than weak demand, value accrues to fuel bottlenecks, reactor IP (Westinghouse), and depreciated merchant plants."
+summary_zh: "全球核电发电量连续两年创新高、在建装机创35年峰值、长期铀价达$99/磅历史高位，但核电股较2026年1月高点回调30–83%。核心诱因在于5%以上的美债利率折现与股权稀释而非需求走弱，产业链利润持续向燃料瓶颈、反应堆IP及存量商运核电站集中。"
+---
+{% raw %}<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nuclear (원전) Industry Primer — IGS Research</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23FFFFFF'/%3E%3Crect x='1' y='1' width='62' height='62' fill='none' stroke='%23141414' stroke-width='2'/%3E%3Crect x='0' y='58' width='64' height='6' fill='%236E0D25'/%3E%3Ctext x='32' y='38' text-anchor='middle' fill='%230A0A0A' font-family='Georgia,serif' font-size='21' font-weight='600' letter-spacing='2'%3EIGS%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;600;700&family=Noto+Serif+KR:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#FFFFFF; --surface:#FFFFFF; --surface-2:#F6F6F6; --ink:#0A0A0A; --muted:#5C5C5C; --faint:#858585;
+  --line:rgba(10,10,10,0.12); --grid:rgba(10,10,10,0.07);
+  --brand:#6E0D25; --brand-dark:#0A0A0A; --brand-soft:rgba(110,13,37,0.08);
+  --s1:#6E0D25; --s1-soft:rgba(110,13,37,0.12); --s2:#181818; --s2-soft:rgba(10,10,10,0.08); --s3:#767676; --s3-soft:rgba(10,10,10,0.06);
+  --good:#6E0D25; --warn:#555555; --crit:#0A0A0A;
+  --bull:#6E0D25; --bull-soft:rgba(110,13,37,0.10); --bear:#1A1A1A; --bear-soft:rgba(10,10,10,0.08);
+  --f-serif:"Cormorant Garamond","Noto Serif KR",Georgia,serif;
+  --f-body:"Inter","Noto Sans KR","Noto Sans SC",system-ui,-apple-system,sans-serif;
+  --f-mono:ui-monospace,"SF Mono",Menlo,monospace;
+  color-scheme:light;
+}
+:root[data-theme="dark"]{
+  --bg:#0E0D0E; --surface:#161516; --surface-2:#1E1C1D; --ink:#F2F0EE; --muted:#B2AEAB; --faint:#86827F;
+  --line:rgba(255,255,255,0.14); --grid:rgba(255,255,255,0.08);
+  --brand:#C84764; --brand-dark:#E06B86; --brand-soft:rgba(152,27,57,0.22);
+  --s1:#C84764; --s1-soft:rgba(152,27,57,0.22); --s2:#E2DEDB; --s2-soft:rgba(255,255,255,0.10); --s3:#8E8A87; --s3-soft:rgba(255,255,255,0.08);
+  --bull:#E06B86; --bull-soft:rgba(152,27,57,0.22); --bear:#B8B4B0; --bear-soft:rgba(255,255,255,0.10);
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:15.5px;line-height:1.65;word-break:keep-all}
+a{color:var(--s1)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 16px 80px}
+header.hero{background:linear-gradient(135deg,var(--brand-dark),var(--brand));color:#fff;padding:40px 0 30px}
+header.hero .wrap{padding-bottom:0}
+.kicker{font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;opacity:.85}
+h1{font-size:clamp(26px,4.4vw,40px);line-height:1.2;margin:8px 0 10px;letter-spacing:-.01em}
+.hero p.lede{max-width:760px;font-size:16.5px;opacity:.95;margin:0 0 22px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.tile{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);border-radius:10px;padding:12px 14px}
+.tile .v{font-size:26px;font-weight:700;font-family:var(--f-mono);line-height:1.15}
+.tile .l{font-size:12.5px;opacity:.9}
+nav.toc{position:sticky;top:0;z-index:5;background:var(--surface);border-bottom:1px solid var(--line)}
+nav.toc .wrap{display:flex;gap:4px;overflow-x:auto;padding:8px 16px;scrollbar-width:none}
+nav.toc a{flex:none;font-size:13px;color:var(--muted);text-decoration:none;padding:5px 10px;border-radius:999px}
+nav.toc a:hover{background:var(--grid);color:var(--ink)}
+section{margin-top:44px}
+h2{font-size:23px;margin:0 0 4px;letter-spacing:-.01em}
+h2 .num{color:var(--brand);font-family:var(--f-mono);font-size:15px;margin-right:8px;vertical-align:2px}
+.sub{color:var(--muted);margin:0 0 18px;max-width:820px}
+h3{font-size:17px;margin:0 0 6px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px}
+.chart-card{padding:14px 14px 8px}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.tag{display:inline-block;font-size:11.5px;font-weight:600;padding:1px 8px;border-radius:999px;background:var(--grid);color:var(--muted);margin:0 4px 4px 0;white-space:nowrap}
+.tag.b{background:var(--bull-soft);color:var(--bull)} .tag.r{background:var(--bear-soft);color:var(--bear)} .tag.k{background:var(--brand-soft);color:var(--brand)}
+.mono{font-family:var(--f-mono);font-variant-numeric:tabular-nums}
+.note{font-size:13px;color:var(--muted)}
+.callout{border-left:4px solid var(--brand);background:var(--surface);padding:14px 16px;border-radius:0 10px 10px 0;margin:14px 0}
+/* TL;DR pills */
+.pill{display:flex;gap:12px;align-items:flex-start}
+.pill .ix{flex:none;width:34px;height:34px;border-radius:50%;background:var(--brand);color:#fff;display:grid;place-items:center;font-weight:700}
+/* bets */
+.meter{height:10px;background:var(--grid);border-radius:999px;overflow:hidden;margin:10px 0 4px}
+.meter > i{display:block;height:100%;background:var(--s1);border-radius:999px}
+.status{font-size:12.5px;font-weight:600;display:inline-flex;align-items:center;gap:6px}
+.dot{width:10px;height:10px;border-radius:50%;display:inline-block}
+/* tables */
+.tbl-wrap{overflow-x:auto;background:var(--surface);border:1px solid var(--line);border-radius:12px}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{padding:10px 12px;text-align:left;vertical-align:top;border-bottom:1px solid var(--grid)}
+th{font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);background:var(--surface-2)}
+td.mono{white-space:nowrap}
+td.n,th.n{text-align:right;font-family:var(--f-mono);font-variant-numeric:tabular-nums;white-space:nowrap}
+tr:last-child td{border-bottom:0}
+.up{color:var(--bull);font-weight:700} .dn{color:var(--bear);font-weight:700}
+.deb td:nth-child(2){background:color-mix(in srgb,var(--bull-soft) 55%,transparent)}
+.deb td:nth-child(3){background:color-mix(in srgb,var(--bear-soft) 55%,transparent)}
+/* charts & diagrams */
+svg text{font-family:var(--f-body)}
+.diagram{width:100%;height:auto;display:block}
+.legend{display:flex;flex-wrap:wrap;gap:14px;font-size:13px;color:var(--muted);margin:0 0 6px}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.sw{width:14px;height:3px;border-radius:2px;display:inline-block}
+.sw.d{width:10px;height:10px;border-radius:50%}
+/* timeline */
+.tl{position:relative;margin-left:8px;padding-left:22px;border-left:2px solid var(--line)}
+.tl .ev{position:relative;margin-bottom:14px}
+.tl .ev::before{content:"";position:absolute;left:-29px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--surface);border:3px solid var(--faint)}
+.tl .ev.pos::before{border-color:var(--bull)} .tl .ev.neg::before{border-color:var(--bear)} .tl .ev.neu::before{border-color:var(--s1)}
+.tl .d{font-family:var(--f-mono);font-size:12.5px;color:var(--muted)}
+/* photos */
+.photos{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+figure.ph{margin:0;background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
+figure.ph.keep{border-top:6px solid var(--s1)}
+figure.ph.sell{border-top:6px solid var(--bear)}
+figure.ph img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block;background:var(--grid)}
+figure.ph.fit img{object-fit:contain;background:#fff}
+figure.ph.wide{grid-column:1/-1}
+figure.ph.wide img{aspect-ratio:auto;max-height:340px}
+figure.ph figcaption{padding:12px 14px 14px;font-size:14px}
+.cap-h{font-weight:700;margin-bottom:4px;font-size:15px}
+.credit{font-size:11.5px;color:var(--faint);margin-top:8px}
+.grp-h{display:flex;align-items:center;gap:10px;margin:26px 0 10px;font-weight:700;font-size:16px}
+.key{display:inline-flex;align-items:center;gap:6px;font-size:13px;color:var(--muted);margin-right:14px}
+.key i{display:inline-block;width:22px;height:6px;border-radius:2px}
+/* glossary */
+details.gl{background:var(--surface);border:1px solid var(--line);border-radius:12px}
+details.gl summary{cursor:pointer;padding:14px 18px;font-weight:700}
+.gl-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:0 22px;padding:0 18px 16px}
+.gl-grid div{padding:8px 0;border-top:1px solid var(--grid);font-size:14px}
+.gl-grid b{font-family:var(--f-mono);color:var(--brand)}
+.src li{margin-bottom:6px;font-size:14px}
+footer{margin-top:50px;font-size:12.5px;color:var(--faint)}
+@media (max-width:600px){ body{font-size:15px} .tile .v{font-size:22px} th,td{padding:8px 9px} }
+h1,h2{font-family:var(--f-serif);font-weight:500}
+.card,.tbl-wrap,details.gl,figure.ph{border-radius:0}
+.tile{border-radius:0;background:rgba(110,13,37,0.32);border:1px solid rgba(255,255,255,0.20)}
+.callout{border-radius:0;border-left:3px solid var(--brand);background:var(--brand-soft)}
+.igs-subbar{background:rgba(10,10,10,0.94);border-bottom:1px solid rgba(152,27,57,0.42);padding:10px 24px;display:flex;align-items:center;gap:12px;flex-wrap:wrap;color:#fff;font:500 11px/1 var(--f-body);letter-spacing:.12em;text-transform:uppercase}
+.igs-subbar a{color:#fff;text-decoration:none;padding:5px 10px;border:1px solid rgba(255,255,255,0.20);background:rgba(255,255,255,0.05)}
+.igs-subbar a.p{border-color:rgba(180,56,85,0.65);background:rgba(110,13,37,0.45)}
+.igs-subbar a:hover{border-color:#fff;background:#981B39}
+header.hero{background:linear-gradient(112deg,#060506 0%,#14060A 48%,#6E0D25 100%);border-bottom:1px solid rgba(152,27,57,0.5)}
+</style>
+</head>
+<body>
+<div class="igs-subbar">
+  <a class="p" href="https://ingyu-song.github.io/igs-partners/">← IGS Partners</a>
+  <a href="/igs-research/#sector">← IGS Research</a>
+  <span style="margin-left:auto;opacity:.72">IGS PARTNERS · RESEARCH DIVISION</span>
+</div>
+<header class="hero">
+  <div class="wrap">
+    <div class="kicker">Nuclear power · 원전 산업 · Industry primer + macro lens · 2026-12-03 기준</div>
+    <h1>우라늄 계약가는 사상 최고, 원전주는 반토막</h1>
+    <p class="lede">원전 수요의 실물 지표는 2026년에도 좋아졌습니다. 발전량은 2년 연속 사상 최고이고, 건설 중 용량은 35년 만에 최대이며, 우라늄 long-term 가격은 1996년 집계 이후 최고입니다. 그런데 원전주는 1월 고점 대비 30–83% 빠졌습니다. 이 page는 그 간극을 돈의 흐름(누가 이익을 가져가나)과 기관 수급(누가 팔았나)으로 설명합니다.</p>
+    <div class="tiles">
+      <div class="tile"><div class="v">~400 GWe</div><div class="l">운영 중 원전 용량 (WNA, 약 440기)</div></div>
+      <div class="tile"><div class="v">81 GW</div><div class="l">건설 중 77기 (IAEA PRIS, 2026-07)</div></div>
+      <div class="tile"><div class="v">$91 / $99</div><div class="l">U3O8 spot(11월 중순) / LT 가격(10/31, 사상 최고)</div></div>
+      <div class="tile"><div class="v">−50%</div><div class="l">URA ETF, 52주 고점(1/28) 대비</div></div>
+      <div class="tile"><div class="v">5.06%</div><div class="l">미 10년물 (12/1, FRED). 3월 4.05%</div></div>
+    </div>
+  </div>
+</header>
+
+<nav class="toc" aria-label="Sections"><div class="wrap">
+  <a href="#tldr">TL;DR</a><a href="#how">작동 원리</a><a href="#size">시장 규모</a><a href="#chain">Value chain</a><a href="#photos">사진</a><a href="#who">누가 이기나</a><a href="#changed">What changed</a><a href="#lens">Macro lens</a><a href="#views">누가 뭐라 하나</a><a href="#debate">Bull vs Bear</a><a href="#mandate">Mandate</a><a href="#watch">Signposts</a><a href="#gloss">약어표</a><a href="#sources">Sources</a>
+</div></nav>
+
+<main class="wrap">
+
+<section id="tldr">
+  <h2><span class="num">01</span>TL;DR — 30초 요약</h2>
+  <p class="sub">원전은 "AI 전력" 테마에서 "금리에 민감한 장기 인프라"로 다시 가격이 매겨지고 있습니다. 수요는 진짜이지만, 이익은 병목(연료·설계 IP)과 이미 지어진 원전이 가져가고, 새로 짓는 쪽은 위험을 집니다.</p>
+  <div class="grid3">
+    <div class="card pill"><div class="ix">1</div><div><h3>수요는 진짜입니다</h3>2025년 원전 발전량은 2,702 TWh로 2년 연속 최고입니다(WNA). 건설 중 용량은 약 90 GW로 35년 만에 최대입니다(IEA WEO 2026). Hyperscaler PPA가 이어집니다: Meta–Vistra 2.6 GW(1/9), Google–Constellation 890 MW, Amazon–Constellation 690 MW(10월). 미·한은 8기, 최대 $120bn framework에 합의했습니다(9/30).</div></div>
+    <div class="card pill"><div class="ix">2</div><div><h3>이익은 병목과 기존 원전에</h3>AP1000 한 기 지출의 40–45%가 Westinghouse로 갑니다(Cameco 3Q26). 기존 원전 운영사는 20년 PPA로 premium을 받습니다. 반대로 새 원전 시공은 Vogtle(약 $7,956/kW, MIT)처럼 cost overrun 위험을 집니다. 체코 두코바니 시공 협상이 10월 말 결렬된 것도 같은 이유입니다.</div></div>
+    <div class="card pill"><div class="ix">3</div><div><h3>2026년 하락은 금리·희석·한국 증시</h3>미 10년물이 3월 4.05%에서 10/5 5.31%까지 올랐습니다. 매출이 먼 SMR 개발사가 가장 크게 빠졌습니다(OKLO −80%, SMR −83%). Oklo $1bn ATM, Centrus $500m 증자가 이어졌고 공매도는 float의 23–36%입니다. 한국 원전주는 KOSPI가 고점 대비 40% 넘게 빠지는 동안 같이 무너졌습니다.</div></div>
+  </div>
+  <div class="callout"><b>그런데 왜 빠졌나?</b> 실물 지표가 아니라 <b>할인율과 자금 조달</b>이 바뀌었습니다. 같은 기간 실물 우라늄을 담은 SPUT는 고점 대비 −24%에 그쳤고, 이미 돈을 버는 운영사(VST −26%, CEG −31%)는 덜 빠졌습니다. 매출이 2028년 이후에 오는 이름일수록, 그리고 주식을 찍어 자금을 대는 이름일수록 많이 빠졌습니다. 한국은 여기에 KOSPI 급락과 두코바니 시공 결렬이 더해졌습니다. 자세한 수급은 <a href="#lens">Macro lens</a>에 있습니다.</div>
+</section>
+
+<section id="how">
+  <h2><span class="num">02</span>작동 원리 — 원전은 어떻게 돈이 되나</h2>
+  <p class="sub">원전은 "처음에 아주 비싸게 짓고, 60–80년 동안 싸게 돌리는" 자산입니다. 그래서 세 가지 돈이 따로 흐릅니다. 건설비(한 번), 연료비(18–24개월마다), 전기 판매(매시간)입니다. 새 원전의 경제성은 건설비와 금리가 거의 다 결정합니다.</p>
+  <div class="grid2">
+    <div class="card">
+      <h3>연료 주기와 돈의 흐름 (직접 그린 diagram)</h3>
+      <p class="note" style="margin:0 0 6px"><span style="color:var(--s1);font-weight:700">버건디</span> = 연료(반복 매출), <span style="color:var(--s2);font-weight:700">블랙</span> = 건설(일회성, 큰 금액), <span style="color:var(--muted);font-weight:700">회색</span> = 전기 판매. 화살표 위 글자는 흐르는 것입니다.</p>
+      <svg class="diagram" viewBox="0 0 520 330" role="img" aria-label="Fuel cycle: mining U3O8, conversion to UF6, enrichment in SWU, fabrication into fuel assemblies, reactor, then electricity sold to grid or hyperscaler PPA. Construction money flows from owner to EPC, reactor vendor and heavy component makers.">
+        <defs><marker id="ah1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--muted)"/></marker></defs>
+        <g font-size="11.5" fill="var(--ink)" text-anchor="middle">
+          <rect x="6" y="14" width="112" height="56" rx="10" fill="var(--s1-soft)" stroke="var(--s1)"/><text x="62" y="36" font-weight="700">① 채굴 U3O8</text><text x="62" y="54" font-size="10.5">Kazatomprom·Cameco</text>
+          <rect x="136" y="14" width="112" height="56" rx="10" fill="var(--s1-soft)" stroke="var(--s1)"/><text x="192" y="36" font-weight="700">② 변환 UF6</text><text x="192" y="54" font-size="10.5">Cameco·Orano·Rosatom</text>
+          <rect x="266" y="14" width="112" height="56" rx="10" fill="var(--s1-soft)" stroke="var(--s1)"/><text x="322" y="36" font-weight="700">③ 농축 SWU</text><text x="322" y="54" font-size="10.5">Urenco·Rosatom·Centrus</text>
+          <rect x="396" y="14" width="118" height="56" rx="10" fill="var(--s1-soft)" stroke="var(--s1)"/><text x="455" y="36" font-weight="700">④ 성형가공</text><text x="455" y="54" font-size="10.5">WEC·Framatome·KNF</text>
+          <rect x="170" y="130" width="180" height="64" rx="10" fill="var(--surface)" stroke="var(--ink)" stroke-width="1.5"/><text x="260" y="156" font-weight="700">⑤ 원자로 (운영사)</text><text x="260" y="176" font-size="10.5">CEG·VST·한수원·EDF</text>
+          <rect x="390" y="130" width="124" height="64" rx="10" fill="var(--grid)" stroke="var(--line)"/><text x="452" y="156" font-weight="700">⑥ 전기 구매자</text><text x="452" y="176" font-size="10.5">계통·hyperscaler PPA</text>
+          <rect x="6" y="250" width="150" height="64" rx="10" fill="var(--s2-soft)" stroke="var(--s2)"/><text x="81" y="274" font-weight="700">EPC 시공</text><text x="81" y="294" font-size="10.5">Bechtel·현대건설·Fluor</text>
+          <rect x="185" y="250" width="150" height="64" rx="10" fill="var(--s2-soft)" stroke="var(--s2)"/><text x="260" y="274" font-weight="700">설계·IP (vendor)</text><text x="260" y="294" font-size="10.5">Westinghouse·한전기술</text>
+          <rect x="364" y="250" width="150" height="64" rx="10" fill="var(--s2-soft)" stroke="var(--s2)"/><text x="439" y="274" font-weight="700">주기기·단조</text><text x="439" y="294" font-size="10.5">두산에너빌리티·BWXT·JSW</text>
+        </g>
+        <g stroke="var(--muted)" stroke-width="1.6" fill="none" marker-end="url(#ah1)">
+          <line x1="118" y1="42" x2="134" y2="42"/><line x1="248" y1="42" x2="264" y2="42"/><line x1="378" y1="42" x2="394" y2="42"/>
+          <path d="M455 70 C455 100,330 100,300 128"/>
+          <line x1="350" y1="162" x2="388" y2="162"/>
+          <path d="M81 250 C81 215,150 200,180 194"/><line x1="260" y1="250" x2="260" y2="196"/><path d="M439 250 C439 220,370 205,342 194"/>
+        </g>
+        <g font-size="10.5" fill="var(--muted)" text-anchor="middle">
+          <text x="62" y="84">spot $91·LT $99/lb</text><text x="322" y="84">Russia 비중 큼</text><text x="482" y="98">연료 집합체</text>
+          <text x="369" y="152">$/MWh</text><text x="128" y="226">건설비 $bn</text><text x="290" y="226">IP·기자재</text><text x="420" y="226">RV·SG·터빈</text>
+        </g>
+      </svg>
+      <p class="note">Source: 직접 그린 schematic. 가격: MeltValue spot $91.50(11/16), TradeTech LT $99.00(10/31). 연료비는 발전원가의 작은 부분이라(아래 계산 ~$8/MWh) 우라늄 가격이 2배가 돼도 운영사 이익에는 영향이 작습니다(inference).</p>
+    </div>
+    <div class="card chart-card">
+      <h3>새 원전 발전원가는 금리 함수입니다 ($/MWh, 직접 계산 예시)</h3>
+      <div class="legend"><span><i class="sw d" style="background:var(--s1)"></i>자본비(건설비 회수)</span><span><i class="sw d" style="background:var(--s2)"></i>고정 O&amp;M</span><span><i class="sw d" style="background:var(--s3)"></i>연료</span></div>
+      <svg id="lcoe" class="diagram" viewBox="0 0 520 210" role="img" aria-label="Illustrative LCOE: at 5 percent WACC about 93 dollars per MWh, at 8 percent about 133, at 10 percent about 166; capital is most of it"></svg>
+      <p class="note"><b>가정(예시, 회사 수치 아님):</b> overnight $8,000/kW(Vogtle 수준), 건설 7년(IDC 반영), 회수 40년, 가동률 92%, 고정 O&amp;M $130/kW-yr, 연료 ~$8/MWh. WACC 5%→10%면 원가가 ~$93→~$166로 오릅니다. 자본비가 원가의 74–85%입니다. 그래서 금리 100bp는 새 원전 원가를 대략 $12–15/MWh 올립니다. 이게 2026년 원전주 하락의 경제적 고리입니다.</p>
+    </div>
+  </div>
+  <div class="card" style="margin-top:14px">
+    <h3>원전 매출 = 용량 × 가동률 × 시간 × 가격</h3>
+    <div class="tbl-wrap" style="border:0"><table>
+      <thead><tr><th>Driver</th><th>지금 값</th><th>방향</th><th>누구에게 중요한가</th></tr></thead>
+      <tbody>
+        <tr><td><b>용량 (GW)</b></td><td>운영 ~400 GWe, 건설 중 ~81–90 GW</td><td><span class="tag b">증가</span> 건설 착공 1H26 8기(IEA)</td><td>기자재·EPC·연료(수요량)</td></tr>
+        <tr><td><b>가동률</b></td><td>미국 fleet 90%대(업계 통상치)</td><td><span class="tag">정체</span> 이미 높음. 대신 uprate로 용량 증가</td><td>기존 운영사</td></tr>
+        <tr><td><b>가격 ($/MWh)</b></td><td>Hyperscaler 20년 PPA, 시장가보다 premium(조건 비공개)</td><td><span class="tag b">상승</span> PJM capacity 부족</td><td>CEG·VST·TLN (merchant 운영사)</td></tr>
+        <tr><td><b>연료 가격</b></td><td>LT $99/lb 사상 최고, spot ~$91</td><td><span class="tag b">상승</span> utility 미계약 물량 큼</td><td>광산·변환·농축 (운영사에겐 작은 비용)</td></tr>
+      </tbody>
+    </table></div>
+  </div>
+</section>
+
+<section id="size">
+  <h2><span class="num">03</span>시장 규모 — 얼마나 크고, 얼마나 빨리 크나</h2>
+  <p class="sub">운영 용량은 약 400 GWe입니다(WNA). 건설 중인 77기 81 GW의 절반이 중국입니다(PRIS 2026-07, IEA). 목표는 크지만 아직 "선언"입니다. COP28 tripling 선언(2050년까지 3배)과 미국의 2050년 400 GW 목표(현재 약 97 GW의 약 4배)가 대표적입니다.</p>
+  <div class="grid2">
+    <div class="card chart-card">
+      <h3>글로벌 원전 용량 (GWe)</h3>
+      <div class="legend"><span><i class="sw d" style="background:var(--s1)"></i>실제</span><span><i class="sw d" style="border:2px dashed var(--s1)"></i>목표 (선언)</span></div>
+      <svg id="cap" class="diagram" viewBox="0 0 520 260" role="img" aria-label="Global nuclear capacity: about 400 GWe operating, 81 GW under construction, tripling pledge implies about 1,100 GW by 2050"></svg>
+      <p class="note">운영: WNA(약 440기·~400 GWe). 건설 중: IAEA PRIS 77기·80.7 GW(2026-07-17). IEA WEO 2026은 약 90 GW로 봅니다(집계 기준 차이). 2050년 ~1,100 GW는 2020년 약 370 GW × 3으로 직접 계산한 추정입니다(inference).</p>
+    </div>
+    <div class="card chart-card">
+      <h3>AP1000 한 기당 건설비 ($/kW, overnight) — 학습곡선이 있을까</h3>
+      <div class="legend"><span><i class="sw d" style="background:var(--s2)"></i>실제</span><span><i class="sw d" style="border:2px dashed var(--s2)"></i>추정</span></div>
+      <svg id="cost" class="diagram" viewBox="0 0 520 260" role="img" aria-label="AP1000 overnight cost: Vogtle 3 and 4 about 7,956 per kW; projected 2nd plant 10,000, 3rd 7,800, 4th 6,200; MIT 10th unit 2,900 in 2018 dollars"></svg>
+      <p class="note">Vogtle 3·4: MIT CANES. 2·3·4번째 2기 plant: OSTI 수록 연구. 10번째: MIT "should cost"(2018$라 직접 비교 불가). 학습곡선은 <b>같은 설계를 연속으로</b> 지을 때만 나옵니다. 미·한 framework의 AP1000 6기가 그 시험대입니다.</p>
+    </div>
+  </div>
+  <div class="tbl-wrap" style="margin-top:14px"><table>
+    <thead><tr><th>왜 빨리 크나 (tailwind)</th><th>왜 느릴 수 있나 (headwind)</th></tr></thead>
+    <tbody>
+      <tr><td><b>AI·전력 수요:</b> hyperscaler가 24시간 무탄소 전력을 20년 계약으로 삽니다. Meta 6.6 GW 패키지(Vistra·Oklo·TerraPower, 1/9)</td><td><b>금리:</b> 자본비가 원가의 3/4 이상입니다. 10년물 5%대에서는 민간 자금만으로 새 원전을 짓기 어렵습니다</td></tr>
+      <tr><td><b>정책:</b> 미국 EO(2025-05) 2050년 400 GW, DOE 조건부 대출 $17.5bn(6/24), 한국 신규 대형 2기+SMR 1기 확정(1/26)</td><td><b>시공 위험:</b> Vogtle은 7년 지연, 총비용 ~$36.8bn입니다. 두코바니 시공 협상 결렬(10월 말)도 고정가 계약의 위험 배분 문제입니다</td></tr>
+      <tr><td><b>에너지 안보:</b> 러시아산 농축우라늄 수입 금지(2028년 waiver 종료), 유럽 가스 의존 축소</td><td><b>병목:</b> 대형 단조품, 농축(SWU), HALEU, 숙련 인력, NRC 인허가</td></tr>
+      <tr><td><b>재가동·수명연장·uprate:</b> 가장 싸고 빠른 용량. 일본 Kashiwazaki-Kariwa 6호기 재가동(2026), CEG–Google uprate(2028~)</td><td><b>대체재:</b> 2028–30년에 필요한 전력은 가스터빈이 먼저 채웁니다(GEV YTD +25%, 원전주와 반대 방향)</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section id="chain">
+  <h2><span class="num">04</span>Value chain — 누가 이익을 가져가나</h2>
+  <p class="sub">원칙은 하나입니다. 이익은 대체가 안 되는 층(병목·IP)과 이미 감가상각된 자산(기존 원전)으로 흐르고, 고정가로 위험을 떠안는 층(EPC)에서는 새어 나갑니다. 아래 power tag는 공개 자료를 바탕으로 한 판단(inference)입니다.</p>
+  <div class="card">
+    <h3>Causal loop — 강화 고리(R)와 억제 고리(B) (직접 그린 diagram)</h3>
+    <p class="note" style="margin:0 0 6px"><span style="color:var(--s1);font-weight:700">버건디 실선</span> = 수요를 키우는 고리(R). <span style="color:var(--bear);font-weight:700">블랙 점선</span> = 수요를 누르는 고리(B). 지금(2026 하반기) 작동 중인 것은 점선 고리입니다.</p>
+    <svg class="diagram" viewBox="0 0 900 300" role="img" aria-label="Reinforcing loop: AI power demand to hyperscaler PPAs to higher value of existing plants and policy support to new build orders to component and fuel demand to higher uranium term prices. Balancing loop: higher rates raise capital cost and LCOE, delay new orders and force equity dilution.">
+      <defs><marker id="ah2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--s1)"/></marker><marker id="ah2r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--bear)"/></marker></defs>
+      <g font-size="12" fill="var(--ink)" text-anchor="middle">
+        <rect x="10" y="20" width="150" height="54" rx="10" fill="var(--s1-soft)" stroke="var(--s1)"/><text x="85" y="43" font-weight="700">AI·전력 수요</text><text x="85" y="61" font-size="10.5">data centre 24/7</text>
+        <rect x="200" y="20" width="160" height="54" rx="10" fill="var(--s1-soft)" stroke="var(--s1)"/><text x="280" y="43" font-weight="700">Hyperscaler PPA</text><text x="280" y="61" font-size="10.5">20년 · premium</text>
+        <rect x="400" y="20" width="170" height="54" rx="10" fill="var(--brand-soft)" stroke="var(--brand)"/><text x="485" y="43" font-weight="700">기존 원전 가치↑</text><text x="485" y="61" font-size="10.5">uprate·재가동·수명연장</text>
+        <rect x="610" y="20" width="170" height="54" rx="10" fill="var(--s1-soft)" stroke="var(--s1)"/><text x="695" y="43" font-weight="700">정책·국가 자금</text><text x="695" y="61" font-size="10.5">EO 400GW·미한 $120bn</text>
+        <rect x="610" y="130" width="170" height="54" rx="10" fill="var(--s1-soft)" stroke="var(--s1)"/><text x="695" y="153" font-weight="700">신규 건설 발주</text><text x="695" y="171" font-size="10.5">AP1000·APR1400·SMR</text>
+        <rect x="400" y="130" width="170" height="54" rx="10" fill="var(--brand-soft)" stroke="var(--brand)"/><text x="485" y="153" font-weight="700">IP·주기기·연료 수요</text><text x="485" y="171" font-size="10.5">WEC 40–45%·두산·SWU</text>
+        <rect x="200" y="130" width="160" height="54" rx="10" fill="var(--s1-soft)" stroke="var(--s1)"/><text x="280" y="153" font-weight="700">우라늄 LT 가격↑</text><text x="280" y="171" font-size="10.5">$99/lb 최고</text>
+        <rect x="10" y="130" width="150" height="54" rx="10" fill="var(--s1-soft)" stroke="var(--s1)"/><text x="85" y="153" font-weight="700">광산·농축 증설</text><text x="85" y="171" font-size="10.5">LT 계약이 있어야 착수</text>
+        <rect x="200" y="236" width="160" height="54" rx="10" fill="var(--bear-soft)" stroke="var(--bear)"/><text x="280" y="259" font-weight="700">금리↑ (10Y 5%대)</text><text x="280" y="277" font-size="10.5">자본비·IDC 상승</text>
+        <rect x="610" y="236" width="170" height="54" rx="10" fill="var(--bear-soft)" stroke="var(--bear)"/><text x="695" y="259" font-weight="700">LCOE↑ · 증자 희석</text><text x="695" y="277" font-size="10.5">발주 지연, ATM</text>
+      </g>
+      <g stroke="var(--s1)" stroke-width="2" fill="none" marker-end="url(#ah2)">
+        <line x1="160" y1="47" x2="198" y2="47"/><line x1="360" y1="47" x2="398" y2="47"/><line x1="570" y1="47" x2="608" y2="47"/>
+        <line x1="695" y1="74" x2="695" y2="128"/><line x1="610" y1="157" x2="572" y2="157"/><line x1="400" y1="157" x2="362" y2="157"/><line x1="200" y1="157" x2="162" y2="157"/>
+      </g>
+      <g stroke="var(--bear)" stroke-width="2" fill="none" stroke-dasharray="6 4" marker-end="url(#ah2r)">
+        <line x1="360" y1="263" x2="608" y2="263"/><path d="M780 263 C860 263,860 157,782 157"/>
+      </g>
+      <g font-size="13" font-weight="700"><text x="440" y="108" fill="var(--s1)" text-anchor="middle">R</text><text x="840" y="215" fill="var(--bear)">B</text></g>
+      <text x="484" y="254" font-size="10.5" fill="var(--muted)" text-anchor="middle">2026 하반기 작동 중</text>
+    </svg>
+  </div>
+  <div class="tbl-wrap" style="margin-top:14px"><table>
+    <thead><tr><th>Layer</th><th>어떻게 버나</th><th>누가</th><th>Power (판단)</th></tr></thead>
+    <tbody>
+      <tr><td><b>채굴 U3O8</b></td><td>LT 계약(가격 하한·상한) + spot. 공급 규율이 가격을 만듭니다</td><td>Kazatomprom(2026 guidance 27.5–29.0k tU, 100%), Cameco(2026 19.5–20.5 Mlb), NexGen(개발)</td><td><span class="tag b">High</span> 증산 자제 중</td></tr>
+      <tr><td><b>변환·농축</b></td><td>SWU 계약. 신규 설비는 10년·수십억 달러</td><td>Urenco, Orano, Rosatom, CNNC, Centrus(미국 HALEU)</td><td><span class="tag r">Bottleneck</span> 러시아 금지로 서방 용량 부족</td></tr>
+      <tr><td><b>설계·IP (vendor)</b></td><td>설계 license, 연료, 핵심 기자재. 프로젝트 지출의 큰 몫</td><td>Westinghouse(AP1000, 지출의 40–45%), 한전기술(APR1400), Framatome, GE-Hitachi</td><td><span class="tag b">Highest</span> 대체 불가 + 연료 annuity</td></tr>
+      <tr><td><b>주기기·단조</b></td><td>원자로용기·증기발생기·터빈 수주. Backlog 기반</td><td>두산에너빌리티, BWXT(해군 원자로 포함), Japan Steel Works, MHI</td><td><span class="tag r">Bottleneck</span> 대형 단조품</td></tr>
+      <tr><td><b>EPC 시공</b></td><td>고정가 또는 cost-plus. 위험 배분이 전부</td><td>Bechtel, Fluor, 현대건설, 대우건설, 삼성물산</td><td><span class="tag">Low</span> 위험을 짐(Toshiba·두코바니)</td></tr>
+      <tr><td><b>운영사 (merchant)</b></td><td>시장 가격 + 20년 PPA + capacity payment</td><td>Constellation, Vistra, Talen, PSEG</td><td><span class="tag b">High</span> 감가상각 끝난 자산</td></tr>
+      <tr><td><b>운영사 (국영·규제)</b></td><td>규제 요금. 수출 시 국가 대리인</td><td>한수원·한전, EDF, Southern(Vogtle)</td><td><span class="tag">Medium</span> 요금·정치에 묶임</td></tr>
+      <tr><td><b>SMR 개발사</b></td><td>아직 매출 거의 없음. 정책 지원·PPA MOU·증자로 운영</td><td>Oklo, NuScale, X-energy, TerraPower, Kairos, NANO</td><td><span class="tag">Option</span> 희석으로 자금 조달</td></tr>
+      <tr><td><b>O&amp;M·서비스</b></td><td>정비 계약, 계획예방정비</td><td>한전KPS, Westinghouse, Framatome</td><td><span class="tag">Medium</span> 안정적, 성장 느림</td></tr>
+    </tbody>
+  </table></div>
+  <div class="callout"><b>한국 체인에 대한 함의 (inference).</b> 미·한 framework에서 AP1000 6기는 Westinghouse 설계입니다. 한국 쪽 몫은 투자자금(최대 $120bn), 시공(EPC), 주기기(두산)입니다. 즉 IP의 rent는 Westinghouse가, 시공 위험은 한국 자금이 지는 구조가 될 수 있습니다. 2025년 한수원–Westinghouse IP 합의(1기당 기자재 $650m 발주·license $175m, 보도 기준)도 같은 방향입니다. 두산은 AP1000 주기기 공급 이력이 있어 이 구조에서 상대적으로 유리한 자리입니다.</div>
+</section>
+
+<section id="photos">
+  <h2><span class="num">05</span>사진으로 보는 원전 체인</h2>
+  <p class="sub">돈이 모이는 곳(병목)과 위험이 쌓이는 곳(건설)을 사진으로 모았습니다.</p>
+  <div><span class="key"><i style="background:var(--s1)"></i>운영·연료: 이익이 나는 곳</span><span class="key"><i style="background:var(--bear)"></i>건설: 위험이 쌓이는 곳</span></div>
+  <div class="photos">
+    <figure class="ph sell">
+      <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Construction_at_Vogtle_Nuclear_Plant.jpg/1280px-Construction_at_Vogtle_Nuclear_Plant.jpg" alt="Aerial view of Vogtle nuclear plant site in Georgia with construction area beside operating cooling tower" loading="lazy" referrerpolicy="no-referrer">
+      <figcaption><div class="cap-h">Vogtle 3·4호기 건설 현장 · 미국 조지아</div>미국에서 30여 년 만에 완공된 AP1000 2기입니다. 원래 약 $14bn 승인에서 총비용 ~$36.8bn, 7년 지연으로 끝났습니다. 이 과정에서 2017년 Westinghouse가 파산했습니다. 미·한 framework 6기의 비용 기준점이자, 학습곡선이 실제로 나오는지 볼 출발점입니다.<div class="credit">Photo: Charles C Watson Jr, Wikimedia Commons, CC BY-SA 3.0 (건설 초기 사진)</div></figcaption>
+    </figure>
+    <figure class="ph sell">
+      <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Barakah_nuclear_power_plant.jpg/1280px-Barakah_nuclear_power_plant.jpg" alt="Two reactor domes of the Barakah nuclear power plant in the UAE" loading="lazy" referrerpolicy="no-referrer">
+      <figcaption><div class="cap-h">Barakah · UAE (APR1400 4기)</div>한국 컨소시엄이 해외에 지은 첫 원전입니다. 4기 모두 상업운전에 들어가 "한국은 예산·일정 안에 짓는다"는 평판의 근거가 됐습니다. 2025년 체코 두코바니 수주(2기, $18.6bn)도 이 이력 위에 있습니다.<div class="credit">Photo: Wikiemirati, Wikimedia Commons, CC BY-SA 4.0</div></figcaption>
+    </figure>
+    <figure class="ph keep">
+      <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Saeul_Nuclear_Power_Plant_Units_1_and_2.jpg/1280px-Saeul_Nuclear_Power_Plant_Units_1_and_2.jpg" alt="Saeul nuclear power plant units 1 and 2 with two containment domes" loading="lazy" referrerpolicy="no-referrer">
+      <figcaption><div class="cap-h">새울 1·2호기 · 울산 (APR1400)</div>한수원이 운영하는 APR1400입니다. 미·한 framework의 APR1400 2기는 2025년 IP 합의의 일회성 waiver로 미국에서 짓는 구조입니다(Cameco). 한국 정부는 1/26 신규 대형 2기+SMR 1기를 확정했고, 12차 전기본에서 추가 여부를 정합니다.<div class="credit">Photo: Wikimedia Commons, 공공누리 제1유형(KOGL Type 1)</div></figcaption>
+    </figure>
+    <figure class="ph keep">
+      <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Calavert_Cliffs_Nuclear_Power_Plant_%287315901862%29.jpg/1280px-Calavert_Cliffs_Nuclear_Power_Plant_%287315901862%29.jpg" alt="Calvert Cliffs nuclear power plant seen across Chesapeake Bay" loading="lazy" referrerpolicy="no-referrer">
+      <figcaption><div class="cap-h">Calvert Cliffs · 미국 메릴랜드 (Constellation)</div>1970년대 원전이 2026년에 Amazon과 20년, 690 MW PPA를 맺었습니다. 감가상각이 끝난 기존 원전이 AI 전력 premium을 받는 대표 사례입니다. 새로 짓는 위험 없이 가격만 오르는 자리입니다.<div class="credit">Photo: Peretz Partensky, Wikimedia Commons, CC BY 2.0</div></figcaption>
+    </figure>
+    <figure class="ph keep">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/3/37/Cigar_Lake_Mine_%28Summer%29.jpg" alt="Cigar Lake uranium mine surface facilities in northern Saskatchewan" loading="lazy" referrerpolicy="no-referrer">
+      <figcaption><div class="cap-h">Cigar Lake 우라늄 광산 · 캐나다 (Cameco)</div>세계 최고 품위 광산 중 하나입니다. Cameco는 2026년 생산 guidance를 19.5–20.5 Mlb로 좁혔습니다(Key Lake 정비 연장). 광산은 LT 계약 없이는 증산하지 않습니다. 그래서 LT 가격 $99가 공급 쪽 신호입니다.<div class="credit">Photo: Cameco Corporation, Wikimedia Commons, CC BY 3.0</div></figcaption>
+    </figure>
+    <figure class="ph keep">
+      <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Gas_Centrifuges_-_1984_%2814655893576%29.jpg/1280px-Gas_Centrifuges_-_1984_%2814655893576%29.jpg" alt="Rows of tall gas centrifuges used for uranium enrichment" loading="lazy" referrerpolicy="no-referrer">
+      <figcaption><div class="cap-h">농축용 원심분리기 (참고 사진: 1984년 미국 시설)</div>체인에서 가장 좁은 병목입니다. 러시아산 농축우라늄 수입 금지 waiver가 2027년 말 끝나면 서방 SWU가 더 부족해집니다. Centrus(LEU)가 주목받는 이유이고, 동시에 공매도가 가장 많은 이름(float 28%)이기도 합니다.<div class="credit">Photo: U.S. Nuclear Regulatory Commission, Wikimedia Commons, Public domain. 현재 상업 설비 아님</div></figcaption>
+    </figure>
+    <figure class="ph keep">
+      <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Kashiwazaki-Kariwa_04780017_%288388173865%29.jpg/1280px-Kashiwazaki-Kariwa_04780017_%288388173865%29.jpg" alt="Aerial view of Kashiwazaki-Kariwa nuclear power station on the Japanese coast" loading="lazy" referrerpolicy="no-referrer">
+      <figcaption><div class="cap-h">Kashiwazaki-Kariwa · 일본 니가타 (TEPCO)</div>세계 최대 원전 단지입니다. 6호기(1.36 GW)가 2026년 재가동했고, 2011년 이후 일본 재가동 원전은 15기가 됐습니다(nippon.com). 재가동은 가장 싼 신규 용량이지만, 7호기는 2029–30년으로 밀렸습니다.<div class="credit">Photo: IAEA Imagebank, Wikimedia Commons, CC BY-SA 2.0</div></figcaption>
+    </figure>
+  </div>
+  <p class="note">사진은 원 출처에서 직접 불러옵니다. 그래서 인터넷 연결이 있어야 보입니다.</p>
+</section>
+
+<section id="who">
+  <h2><span class="num">06</span>Sensitivity — 변수 하나가 바뀌면 누가 이기나</h2>
+  <p class="sub">▲ 유리, ▼ 불리, – 영향 작음. 모두 판단(inference)이며 방향만 표시합니다.</p>
+  <div class="tbl-wrap"><table>
+    <thead><tr><th>Player</th><th>10Y +100bp</th><th>미·한 Phase 1 EPC 계약</th><th>우라늄 LT → $120</th><th>AI capex 축소</th><th>12차 전기본 원전 추가</th></tr></thead>
+    <tbody>
+      <tr><td><b>SMR 개발사</b> (OKLO, SMR, NNE)</td><td><span class="tag r">▼▼</span> 할인율·증자</td><td>–</td><td>– / ▼ 연료비</td><td><span class="tag r">▼▼</span> PPA MOU 약화</td><td>– (한국 SMR은 i-SMR)</td></tr>
+      <tr><td><b>Merchant 운영사</b> (CEG, VST, TLN)</td><td><span class="tag r">▼</span> multiple</td><td>–</td><td>– 연료는 작은 비용</td><td><span class="tag r">▼</span> PPA premium</td><td>–</td></tr>
+      <tr><td><b>광산</b> (CCJ, KAP, NXE)</td><td><span class="tag r">▼</span> 개발사 위주</td><td><span class="tag b">▲</span> 장기 수요</td><td><span class="tag b">▲▲</span></td><td><span class="tag r">▼</span> 심리</td><td><span class="tag b">▲</span></td></tr>
+      <tr><td><b>농축</b> (LEU, Urenco)</td><td><span class="tag r">▼</span> 설비 자금</td><td><span class="tag b">▲</span></td><td><span class="tag b">▲</span> SWU 동반</td><td>–</td><td>–</td></tr>
+      <tr><td><b>Westinghouse</b> (Brookfield 51%·Cameco 49%)</td><td><span class="tag r">▼</span> IPO 가치</td><td><span class="tag b">▲▲</span> 지출의 40–45%</td><td>–</td><td><span class="tag r">▼</span></td><td>– (APR1400은 waiver 범위)</td></tr>
+      <tr><td><b>주기기</b> (두산에너빌리티, BWXT)</td><td><span class="tag r">▼</span></td><td><span class="tag b">▲▲</span> RV·SG 수주</td><td>–</td><td><span class="tag r">▼</span> 가스터빈도 영향</td><td><span class="tag b">▲</span></td></tr>
+      <tr><td><b>EPC</b> (현대건설, Fluor)</td><td><span class="tag r">▼</span> 고객 발주 지연</td><td><span class="tag b">▲</span> 물량 / <span class="tag r">▼</span> 위험</td><td>–</td><td>–</td><td><span class="tag b">▲</span></td></tr>
+      <tr><td><b>한국 설계·정비</b> (한전기술, 한전KPS)</td><td>–</td><td><span class="tag b">▲</span> APR1400 2기</td><td>–</td><td>–</td><td><span class="tag b">▲▲</span></td></tr>
+      <tr><td><b>한국 자금 주체</b> (한전·한수원, 정책금융)</td><td><span class="tag r">▼</span> 조달비</td><td><span class="tag r">▼</span> overrun 위험을 짐</td><td>–</td><td>–</td><td>– / ▼ 투자 부담</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section id="changed">
+  <h2><span class="num">07</span>What changed this year — 2026</h2>
+  <p class="sub">2025년에 원전 체인 전체가 3–6배 올랐고, 2026년 1월 말(미국)·5월(한국) 고점 뒤 무너졌습니다. 낙폭은 "매출까지의 거리"와 거의 일치합니다.</p>
+  <div class="card chart-card">
+    <h3>52주 고점 대비 낙폭 (%, 2026-12-02/03 종가)</h3>
+    <svg id="dd" class="diagram" viewBox="0 0 760 540" role="img" aria-label="Drawdown from 52-week high: S&P 500 minus 5, Talen minus 12, physical uranium trust minus 24, Vistra minus 26, Kazatomprom minus 29, GE Vernova minus 30, Constellation minus 31, KOSPI minus 40, Mitsubishi Heavy minus 40, BWXT minus 47, KEPCO KPS minus 47, Cameco minus 50, URA minus 50, Hyundai E&amp;C minus 56, Doosan Enerbility minus 61, KEPCO E&amp;C minus 61, Centrus minus 74, NANO Nuclear minus 74, Oklo minus 80, NuScale minus 83"></svg>
+    <p class="note">Source: Yahoo Finance 일별 종가(직접 계산). SPUT = Sprott Physical Uranium Trust(실물 우라늄 보유). KOSPI·S&amp;P 500은 참고용 기준선입니다. 실물 우라늄(−24%)과 운영사(−26~−31%)가 가장 덜 빠졌고, 매출이 먼 SMR·연료 개발사가 가장 많이 빠졌습니다.</p>
+  </div>
+  <div class="grid2" style="margin-top:14px">
+    <div class="card chart-card">
+      <h3>2024년 12월 = 100 지수: 실물 vs 한국 기자재 vs 미국 SMR</h3>
+      <div class="legend"><span><i class="sw" style="background:var(--s1)"></i>SPUT (실물 우라늄)</span><span><i class="sw" style="background:var(--s2)"></i>두산에너빌리티</span><span><i class="sw" style="background:var(--s3)"></i>Oklo</span></div>
+      <svg id="idx" class="diagram" viewBox="0 0 520 300" role="img" aria-label="Indexed prices: physical uranium trust roughly flat between 77 and 123; Doosan Enerbility rose to 601 in May 2026 then fell to 252; Oklo rose to 631 in November 2025 then fell to 113"></svg>
+      <p class="note">월초 종가 기준(마지막 점은 12/2–3). 실물 우라늄은 2년 내내 77–123 사이에 머물렀습니다. 주식은 기대를 6배까지 당겨 왔다가 되돌렸습니다.</p>
+    </div>
+    <div class="card chart-card">
+      <h3>미 10년물 금리 (%, 월초)</h3>
+      <svg id="ust" class="diagram" viewBox="0 0 520 300" role="img" aria-label="US 10-year Treasury yield: about 4.1 to 4.5 percent through 2025, 4.05 in March 2026, peak 5.31 on 5 October 2026, 5.06 on 1 December"></svg>
+      <p class="note">Source: FRED DGS10. 2026년 3월 4.05% → 10/5 5.31%(최고) → 12/1 5.06%. 원전 개발사 급락일(8/20, 10/12, 10/21)은 금리 상승일과 겹친다는 보도가 반복됩니다(24/7 Wall St., Foreign Policy Journal).</p>
+    </div>
+  </div>
+  <div class="grid2" style="margin-top:14px">
+    <div class="tl">
+      <div class="ev pos"><div class="d">2026-01-09</div><b>Meta 6.6 GW 패키지</b> Vistra 2.6 GW 20년 PPA + Oklo 1.2 GW 캠퍼스 + TerraPower.</div>
+      <div class="ev pos"><div class="d">2026-01-26</div><b>한국, 신규 대형 2기+SMR 1기 확정</b> 이재명 정부가 11차 전기본 원전을 유지. 탈원전 논쟁 일단락.</div>
+      <div class="ev neg"><div class="d">2026-01-28</div><b>미국 원전주 고점</b> CCJ·URA·LEU·NLR가 같은 날 52주 고점(데이터).</div>
+      <div class="ev pos"><div class="d">2026-02~04</div><b>Kashiwazaki-Kariwa 6호기 재가동</b> 일본 재가동 15기째.</div>
+      <div class="ev neg"><div class="d">2026-05-07</div><b>두산에너빌리티 고점 ₩136,400</b> KOSPI는 6/22 9,115 고점.</div>
+      <div class="ev pos"><div class="d">2026-08-06</div><b>Oklo 시험로 임계 도달</b> DOE 시범사업 5번째.</div>
+      <div class="ev neg"><div class="d">2026-09-10/11</div><b>증자·Sell 의견</b> Centrus $500m 증자, Oklo $1bn ATM, UBS NuScale Sell(TP $6).</div>
+    </div>
+    <div class="tl">
+      <div class="ev pos"><div class="d">2026-09-30</div><b>미·한 원전 framework</b> AP1000 6기+APR1400 2기, 최대 $120bn. Non-binding, 부지·일정 미정.</div>
+      <div class="ev neg"><div class="d">2026-10-05</div><b>미 10년물 5.31%</b> 연중 최고(FRED).</div>
+      <div class="ev pos"><div class="d">2026-10월</div><b>Google–CEG 890 MW, Amazon–CEG 690 MW</b> 20년 PPA. Amazon·AEP·X-energy 960 MW SMR(10/20).</div>
+      <div class="ev neu"><div class="d">2026-10-30</div><b>Cameco 3Q</b> Key Lake 정비로 생산 −20%. AP1000 지출의 Westinghouse 몫을 40–45%로 상향.</div>
+      <div class="ev pos"><div class="d">2026-10-31</div><b>우라늄 LT $99.00</b> TradeTech 집계(1996~) 사상 최고.</div>
+      <div class="ev neg"><div class="d">2026-10말~11-17</div><b>두코바니 시공 협상 결렬</b> 한수원–대우·두산 컨소시엄. 두산 11/17 −6.1%. 주기기 계약은 유지.</div>
+      <div class="ev neu"><div class="d">2026-11-23</div><b>IEA WEO 2026</b> 건설 중 ~90 GW, 35년 만에 최대. 전망 상향(중국·미국).</div>
+    </div>
+  </div>
+</section>
+
+<section id="lens">
+  <h2><span class="num">08</span>Macro lens — 기관은 어디에 서 있나</h2>
+  <p class="sub"><b>Bottom line (2026-12-03, 6–12개월):</b> 2026년 원전주 하락은 실물 수요가 꺾여서가 아니라 할인율(10Y 5%대)과 자금 조달(증자) 때문입니다. 미국 SMR·연료 개발사에서는 <b>공매도가 밀어붙이는 중</b>이고(float 23–36%), 대형 운영사·기자재에서는 <b>long이 multiple을 거둬들이는 중</b>입니다. 한국은 외국인 매도와 공매도 잔고 증가를 개인이 받는 구도입니다. 반등에는 금리 하락 또는 계약(Phase 1 EPC, 12차 전기본)이라는 "돈이 찍히는 사건"이 필요합니다.</p>
+
+  <div class="grid2">
+    <div class="card">
+      <h3>Who owns it — conviction인가, 구조인가</h3>
+      <div class="tbl-wrap" style="border:0"><table>
+        <thead><tr><th>이름</th><th class="n">기관 보유</th><th>성격 (판단)</th></tr></thead>
+        <tbody>
+          <tr><td>LEU (Centrus)</td><td class="n">94%</td><td>Crowded 기관 + 높은 short → 양쪽 다 붐빔</td></tr>
+          <tr><td>BWXT</td><td class="n">92%</td><td>방산·index 보유. 구조적</td></tr>
+          <tr><td>VST · CEG</td><td class="n">88% · 85%</td><td>S&amp;P 500 benchmark + AI-power conviction</td></tr>
+          <tr><td>CCJ</td><td class="n">69%</td><td>원자재 특화 펀드 + Westinghouse 지분 가치</td></tr>
+          <tr><td>SMR (NuScale)</td><td class="n">65%</td><td>Fluor가 대주주(전략), 나머지 momentum</td></tr>
+          <tr><td>OKLO · NNE</td><td class="n">49% · 49%</td><td>개인 비중 높음. Theme·momentum</td></tr>
+          <tr><td>두산에너빌리티</td><td class="n">외국인 22.2%</td><td>9/4 23.5% → 12/2 22.2%. 개인이 받는 중</td></tr>
+        </tbody>
+      </table></div>
+      <p class="note">Source: Yahoo Finance key statistics(12/3 조회), Naver 외국인 보유율. 개별 13F 명단은 별도 확인하지 않았습니다. Quiver 요약: 2Q26 JPMorgan CCJ +4.2m주, Aristotle −1.6m주.</p>
+    </div>
+    <div class="card">
+      <h3>Who's selling — 미국 (short interest, 11/13 결제)</h3>
+      <div class="tbl-wrap" style="border:0"><table>
+        <thead><tr><th>Ticker</th><th class="n">Short %</th><th class="n">DTC</th><th class="n">1y</th><th>판단</th></tr></thead>
+        <tbody>
+          <tr><td>NNE</td><td class="n">36.5%</td><td class="n">8.0</td><td class="n">−70%</td><td><span class="tag r">short↑</span></td></tr>
+          <tr><td>LEU</td><td class="n">28.3%</td><td class="n">5.9</td><td class="n">−67%</td><td><span class="tag r">short↑</span></td></tr>
+          <tr><td>SMR</td><td class="n">25.6%</td><td class="n">3.1</td><td class="n">−80%</td><td><span class="tag r">short↑</span></td></tr>
+          <tr><td>OKLO</td><td class="n">23.4%</td><td class="n">3.9</td><td class="n">−75%</td><td><span class="tag r">short↑</span></td></tr>
+          <tr><td>TLN</td><td class="n">12.4%</td><td class="n">4.3</td><td class="n">+5%</td><td>상대적 short</td></tr>
+          <tr><td>BWXT</td><td class="n">5.0%</td><td class="n">2.9</td><td class="n">−28%</td><td>longs leaving</td></tr>
+          <tr><td>CEG</td><td class="n">3.8%</td><td class="n">3.2</td><td class="n">−28%</td><td>longs leaving</td></tr>
+          <tr><td>VST</td><td class="n">3.2%</td><td class="n">1.4</td><td class="n">−22%</td><td>longs leaving</td></tr>
+        </tbody>
+      </table></div>
+      <p class="note">Source: Yahoo(FINRA 기반, 11/13 결제). 추세: OKLO 19.3%(6/15, MarketBeat) → 23.4%, SMR·OKLO 18%(8월, S&amp;P GMI) → 25.6%·23.4%, NNE ~30% → 36.5%. Short이 <b>늘어나는 중</b>입니다. S3 Partners는 short이 OKLO·SMR·NNE에서 1년간 $2bn 넘게 벌었다고 집계했습니다(Benzinga, 9월).</p>
+    </div>
+  </div>
+
+  <div class="grid2" style="margin-top:14px">
+    <div class="card">
+      <h3>Who's selling — 한국 (KRX 순보유잔고 · 투자자별)</h3>
+      <div class="tbl-wrap" style="border:0"><table>
+        <thead><tr><th>종목</th><th class="n">6/1</th><th class="n">9/1</th><th class="n">11/27</th><th class="n">KOSPI 순위</th></tr></thead>
+        <tbody>
+          <tr><td><b>두산에너빌리티</b></td><td class="n">0.05%</td><td class="n">0.50%</td><td class="n"><b>1.51%</b> (₩425bn)</td><td class="n">578 → 62</td></tr>
+          <tr><td>한전기술</td><td class="n">0.20%</td><td class="n">1.94%</td><td class="n">0.62%</td><td class="n">37 → 172</td></tr>
+          <tr><td>한전KPS</td><td class="n">0.73%</td><td class="n">2.15%</td><td class="n">0.78%</td><td class="n">27 → 136</td></tr>
+          <tr><td>현대건설</td><td class="n">1.01%</td><td class="n">1.17%</td><td class="n">0.46%</td><td class="n">95 → 225</td></tr>
+        </tbody>
+      </table></div>
+      <ul class="note" style="padding-left:18px">
+        <li><b>두산에너빌리티 투자자별 (9/4–12/2, 60거래일):</b> 외국인 −1,011만주, 기관 −442만주, 개인 +1,458만주(Naver). 외국인 보유율 23.5% → 22.2%.</li>
+        <li><b>Short report:</b> 한국 원전주 대상은 찾지 못했습니다. 미국은 Kerrisdale의 Oklo short(게시일 미확인)이 있습니다.</li>
+        <li><b>Sell-side:</b> Sell 의견은 없습니다. 한국투자증권이 두산 TP를 ₩14만 → ₩11만으로 낮췄습니다(Buy 유지, 11월).</li>
+        <li><b>결론: 두산은 shorts building + 외국인 이탈.</b> 한전기술·한전KPS는 9월에 쌓인 short이 상환됐습니다(바닥 쪽 신호, inference).</li>
+      </ul>
+      <p class="note">Source: KRX MDCSTAT305(T+2 공표, 직접 조회), Naver 모바일 API. 연기금 단독 수치는 확인하지 못했습니다.</p>
+    </div>
+    <div class="card chart-card">
+      <h3>What's priced — forward P/E (12/3, Yahoo)</h3>
+      <svg id="pe" class="diagram" viewBox="0 0 520 290" role="img" aria-label="Forward P/E: Talen 11.9, Vistra 12.3, Constellation 18.2, BWXT 21.5, GE Vernova 30.0, Cameco 40.2, Centrus 50.8"></svg>
+      <p class="note">시장은 아직 <b>연료 병목(CCJ 40x, LEU 51x)</b>에 가장 높은 값을, <b>운영사(TLN·VST 12x)</b>에 가장 낮은 값을 줍니다. OKLO·SMR·NNE는 이익이 없어 P/E가 없습니다(P/S 1,220x·368x·439x). Multiple 압축: CCJ 102x(3/31) → 40x, BWXT 49x → 22x, GEV 60x → 30x, CEG 29x(9/30/25) → 18x.</p>
+    </div>
+  </div>
+
+  <div class="callout"><b>숨은 가격 신호 — Westinghouse IPO (inference).</b> Westinghouse는 7/31 비공개 IPO 신청을 했고 $50bn 이상 가치를 노린다고 보도됐습니다(Bloomberg, 9/18). Cameco의 49%는 그 기준으로 ~$24.5bn입니다. Cameco 시가총액은 ~$29bn입니다. 즉 IPO 목표가 맞다면 Cameco 주가는 광산 사업을 ~$4–5bn에만 쳐 주는 셈이고, 목표가 과하다면(애널리스트 추정 $26–30bn) Westinghouse 기대가 이미 Cameco에 들어가 있는 셈입니다. 2023년 인수가는 ~$8bn이었습니다. 어느 쪽이 맞는지는 공개 S-1과 가격 범위가 정합니다.</div>
+
+  <div class="card" style="margin-top:14px">
+    <h3>Institutional checklist</h3>
+    <div class="tbl-wrap" style="border:0"><table>
+      <thead><tr><th>항목</th><th>판단</th></tr></thead>
+      <tbody>
+        <tr><td>Forced flows</td><td class="note">미국: 증자·ATM이 사실상 강제 공급(Oklo $1bn, Centrus $500m). Index rebalancing 신호는 확인 안 함. 한국: KOSPI −40%대 구간의 반대매매 여부는 확인 안 함</td></tr>
+        <tr><td>Positioning</td><td class="note">SMR·연료 개발사 short 23–36%로 증가 중 = squeeze 연료. 대형주는 short 낮고 기관 85–92%로 crowded long이 줄어드는 중</td></tr>
+        <tr><td>Systematic · dealer</td><td class="note">확인 안 함(CTA·gamma 데이터 없음). KOSPI·반도체 −31~−42%는 CTA de-risking 가능성이 있으나 근거 없음</td></tr>
+        <tr><td>Policy reaction</td><td class="note">미국: 행정부는 원전 지원(EO, DOE 대출, 시범로)을 계속합니다. 금리는 Fed가 아니라 10년물(term premium)이 문제. 한국: 12차 전기본(연말 목표)</td></tr>
+        <tr><td>Liquidity · funding</td><td class="note"><b>핵심.</b> Pre-revenue 회사는 주가가 곧 자금 조달 비용입니다. 주가 하락 → 증자 희석 확대 → 주가 하락의 고리</td></tr>
+        <tr><td>Physical constraint</td><td class="note">SWU·HALEU, 대형 단조품, 인력, NRC 일정. 이 병목은 수요가 꺾이지 않는 한 유지됩니다</td></tr>
+        <tr><td>What's priced</td><td class="note">운영사 12–18x는 "PPA는 있지만 AI capex 둔화 위험"을 반영. 연료 40–51x는 여전히 희소성 premium</td></tr>
+        <tr><td>Retail vs institutional</td><td class="note">Retail: "원전 테마 끝났다" 또는 "개미털기". 기관: "금리 5%에서 2030년 매출의 현재가치가 얼마인가, 누가 증자를 받아 주나"</td></tr>
+      </tbody>
+    </table></div>
+  </div>
+
+  <div class="tbl-wrap" style="margin-top:14px"><table>
+    <thead><tr><th>Hop</th><th>From → To</th><th>Mechanism</th><th>Binding constraint</th><th>Kind</th></tr></thead>
+    <tbody>
+      <tr><td class="mono">1</td><td>AI data centre → 24/7 무탄소 전력 수요</td><td>mech:physical</td><td>계통 접속, PJM capacity 부족</td><td><span class="tag b">fact</span></td></tr>
+      <tr><td class="mono">2</td><td>수요 → 기존 원전 20년 PPA</td><td>mech:earnings</td><td>남은 미계약 원전 수</td><td><span class="tag b">fact</span> (Meta·Google·Amazon)</td></tr>
+      <tr><td class="mono">3</td><td>PPA·정책 → 신규 건설 발주</td><td>mech:policy_fiscal</td><td>누가 cost overrun을 지나(정부·한국 자금)</td><td><span class="tag">inference</span></td></tr>
+      <tr><td class="mono">4</td><td>발주 → IP·주기기·연료 수요</td><td>mech:supply_chain</td><td>단조품, SWU</td><td><span class="tag b">fact</span> (WEC 40–45%)</td></tr>
+      <tr><td class="mono">5</td><td>10Y 5%대 → 할인율·LCOE·증자 비용 상승</td><td>mech:rates · funding</td><td>term premium</td><td><span class="tag">inference</span> ← <b>지금 작동 중</b></td></tr>
+      <tr><td class="mono">6</td><td>주가 하락 → 희석 → short 증가</td><td>mech:flows</td><td>대차 가능 물량</td><td><span class="tag b">fact</span> (short 증가 추세)</td></tr>
+    </tbody>
+  </table></div>
+  <p class="note"><b>Sideways (consensus가 덜 보는 곁가지):</b> ① <b>가스터빈</b>: 2028–30년 전력은 가스가 먼저 채웁니다. GEV(YTD +25%)·Fluor(+27%)가 원전주와 반대로 움직였습니다. 두산은 가스터빈도 팔아서 이 헤지를 내부에 갖고 있습니다. ② <b>한국 공공 부채</b>: 최대 $120bn을 누가 어떤 조건으로 대나. 한전(−61%)·한수원의 조달 부담과 원화로 이어질 수 있습니다(inference). ③ <b>해군 원자로</b>: 미 국방부 잠수함 14척 $76.6bn(7/30). BWXT의 방산 매출은 상업 원전 사이클과 따로 움직입니다.</p>
+
+  <div class="grid2" style="margin-top:14px">
+    <div class="card chart-card">
+      <h3>Analog 1: 2007 우라늄 버블과 그 뒤 ($/lb, spot, 근사치)</h3>
+      <svg id="ana" class="diagram" viewBox="0 0 520 240" role="img" aria-label="Uranium spot: about 136 dollars in June 2007, about 53 at end 2008, about 18 at the 2016 low, about 91 in November 2026, long-term 99 in October 2026"></svg>
+      <p class="note">2007–16 수치는 널리 알려진 시장 역사의 근사치입니다. <b>같은 점:</b> 공급 부족 서사 + 투기 자금 유입 + 정책 "르네상스". <b>다른 점:</b> 지금은 LT 계약가가 spot보다 높고($99 vs $91), hyperscaler라는 새 구매자가 있습니다. 2007년은 spot만 뛰었습니다. <b>무엇이 끝냈나:</b> 2008년 신용경색(자금), 2011년 후쿠시마(정책). 이번에 볼 것은 자금(금리)입니다.</p>
+    </div>
+    <div class="card">
+      <h3>Analog 2: 2017 Westinghouse·Toshiba 파산</h3>
+      <p class="note">Vogtle·V.C. Summer의 고정가에 가까운 계약이 cost overrun을 vendor에게 넘겼습니다. 2017년 3월 Westinghouse가 Chapter 11을 신청했고, Toshiba는 대규모 손실을 냈습니다. V.C. Summer는 약 $9bn을 쓰고 2017년 7월 중단됐습니다. <b>같은 점:</b> 미국 신규 AP1000, 첫 호기 위험. <b>다른 점:</b> 이번에는 vendor가 아니라 <b>투자자(한국 자금)</b>와 정부가 위험을 나눌 구조입니다. Vogtle에서 한 번 배운 공급망도 있습니다. <b>무엇이 끝냈나:</b> 위험을 진 쪽의 대차대조표. <b>시사점(inference):</b> 미·한 Phase 1 계약에서 overrun을 누가 지는지가 한국 원전주 가치의 핵심 변수입니다. 두코바니 시공 결렬은 한국 업체도 그 위험을 가격에 넣기 시작했다는 신호입니다.</p>
+    </div>
+  </div>
+</section>
+
+<section id="views">
+  <h2><span class="num">09</span>누가 뭐라 하나 — buy-side · 독립 · sell-side</h2>
+  <p class="sub">Macro-lens 가중치(buy-side ~48%, 독립 ~32%, sell-side ~20%)로 찾았습니다. 2026년 원전에 대한 buy-side 원문은 적었습니다. 확인된 것만 적었고, 날짜가 불분명하면 그렇다고 적었습니다.</p>
+  <div class="grid3">
+    <div class="card">
+      <span class="tag b">Buy-side · 소유주</span>
+      <ul class="note" style="padding-left:18px">
+        <li><b>Brookfield·Cameco</b>(Westinghouse 소유주): IPO로 $50bn+ 가치를 노립니다(Bloomberg, 9/18). 소유주가 파는 쪽이라 <b>publisher read</b>: 가치를 높게 말할 동기가 있습니다.</li>
+        <li><b>Sprott</b>(SPUT 운용): 실물 81.4 Mlb 보유(6/30), $1bn ATM, 연 9 Mlb 매입 한도. 상품을 파는 회사의 강세 view입니다.</li>
+        <li><b>Kerrisdale Capital</b>: Oklo short. 첫 원자로 일정과 연료비 가정이 비현실적이라고 봅니다(게시일 미확인, 2025년일 수 있음). Short seller는 포지션을 보유하고 씁니다.</li>
+        <li><b>S3 Partners</b>(데이터): short이 OKLO·SMR·NNE에서 1년간 $2bn 이상 이익(9월).</li>
+        <li class="note">2026년 HF 서한에서 원전 매매를 직접 다룬 것은 찾지 못했습니다.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <span class="tag">Independent · media</span>
+      <ul class="note" style="padding-left:18px">
+        <li><b>Futurum</b>(10월): CEG를 "AI grid backbone"으로 봅니다. Google 890 MW는 PJM 부족분의 ~16%.</li>
+        <li><b>Motley Fool</b>(11/25): CEG $235, fwd 23x로 "uprate 매출은 2028년부터"라 AI 지출 둔화에 노출됐다고 봅니다.</li>
+        <li><b>24/7 Wall St.</b>(10–11월): 하락 원인을 금리로 봅니다. NuScale 3Q 매출 $0.28m(−96.6%).</li>
+        <li><b>Columbia CGEP</b>(11/11): Vogtle 지연 원인 보고서. 공급망·설계 미완성이 핵심.</li>
+        <li class="note">X·Substack에서 2026년 원전 deep dive는 검색으로 찾지 못했습니다(로그인 필요 페이지 미확인).</li>
+      </ul>
+    </div>
+    <div class="card">
+      <span class="tag r">Sell-side</span>
+      <ul class="note" style="padding-left:18px">
+        <li><b>BofA</b>: Oklo TP $80 → $40(Buy 유지), NuScale TP $12 → $4.</li>
+        <li><b>UBS</b>(9/11): NuScale Sell, TP $6. 2028년까지 $700m cash burn.</li>
+        <li><b>Piper Sandler</b>: Oklo Buy, X-energy Sell로 갈림.</li>
+        <li><b>한국투자증권</b>(11월): 두산 TP ₩14만 → ₩11만, Buy 유지. 미국 원전 주기기·가스터빈 수주가 변수.</li>
+        <li><b>키움증권</b>(11/9): 두산 SMR 전용 공장(2028 가동 목표), 2027년 이후 기자재 발주 가속 기대.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="callout"><b>어디서 갈리나.</b> Sell-side는 TP를 내리면서도 Buy를 유지합니다(BofA·한투). 즉 "방향은 맞는데 시간이 더 걸린다"입니다. Short seller와 데이터(S3)는 "자금 조달 고리가 먼저 끊긴다"에 돈을 걸었고, 지금까지는 그쪽이 맞았습니다. 소유주(Brookfield·Sprott)는 실물과 IP의 희소성을 말하고, 실물 가격(LT $99)은 그쪽을 지지합니다. 정리하면 <b>실물 view는 buy-side·소유주가, 주식 view는 short이 이기고 있습니다.</b></div>
+</section>
+
+<section id="debate">
+  <h2><span class="num">10</span>Bull vs Bear</h2>
+  <div class="tbl-wrap deb"><table>
+    <thead><tr><th></th><th>🐂 Bull</th><th>🐻 Bear</th></tr></thead>
+    <tbody>
+      <tr><td><b>Case</b></td><td>AI 전력·안보·탈탄소가 겹친 구조적 수요입니다. 기존 원전은 다 계약되고, 신규 발주(미·한 8기, 중국, 체코)와 연료 병목이 2030년대까지 이어집니다.</td><td>수요는 있지만 이익은 소수(Westinghouse·연료·기존 운영사)에게 갑니다. 신규 건설은 금리 5%에서 경제성이 없고, 개발사는 증자로 연명합니다.</td></tr>
+      <tr><td><b>What must be true</b></td><td>① 10년물이 4%대로 돌아오거나 정부가 자금을 댑니다. ② Phase 1 EPC가 2027년에 서명됩니다. ③ AP1000 2호기부터 원가가 내려갑니다. ④ Utility가 LT 계약을 replacement 수준으로 늘립니다.</td><td>① 금리가 5%대에 머뭅니다. ② AI capex가 둔화돼 PPA premium이 줄어듭니다. ③ 첫 프로젝트가 또 overrun합니다. ④ SMR 첫 상업로가 2030년 뒤로 밀립니다.</td></tr>
+      <tr><td><b>올해 증거</b></td><td>LT $99 최고, 건설 중 ~90 GW, PPA 4건(Meta·Google·Amazon×2), 한국 신규 원전 확정, 미·한 framework, Oklo 임계.</td><td>10Y 5.31% 최고, 증자 $1.5bn+, short 증가, NuScale 매출 −97%, 두코바니 시공 결렬, framework는 non-binding.</td></tr>
+    </tbody>
+  </table></div>
+  <div class="callout"><b>Deciding variable:</b> <b>자본 비용과 위험 분담</b>입니다. 즉 "10년물 금리 + 누가 overrun을 지는가"입니다. 수요는 이미 증명됐고, 남은 질문은 짓는 돈의 가격입니다. <b>Signposts:</b> FOMC(12/8–9)와 10년물 4.5% 하회 여부, 미·한 Phase 1 EPC 계약 조건(고정가 여부, 2027 예상), 12차 전기본 확정(연말 목표), Westinghouse 공개 S-1의 가격 범위, FINRA short interest(12월 중순)의 방향.</div>
+</section>
+
+<section id="mandate">
+  <h2><span class="num">11</span>Mandate check — 12개월 2배 / 24개월 5배 경로가 있나</h2>
+  <p class="sub"><b>Base rate:</b> S&amp;P 500 종목이 한 해에 2배가 될 확률은 약 1.8%였습니다(1970–2012). 미국 상장주의 ~4%만이 시장 전체의 순부를 만들었습니다(Bessembinder 2018). 아래는 연구용 시나리오이며 투자 권유가 아닙니다.</p>
+  <div class="tbl-wrap"><table>
+    <thead><tr><th>이름 (12/2–3 가격)</th><th>Path math</th><th>Re-rating 장치 · 날짜</th><th>판단</th></tr></thead>
+    <tbody>
+      <tr><td><b>두산에너빌리티</b> ₩53,400</td><td>2배 = ₩106,800 ≈ 한투 TP ₩11만, 5월 고점의 78%. EPS 상향(주기기·가스터빈 수주) × multiple 회복이 둘 다 필요</td><td>미·한 Phase 1 주기기 발주(2027 추정), 12차 전기본(연말), KOSPI 회복</td><td><span class="tag">조건부 watch</span> 장치는 있으나 short 1.51%·외국인 이탈 중</td></tr>
+      <tr><td><b>Centrus (LEU)</b> $88.30</td><td>2배 = $177. 여전히 1월 고점($338)의 52%. Fwd P/E 51x에서 multiple 확장 여지는 작고, short 28%·5.9일이 squeeze 연료</td><td>러시아 waiver 종료(2027-12-31), DOE 농축 계약</td><td><span class="tag">조건부 watch</span> squeeze는 thesis가 아님. 추가 증자 위험</td></tr>
+      <tr><td><b>Oklo</b> $22.68 (시총 ~$4.5bn)</td><td>5배 = ~$22bn, 매출 거의 0. 순수 multiple 베팅. 증자가 분모를 계속 늘림</td><td>NRC 인허가, Meta Ohio 캠퍼스(빠르면 2030)</td><td><span class="tag r">해당 없음</span> 24개월 안에 이익 경로 없음</td></tr>
+      <tr><td><b>Cameco</b> $67.22 (~$29bn)</td><td>2배 = ~$58bn. Westinghouse 49%(~$24.5bn @ $50bn)와 우라늄 $120+가 동시에 필요</td><td>Westinghouse IPO, LT 계약 물량</td><td><span class="tag r">해당 없음</span> 대형주, 12개월 2배는 base rate 밖</td></tr>
+      <tr><td><b>CEG · VST</b></td><td>시총 $89bn · $44bn. 2배에는 PPA 가격 재평가가 필요</td><td>PJM 경매, 추가 PPA</td><td><span class="tag r">해당 없음</span> 질 좋은 compounder, mandate 성격 아님</td></tr>
+    </tbody>
+  </table></div>
+  <div class="grid2" style="margin-top:14px">
+    <div class="card"><h3>Hedge — thesis가 아닌 것만</h3><ul class="note" style="padding-left:18px">
+      <li><b>금리:</b> thesis는 "계약"인데 가격은 "금리"로 움직입니다. 10년물 상승 헤지(장기채 short 성격의 상품)가 가장 직접적입니다. 비용은 carry만큼입니다.</li>
+      <li><b>한국 시장 beta:</b> KOSPI 200 put spread. 두산 낙폭의 상당 부분이 KOSPI 급락(고점 대비 −40%대)과 같이 움직였습니다.</li>
+      <li><b>섹터 beta:</b> URA·NLR put은 "원전 테마 청산"을 막습니다. 종목 thesis가 Phase 1 같은 개별 사건일 때만 의미가 있습니다.</li>
+      <li><b>FX:</b> 원화 기준 투자자에게 USD 자산은 risk-off에서 원화 약세로 일부 자연 헤지됩니다.</li>
+    </ul></div>
+    <div class="card"><h3>Kill switch</h3><ul class="note" style="padding-left:18px">
+      <li><b>Deciding variable 역행:</b> Phase 1 EPC가 고정가로 한국 쪽에 overrun을 지우면 한국 체인 thesis는 약해집니다.</li>
+      <li><b>Time stop:</b> 2027년 상반기까지 Phase 1 서명이 없으면 재평가합니다.</li>
+      <li><b>Price stop:</b> 미리 정한 가격(예: 직전 저점 이탈). 두산은 11/18 장중 ₩41,550이 최근 저점입니다.</li>
+      <li>같은 테마(원전) 이름은 여러 개여도 <b>하나의 베팅</b>으로 셉니다.</li>
+    </ul></div>
+  </div>
+  <p class="note"><b>결론:</b> 엄격히 보면 지금 mandate를 충족하는 이름은 없습니다. 두산에너빌리티와 Centrus는 날짜가 있는 장치가 있어 watch list 후보입니다. 둘 다 short이 늘고 있어, 장치가 실제로 찍히기 전에는 하락 쪽 위험이 큽니다. 매수 의향이 생기면 pre-trade gate를 먼저 거칩니다.</p>
+</section>
+
+<section id="watch">
+  <h2><span class="num">12</span>Signposts · Catalyst calendar</h2>
+  <div class="tbl-wrap"><table>
+    <thead><tr><th>When</th><th>Event</th><th>Why it matters</th><th>검증할 것</th></tr></thead>
+    <tbody>
+      <tr><td class="mono">2026-12-08~09</td><td>FOMC</td><td>Term premium·10년물 방향</td><td>금리 hop</td></tr>
+      <tr><td class="mono">2026-12 중순</td><td>FINRA short interest(12월 결제분)</td><td>OKLO·SMR·LEU short이 계속 느나</td><td>shorts pressing</td></tr>
+      <tr><td class="mono">2026 연말 (목표)</td><td>12차 전력수급기본계획 확정</td><td>신규 대형·SMR 추가 기수(학회는 대형 2–4기 주장)</td><td>한국 국내 수요</td></tr>
+      <tr><td class="mono">미정 (보도: 10월 이후)</td><td>Westinghouse 공개 S-1 · 가격 범위</td><td>$50bn 목표 vs 애널리스트 $26–30bn. Cameco 가치의 기준</td><td>IP rent 가격</td></tr>
+      <tr><td class="mono">2027-02 (예상)</td><td>Cameco 4Q·2027 guidance</td><td>LT 계약 물량, Westinghouse 수주</td><td>연료 수요</td></tr>
+      <tr><td class="mono">2027 (미정)</td><td>미·한 Phase 1: AP1000 2기 EPC</td><td>위험 분담 조건, 두산 주기기</td><td><b>Deciding variable</b></td></tr>
+      <tr><td class="mono">2027 (미정)</td><td>두코바니 새 시공사 선정</td><td>한수원 수출 모델의 원가 구조</td><td>한국 EPC 위험</td></tr>
+      <tr><td class="mono">2027-12-31</td><td>러시아산 농축우라늄 수입 waiver 종료</td><td>서방 SWU 부족 심화</td><td>농축 병목</td></tr>
+      <tr><td class="mono">2028</td><td>CEG–Google uprate 첫 가동</td><td>PPA가 실제 매출로 바뀌는 첫 시점</td><td>운영사 EPS</td></tr>
+      <tr><td class="mono">2029</td><td>두코바니 착공(체코 정부 일정 유지)</td><td>일정 유지 여부</td><td>한국 수출</td></tr>
+      <tr><td class="mono">2030 (최조)</td><td>Oklo–Meta Ohio 캠퍼스</td><td>SMR 첫 상업 매출</td><td>SMR 옵션</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section id="gloss">
+  <h2><span class="num">13</span>약어표 · Who's who</h2>
+  <details class="gl" open><summary>펼치기/접기</summary><div class="gl-grid">
+    <div><b>U3O8</b> 우라늄 정광(yellowcake). 가격은 $/lb로 거래합니다.</div>
+    <div><b>Spot / LT price</b> 즉시 인도 가격 / 장기 계약 기준가. LT가 utility 실제 계약에 가깝습니다.</div>
+    <div><b>Conversion (UF6)</b> 정광을 농축 가능한 육불화우라늄 기체로 바꾸는 공정.</div>
+    <div><b>SWU</b> Separative Work Unit. 농축 작업량 단위이자 농축 서비스 가격 단위.</div>
+    <div><b>LEU / HALEU</b> Low-Enriched Uranium(~5%) / High-Assay LEU(5–20%). HALEU는 다수 SMR이 씁니다.</div>
+    <div><b>PWR / BWR</b> 가압경수로 / 비등경수로. AP1000·APR1400은 PWR입니다.</div>
+    <div><b>AP1000</b> Westinghouse의 1.1 GW급 PWR. Vogtle 3·4, 중국 Sanmen·Haiyang.</div>
+    <div><b>APR1400 / APR1000</b> 한국형 1.4 GW / 1.0 GW PWR. 설계는 한전기술, 운영·수출은 한수원.</div>
+    <div><b>SMR</b> Small Modular Reactor. 보통 300 MW 이하, 공장 제작.</div>
+    <div><b>LCOE</b> Levelized Cost of Electricity. 수명 동안의 총비용 ÷ 총발전량.</div>
+    <div><b>Overnight cost</b> 이자 없이 하룻밤에 짓는다고 가정한 건설비($/kW).</div>
+    <div><b>IDC</b> Interest During Construction. 건설 기간 이자. 금리·공기에 민감합니다.</div>
+    <div><b>WACC</b> Weighted Average Cost of Capital. 자본 비용.</div>
+    <div><b>PPA</b> Power Purchase Agreement. 장기 전력 구매 계약.</div>
+    <div><b>Uprate / Restart</b> 기존 원전 출력 증강 / 정지 원전 재가동.</div>
+    <div><b>PJM</b> 미국 동부 최대 전력시장. Capacity 경매로 용량 가격이 정해집니다.</div>
+    <div><b>NRC</b> Nuclear Regulatory Commission. 미국 원자력 규제기관.</div>
+    <div><b>DOE · LPO</b> 미국 에너지부 · Loan Programs Office(정책 대출).</div>
+    <div><b>EO (2025-05)</b> 미국 원전 행정명령. 2050년 400 GW, NRC 인허가 기한 단축.</div>
+    <div><b>COP28 tripling</b> 2023년 선언. 2050년까지 원전 용량 3배(2020 대비).</div>
+    <div><b>EPC</b> Engineering, Procurement, Construction. 설계·조달·시공 일괄 계약.</div>
+    <div><b>RV · SG</b> Reactor Vessel(원자로용기) · Steam Generator(증기발생기). 주기기.</div>
+    <div><b>ATM offering</b> At-the-market 증자. 시장가로 조금씩 신주를 파는 방식.</div>
+    <div><b>Short % of float · Days to cover</b> 유통주식 중 공매도 비율 · 공매도 잔량 ÷ 일평균 거래량.</div>
+    <div><b>순보유잔고</b> KRX 공시 공매도 순보유 잔고(상장주식 대비 %). T+2 공표.</div>
+    <div><b>전기본</b> 전력수급기본계획. 한국 정부의 2년 주기 전원 계획.</div>
+    <div><b>WEC · KNF</b> Westinghouse Electric Company · 한전원자력연료(KEPCO Nuclear Fuel). 둘 다 연료 집합체를 만듭니다.</div>
+    <div><b>Westinghouse</b> 미국 원전 vendor. Brookfield 51%·Cameco 49%. 2017 파산, 2023 인수(~$8bn).</div>
+    <div><b>Brookfield</b> 캐나다 대체투자사. Westinghouse 최대주주.</div>
+    <div><b>Cameco (CCJ)</b> 캐나다 우라늄 광산·변환. Westinghouse 49%.</div>
+    <div><b>Kazatomprom (KAP)</b> 카자흐스탄 국영 우라늄 회사. 세계 최대 생산자.</div>
+    <div><b>Centrus (LEU)</b> 미국 농축·HALEU 회사.</div>
+    <div><b>Constellation (CEG) · Vistra (VST) · Talen (TLN)</b> 미국 merchant 원전 운영사.</div>
+    <div><b>Oklo · NuScale (SMR) · NANO (NNE) · X-energy · TerraPower · Kairos</b> SMR·첨단로 개발사.</div>
+    <div><b>BWXT</b> 미국 해군 원자로·원전 부품 회사.</div>
+    <div><b>GE Vernova (GEV)</b> 가스터빈·GE-Hitachi SMR(BWRX-300) 모회사.</div>
+    <div><b>SPUT</b> Sprott Physical Uranium Trust. 실물 우라늄 보유 신탁.</div>
+    <div><b>URA · NLR</b> 우라늄·원전 ETF(Global X · VanEck).</div>
+    <div><b>한수원 (KHNP) · 한전 (KEPCO)</b> 한국 원전 운영사 · 그 모회사.</div>
+    <div><b>한전기술 (KEPCO E&amp;C) · 한전KPS · 한전원자력연료</b> 설계 · 정비 · 연료 자회사.</div>
+    <div><b>두산에너빌리티</b> 원자로·증기발생기·터빈·가스터빈 제조. AP1000 주기기 공급 이력.</div>
+    <div><b>Rosatom</b> 러시아 국영 원자력 회사. 농축 세계 최대.</div>
+    <div><b>Section 123</b> 미국 원자력법상 원자력 협력협정(사우디 협정 등).</div>
+    <div><b>CTA · term premium</b> 추세추종 펀드 · 장기채가 단기 금리 경로 위에 요구하는 추가 수익률.</div>
+  </div></details>
+</section>
+
+<section id="sources">
+  <h2><span class="num">14</span>Sources</h2>
+  <div class="grid2">
+    <div class="card"><h3>데이터 (직접 조회 · 1차 자료)</h3><ul class="src">
+      <li>Yahoo Finance chart API: 29개 ticker 2년 일별 종가(12/2–3 조회), 직접 계산</li>
+      <li>Yahoo Finance key statistics: fwd P/E, short % float(11/13 결제), 기관 보유(12/3)</li>
+      <li>FRED DGS10 (미 10년물, 12/1까지)</li>
+      <li>KRX MDCSTAT305 순보유잔고(6/1, 9/1, 11/27), Naver 모바일 투자자별 매매(9/4–12/2)</li>
+      <li><a href="https://pris.iaea.org/PRIS/WorldStatistics/UnderConstructionReactorsByCountry.aspx">IAEA PRIS 건설 중 원자로 (2026-07-17)</a></li>
+      <li><a href="https://world-nuclear.org/information-library/current-and-future-generation/nuclear-power-in-the-world-today">WNA Nuclear Power in the World Today</a> · <a href="https://world-nuclear.org/news-and-media/press-statements/global-nuclear-electricity-generation-reaches-record-high-for-second-year-running">WNA 2025 발전량 기록</a></li>
+      <li><a href="https://www.ans.org/news/2026-11-23/article-8611/ieas-world-energy-outlook-2026-looks-at-nuclear-powers-future-amid-global-turmoil/">ANS: IEA WEO 2026 (11/23)</a></li>
+      <li>자체 원전·우라늄 리서치 노트 (2026, DOE 대출, Oklo 임계, 잠수함 계약 등 공시·보도 정리)</li>
+    </ul></div>
+    <div class="card"><h3>Online (2026)</h3><ul class="src">
+      <li><a href="https://www.ans.org/news/2026-10-01/article-8453/south-korea-to-invest-in-us-nuclear-projects-including-8-large-reactors/">ANS: 미·한 8기 framework (10/1)</a> · <a href="https://world-nuclear-news.org/articles/usa-south-korea-targeting-six-ap1000-two-apr1400-units">WNN</a> · <a href="https://www.cov.com/en/news-and-insights/news/2026/10/covington-represents-cameco-in-the-united-states-and-republic-of-korea-framework-for-the-deployment-of-nuclear-power">Covington/Cameco</a></li>
+      <li><a href="https://www.tikr.com/blog/cameco-slides-after-a-c2-million-q3-loss-as-westinghouse-holds-the-greatest-growth-potential">Cameco 3Q26 (Tikr)</a> · <a href="https://www.rttnews.com/3706590/cameco-9-month-profit-falls-narrows-fy26-guidance.aspx">RTT</a></li>
+      <li><a href="https://meltvalue.com/uranium-price">MeltValue uranium spot</a> · <a href="https://www.cruxinvestor.com/posts/record-us-99-uranium-contract-price-favors-miners-with-supply-left-to-sell">Crux: LT $99 (TradeTech)</a> · <a href="https://sprott.com/media/kmvk2q4g/sput-q2-2026.pdf">SPUT 2Q26</a></li>
+      <li><a href="https://world-nuclear-news.org/articles/kazatomprom-to-lower-uranium-production-in-2026">WNN: Kazatomprom 2026</a> · <a href="https://quartr.com/events/national-atomic-company-kazatomprom-jsc-kzap-q3-2026-tu_F3ACbZuh">KAP 3Q26</a></li>
+      <li><a href="https://www.ans.org/news/2026-01-12/article-7666/meta-strikes-deals-with-vistra-oklo-terrapower/">ANS: Meta–Vistra/Oklo/TerraPower (1/9)</a> · <a href="https://futurumgroup.com/?p=97786">Futurum: CEG PPAs</a> · <a href="https://www.fool.com/investing/2026/10/14/is-constellation-stock-a-buy-after-jumping-12-on">Motley Fool</a></li>
+      <li><a href="https://news.bgov.com/capital-markets/westinghouse-said-to-target-over-50-billion-valuation-in-us-ipo">Bloomberg: Westinghouse IPO $50bn+</a> · <a href="https://www.morningstar.com/news/dow-jones/202607314948/westinghouse-electric-files-confidentially-for-ipo">DJ: 비공개 신청 (7/31)</a></li>
+      <li><a href="https://world-nuclear-news.org/articles/czechs-report-on-progress-in-first-year-of-dukovany-project">WNN: Dukovany</a> · <a href="https://oenergetice.cz/en/nuclear-power/khnp-reassures-schedule-for-the-czech-dukovany-project-unchanged-construction-set-to-begin-in-2029">oEnergetice: 일정 유지</a> · <a href="https://www.topstarnews.net/news/articleView.html?idxno=16279853">두산 11/17·TP 변경</a></li>
+      <li><a href="https://www.mt.co.kr/economy/2026/01/26/2026012612491166465">머니투데이: 신규 원전 2기·SMR 1기 (1/26)</a> · <a href="https://www.ajunews.com/view/20260713162737072">아주경제: 12차 전기본</a> · <a href="https://www.etnews.com/20260126000304">전자신문</a></li>
+      <li><a href="https://www.foreignpolicyjournal.com/2026/10/21/oklo-nyse-oklo-and-nuscale-nyse-smr-tumble-15-as-rising-treasury-yields-hammer-nuclear-stocks/">금리와 SMR 급락 (10/21)</a> · <a href="https://247wallst.com/investing/2026/08/20/nuscale-power-and-oklo-drop-5-centrus-energy-sinks-6-whats-behind-the-nuclear-stock-selloff/">24/7 Wall St. (8/20)</a> · <a href="https://finance.yahoo.com/markets/stocks/articles/oklo-smr-stocks-slump-overnight-044723377.html">BofA TP 인하</a></li>
+      <li><a href="https://www.benzinga.com/markets/equities/26/09/61885903">Benzinga: S3 short 이익 (9월)</a> · <a href="https://wccftech.com/the-high-flying-nuclear-energy-company-oklo-whose-board-member-is-a-prominent-member-of-the-trump-administration-2-0-attracts-an-attack-from-kerrisdale-capital/">Kerrisdale Oklo short</a></li>
+      <li><a href="https://wnn.world-nuclear.org/articles/ap1000-remains-attractive-option-for-us-market-say">MIT: AP1000 비용</a> · <a href="https://www.osti.gov/servlets/purl/2571083">OSTI 비용 전망</a> · <a href="https://www.energypolicy.columbia.edu/wp-content/uploads/2026/11/Vogtle-CGEP_Report_111126.pdf">Columbia CGEP Vogtle (11/11)</a></li>
+      <li><a href="https://www.ans.org/news/article-7689/tepco-restarts-kashiwazaki-kariwa-unit-6/">ANS: KK6 재가동</a> · <a href="https://www.nippon.com/en/japan-data/h02901/japan%E2%80%99s-nuclear-power-plants-in-2026.html">nippon.com</a></li>
+    </ul>
+    <p class="note"><b>확인하지 못한 것:</b> broker PDF 원문(이 page는 broker 리포트를 직접 읽지 않았습니다), 13F 보유 명단, 한국 연기금 단독 매매, X·Substack 원문, Westinghouse 공개 S-1(아직 없음), 미·한 Phase 1 일정, 2007–17 analog 수치(널리 알려진 역사의 근사치). StockAnalysis·Finviz는 bot 차단으로 Yahoo로 대체했습니다.</p></div>
+  </div>
+  <footer>중요 고지사항: IGS Partners 및 IGS Research는 교육·분석 및 개인 포트폴리오 목적의 가상 사모펀드(PE) 모델 플랫폼이며, 등록·인가된 자산운용사 또는 투자자문업자가 아닙니다. 본 리포트는 교육·연구용 요약이며 투자 권유가 아닙니다. 수치는 각 출처가 인용한 값이며 기준일이 다릅니다. LCOE 계산과 power tag, sensitivity는 직접 만든 판단입니다.</footer>
+</section>
+
+</main>
+
+<script>
+/* ---------- Primer: tiny static chart library. Draws once; redraws on colour-scheme change. ---------- */
+const Primer=(function(){
+  const NS="http://www.w3.org/2000/svg";
+  const css=n=>getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+  const col=c=>c&&c.startsWith('--')?css(c):c;
+  const el=(tag,a,p,txt)=>{const e=document.createElementNS(NS,tag);for(const k in a)e.setAttribute(k,a[k]);if(txt!=null)e.textContent=txt;if(p)p.appendChild(e);return e;};
+  const vb=s=>s.viewBox.baseVal;
+  const fmt=(v,d)=>typeof v==='number'?v.toFixed(d==null?(Math.abs(v)<20&&v%1?2:0):d):v;
+  const jobs=[];const reg=f=>{jobs.push(f);f();};
+
+  /* bars(id,{data:[[label,value,'a'|'f']], max, ticks:[..], band:{at:label,lo,hi,label}, color:'--s1', dec}) */
+  function bars(id,o){reg(()=>{const s=document.getElementById(id);s.innerHTML='';const {width:W,height:H}=vb(s);
+    const L=40,R=o.band?80:10,T=18,B=32,max=o.max||Math.max(...o.data.map(d=>d[1]))*1.15,c=col(o.color||'--s1');
+    const y=v=>T+(H-T-B)*(1-v/max);
+    (o.ticks||[0,max/2,max]).forEach(g=>{el('line',{x1:L,x2:W-R,y1:y(g),y2:y(g),stroke:css('--grid')},s);el('text',{x:L-6,y:y(g)+4,'text-anchor':'end','font-size':11,fill:css('--muted')},s,fmt(g,0));});
+    const bw=(W-L-R)/o.data.length;
+    o.data.forEach((d,i)=>{const [lab,v,k]=d;const x=L+i*bw+bw*.2,w=bw*.6,a=k!=='f';
+      el('rect',{x,y:y(v),width:w,height:y(0)-y(v),rx:4,fill:a?c:'transparent',stroke:c,'stroke-width':a?0:2,'stroke-dasharray':a?'':'5 4'},s);
+      el('text',{x:x+w/2,y:y(v)-6,'text-anchor':'middle','font-size':12,'font-weight':700,fill:css('--ink')},s,fmt(v,o.dec));
+      el('text',{x:x+w/2,y:H-B+18,'text-anchor':'middle','font-size':11.5,fill:css('--muted')},s,lab);
+      if(o.band&&o.band.at===lab){el('rect',{x:x-3,y:y(o.band.hi),width:w+6,height:y(o.band.lo)-y(o.band.hi),rx:3,fill:css('--s2'),opacity:.85},s);
+        el('text',{x:x+w+8,y:y((o.band.lo+o.band.hi)/2)+4,'font-size':11,fill:css('--ink')},s,o.band.label);}
+    });});}
+
+  /* line(id,{x0,x1 (ms or numbers), y0,y1, yTicks:[..], yFmt, xTicks:[[x,label]], series:[{color,points:[[x,y]]}],
+            markers:[[x,y,label,dx,dy,anchor]], markerColor, notes:[[x,y,text,dx,dy]], refs:[{y,label,color,labelX}], band:{x0,x1,y0,y1,color}}) */
+  function line(id,o){reg(()=>{const s=document.getElementById(id);s.innerHTML='';const {width:W,height:H}=vb(s);
+    const L=46,R=16,T=16,B=36;const X=v=>typeof v==='string'?Date.parse(v):v;
+    const x=v=>L+(W-L-R)*(X(v)-X(o.x0))/(X(o.x1)-X(o.x0)), y=v=>T+(H-T-B)*(1-(v-o.y0)/(o.y1-o.y0));
+    (o.yTicks||[]).forEach(g=>{el('line',{x1:L,x2:W-R,y1:y(g),y2:y(g),stroke:css('--grid')},s);el('text',{x:L-8,y:y(g)+4,'text-anchor':'end','font-size':11,fill:css('--muted')},s,(o.yFmt||(v=>v))(g));});
+    (o.xTicks||[]).forEach(t=>{const xx=x(t[0]);el('line',{x1:xx,x2:xx,y1:T,y2:H-B,stroke:css('--grid'),'stroke-dasharray':'2 4'},s);el('text',{x:xx+4,y:H-B+18,'font-size':11.5,fill:css('--muted')},s,t[1]);});
+    if(o.band){const b=o.band;el('rect',{x:x(b.x0),y:y(b.y1),width:x(b.x1)-x(b.x0),height:y(b.y0)-y(b.y1),fill:col(b.color||'--s2'),opacity:.08},s);}
+    (o.refs||[]).forEach(r=>{el('line',{x1:L,x2:W-R,y1:y(r.y),y2:y(r.y),stroke:col(r.color||'--s2'),'stroke-dasharray':'6 5','stroke-width':1.5},s);
+      el('text',{x:r.labelX!=null?x(r.labelX):L+6,y:y(r.y)-8,'text-anchor':r.labelX!=null?'middle':'start','font-size':11.5,fill:css('--ink')},s,r.label);});
+    (o.series||[]).forEach(se=>{const c=col(se.color||'--s1');
+      el('path',{d:se.points.map((p,i)=>(i?'L':'M')+x(p[0]).toFixed(1)+' '+y(p[1]).toFixed(1)).join(' '),fill:'none',stroke:c,'stroke-width':2.5,'stroke-linejoin':'round','stroke-dasharray':se.dashed?'7 5':''},s);
+      se.points.forEach(p=>el('circle',{cx:x(p[0]),cy:y(p[1]),r:3.5,fill:c,stroke:css('--surface'),'stroke-width':2},s));
+      if(se.endLabel){const p=se.points[se.points.length-1];el('text',{x:x(p[0])-6,y:y(p[1])+20,'text-anchor':'end','font-size':12,'font-weight':700,fill:css('--ink')},s,se.endLabel);}});
+    (o.notes||[]).forEach(n=>el('text',{x:x(n[0])+(n[3]||0),y:y(n[1])+(n[4]||0),'text-anchor':'middle','font-size':11,fill:css('--muted')},s,n[2]));
+    (o.markers||[]).forEach(m=>{el('circle',{cx:x(m[0]),cy:y(m[1]),r:5,fill:col(o.markerColor||'--s2'),stroke:css('--surface'),'stroke-width':2},s);
+      el('text',{x:x(m[0])+(m[3]==null?10:m[3]),y:y(m[1])+(m[4]==null?4:m[4]),'text-anchor':m[5]||'start','font-size':11,fill:css('--ink')},s,m[2]);});
+    (o.texts||[]).forEach(t=>el('text',{x:x(t[0])+(t[3]||0),y:y(t[1])+(t[4]||0),'font-size':12,'font-weight':700,fill:css('--ink'),'text-anchor':t[5]||'start'},s,t[2]));
+  });}
+
+  /* dots(id,{rows:[[label,value]], v0,v1, ticks:[..], tickFmt, current:{v,label}, avg:{v,label}, fmt:(v)=>string, L,R (margins), fs (font size)})
+     sorted by caller; values below current are labelled on the left so text never sits on the connector */
+  function dots(id,o){reg(()=>{const s=document.getElementById(id);s.innerHTML='';const {width:W,height:H}=vb(s);
+    const L=o.L||96,R=o.R||80,T=12,B=30;const x=v=>L+(W-L-R)*(v-o.v0)/(o.v1-o.v0);const rh=(H-T-B)/o.rows.length;
+    (o.ticks||[]).forEach(g=>{el('line',{x1:x(g),x2:x(g),y1:T,y2:H-B,stroke:css('--grid')},s);el('text',{x:x(g),y:H-B+18,'text-anchor':'middle','font-size':11,fill:css('--muted')},s,(o.tickFmt||(v=>v))(g));});
+    if(o.current)el('line',{x1:x(o.current.v),x2:x(o.current.v),y1:T,y2:H-B,stroke:css('--ink'),'stroke-width':2},s);
+    if(o.avg)el('line',{x1:x(o.avg.v),x2:x(o.avg.v),y1:T,y2:H-B,stroke:css('--s2'),'stroke-width':2,'stroke-dasharray':'6 5'},s);
+    o.rows.forEach((r,i)=>{const cy=T+rh*i+rh/2;
+      el('text',{x:L-10,y:cy+4,'text-anchor':'end','font-size':o.fs||12.5,'font-weight':600,fill:css('--ink')},s,r[0]);
+      if(o.current)el('line',{x1:x(o.current.v),x2:x(r[1]),y1:cy,y2:cy,stroke:css('--s1'),'stroke-width':2,opacity:.45},s);
+      el('circle',{cx:x(r[1]),cy,r:7,fill:css('--s1'),stroke:css('--surface'),'stroke-width':2},s);
+      const lab=o.fmt?o.fmt(r[1]):fmt(r[1],2)+(o.current?'  '+((r[1]/o.current.v-1)*100>=0?'+':'')+Math.round((r[1]/o.current.v-1)*100)+'%':'');
+      const left=o.current&&r[1]<o.current.v;el('text',{x:x(r[1])+(left?-14:14),y:cy+4,'text-anchor':left?'end':'start','font-size':o.fs||12,fill:css('--ink'),'font-family':css('--f-mono')},s,lab);});
+  });}
+
+  /* waterfall(id,{items:[[label,value,'d'|'t']], max, min, ticks, caption}) */
+  function waterfall(id,o){reg(()=>{const s=document.getElementById(id);s.innerHTML='';const {width:W,height:H}=vb(s);
+    const L=40,R=10,T=20,B=44,max=o.max,min=o.min||0;const y=v=>T+(H-T-B)*(1-(v-min)/(max-min));
+    (o.ticks||[]).forEach(g=>{el('line',{x1:L,x2:W-R,y1:y(g),y2:y(g),stroke:css('--grid')},s);el('text',{x:L-6,y:y(g)+4,'text-anchor':'end','font-size':11,fill:css('--muted')},s,g);});
+    const bw=(W-L-R)/o.items.length;let run=0;
+    o.items.forEach((it,i)=>{const [lab,v,k]=it;let a,b,c;
+      if(k==='t'){a=0;b=v;run=v;c=css('--ink');}else{a=run;b=run+v;run=b;c=v>=0?css('--s1'):css('--bear');}
+      const top=y(Math.max(a,b)),bot=y(Math.min(a,b)),x=L+i*bw+bw*.18,w=bw*.64;
+      el('rect',{x,y:top,width:w,height:Math.max(2,bot-top),rx:4,fill:c},s);
+      el('text',{x:x+w/2,y:top-6,'text-anchor':'middle','font-size':12,'font-weight':700,fill:css('--ink')},s,(v>0&&k!=='t'?'+':'')+v);
+      el('text',{x:x+w/2,y:H-B+18,'text-anchor':'middle','font-size':11.5,fill:css('--muted')},s,lab);
+      if(i<o.items.length-1){const nx=L+(i+1)*bw+bw*.18;el('line',{x1:x+w,x2:nx,y1:y(run),y2:y(run),stroke:css('--faint'),'stroke-dasharray':'3 3'},s);}});
+    el('text',{x:L,y:H-6,'font-size':11,fill:css('--muted')},s,o.caption||'버건디 = 이익, 블랙 = 손실, 차콜 = 합계');
+  });}
+
+  /* stacked(id,{rows:[[label,[v1,v2,v3],endLabel]], colors:['--s1','--s2','--s3'], max, ticks, tickFmt, dec, L,R}) — horizontal; raise L for long row labels */
+  function stacked(id,o){reg(()=>{const s=document.getElementById(id);s.innerHTML='';const {width:W,height:H}=vb(s);
+    const L=o.L||60,R=o.R||80,T=14,B=26;const cols=(o.colors||['--s1','--s2','--s3']).map(col);
+    const max=o.max||Math.max(...o.rows.map(r=>r[1].reduce((a,b)=>a+b,0)));const x=v=>L+(W-L-R)*v/max;const rh=(H-T-B)/o.rows.length;
+    (o.ticks||[0,max/2,max]).forEach(g=>{el('line',{x1:x(g),x2:x(g),y1:T,y2:H-B,stroke:css('--grid')},s);el('text',{x:x(g),y:H-8,'text-anchor':'middle','font-size':11,fill:css('--muted')},s,(o.tickFmt||(v=>fmt(v,0)))(g));});
+    o.rows.forEach((r,i)=>{const cy=T+rh*i+rh*.2,h=rh*.6;let acc=0;
+      el('text',{x:L-8,y:cy+h/2+4,'text-anchor':'end','font-size':13,'font-weight':700,fill:css('--ink')},s,r[0]);
+      r[1].forEach((v,j)=>{if(!v)return;const xx=x(acc),w=x(acc+v)-x(acc)-2;
+        el('rect',{x:xx,y:cy,width:Math.max(1,w),height:h,rx:3,fill:cols[j]},s);
+        if(w>34)el('text',{x:xx+w/2,y:cy+h/2+4,'text-anchor':'middle','font-size':11.5,'font-weight':700,fill:'#fff'},s,fmt(v,o.dec));
+        acc+=v;});
+      if(r[2])el('text',{x:x(acc)+6,y:cy+h/2+4,'font-size':12,fill:css('--ink'),'font-family':css('--f-mono')},s,r[2]);});
+  });}
+
+  matchMedia('(prefers-color-scheme: dark)').addEventListener('change',()=>jobs.forEach(f=>f()));
+  return {bars,line,dots,waterfall,stacked};
+})();
+
+Primer.stacked('lcoe',{rows:[["WACC 5%",[68.6,16.1,8],"≈ $93"],["WACC 8%",[109.1,16.1,8],"≈ $133"],["WACC 10%",[141.7,16.1,8],"≈ $166"]],max:180,ticks:[0,60,120,180],tickFmt:v=>'$'+v,dec:0,L:78,R:62});
+
+Primer.bars('cap',{data:[["운영 중",400,"a"],["건설 중",81,"a"],["2050 3배 목표*",1100,"f"]],max:1250,ticks:[0,400,800,1200],dec:0});
+
+Primer.bars('cost',{data:[["Vogtle 3·4",7956,"a"],["2번째 plant",10000,"f"],["3번째",7800,"f"],["4번째",6200,"f"],["10번째(2018$)",2900,"f"]],max:11500,ticks:[0,4000,8000],color:'--s2',dec:0});
+
+Primer.dots('dd',{rows:[
+  ["S&P 500 (참고)",-5],["Talen (TLN)",-12],["SPUT 실물 우라늄",-24],["Vistra (VST)",-26],["Kazatomprom",-29],["GE Vernova",-30],["Constellation",-31],
+  ["KOSPI (참고)",-40],["Mitsubishi Heavy",-40],["BWXT",-47],["한전KPS",-47],["Cameco (CCJ)",-50],["URA ETF",-50],["현대건설",-56],
+  ["두산에너빌리티",-61],["한전기술",-61],["Centrus (LEU)",-74],["NANO (NNE)",-74],["Oklo",-80],["NuScale (SMR)",-83]],
+  v0:-90,v1:0,ticks:[-80,-60,-40,-20,0],tickFmt:v=>v+'%',fmt:v=>v+'%',L:150,R:50,fs:12});
+
+(function(){
+  const m=['2024-12','2025-01','2025-02','2025-03','2025-04','2025-05','2025-06','2025-07','2025-08','2025-09','2025-10','2025-11','2025-12','2026-01','2026-02','2026-03','2026-04','2026-05','2026-06','2026-07','2026-08','2026-09','2026-10','2026-11'];
+  const d=m.map(x=>x+'-01').concat(['2026-12-02']);
+  const sput=[17.78,17.92,16.13,13.71,14.50,15.28,15.84,18.00,16.45,18.48,20.10,19.05,18.06,19.85,21.84,20.98,20.19,20.57,19.65,19.18,18.61,19.62,19.00,18.91,18.28];
+  const dsn=[21150,18060,23350,25500,23850,27700,40950,62500,61400,59600,64600,89500,74900,75200,86200,96900,99600,127200,106900,88500,67700,81400,82100,55700,53400];
+  const okl=[20.13,21.85,45.93,29.38,22.53,26.31,52,52,71,74,116,127,87,78,74,65,48.07,70,67,52,41.22,38.53,36.14,23.52,22.68];
+  const ix=a=>a.map((v,i)=>[d[i],Math.round(v/a[0]*100)]);
+  Primer.line('idx',{x0:'2024-12-01',x1:'2026-12-10',y0:0,y1:700,yTicks:[0,100,200,300,400,500,600],
+    xTicks:[['2025-01-01','2025'],['2025-07-01','Jul'],['2026-01-01','2026'],['2026-07-01','Jul']],
+    refs:[{y:100,label:'',color:'--faint'}],
+    series:[{color:'--s1',points:ix(sput)},{color:'--s2',points:ix(dsn)},{color:'--s3',points:ix(okl)}],
+    texts:[['2026-05-01',601,'두산 601 (5월)',8,-4],['2025-11-01',631,'Oklo 631 (11월)',-6,-8,'end'],['2026-12-02',252,'252',-4,-10,'end'],['2026-12-02',113,'113',-4,-10,'end'],['2026-12-02',103,'SPUT 103',-4,22,'end']]});
+})();
+
+Primer.line('ust',{x0:'2024-12-01',x1:'2026-12-10',y0:3.8,y1:5.5,yTicks:[4,4.5,5,5.5],yFmt:v=>v.toFixed(1)+'%',
+  xTicks:[['2025-01-01','2025'],['2025-07-01','Jul'],['2026-01-01','2026'],['2026-07-01','Jul']],
+  series:[{color:'--s1',points:[['2024-12-02',4.19],['2025-01-02',4.57],['2025-02-03',4.54],['2025-03-03',4.16],['2025-04-01',4.17],['2025-05-01',4.25],['2025-06-02',4.46],['2025-07-01',4.26],['2025-08-01',4.23],['2025-09-02',4.28],['2025-10-01',4.12],['2025-11-03',4.13],['2025-12-01',4.09],['2026-01-02',4.19],['2026-02-02',4.29],['2026-03-02',4.05],['2026-04-01',4.33],['2026-05-01',4.39],['2026-06-01',4.47],['2026-07-01',4.48],['2026-08-03',4.70],['2026-09-01',4.79],['2026-10-05',5.31],['2026-11-02',4.91],['2026-12-01',5.06]]}],
+  markers:[['2026-10-05',5.31,'5.31% (10/5)',-10,-8,'end'],['2026-03-02',4.05,'4.05% (3/2)',0,20,'middle']]});
+
+Primer.dots('pe',{rows:[["Talen (TLN)",11.9],["Vistra (VST)",12.3],["Constellation",18.2],["BWXT",21.5],["GE Vernova",30.0],["Cameco (CCJ)",40.2],["Centrus (LEU)",50.8]],
+  v0:0,v1:60,ticks:[0,20,40,60],tickFmt:v=>v+'x',fmt:v=>v.toFixed(1)+'x',L:120,R:50});
+
+Primer.bars('ana',{data:[["2007-06 고점",136,"a"],["2008 말",53,"a"],["2016 저점",18,"a"],["2026-11 spot",91,"a"],["2026-10 LT",99,"a"]],max:155,ticks:[0,50,100,150],dec:0});
+
+</script>
+</body>
+</html>
+{% endraw %}

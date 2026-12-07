@@ -1,0 +1,652 @@
+---
+layout: none
+title: "Defense: 국방 10배는 100년 된 기존 강자가 가져갔고, 수익의 대부분은 멀티플 확장이었다"
+title_en: "Defense: Century-Old Incumbents Captured the 10x, Driven Mostly by Multiple Expansion"
+title_zh: "国防军工深度框架：百年行业龙头拿下十倍行情，收益主要来自估值扩张"
+subtitle: "$2.89T 글로벌 국방비 TAM, Rheinmetall·한화에어로스페이스 ten-bagger 해부, 그리고 2026년 절반 반납이 사이버 보안에 주는 교훈"
+subtitle_en: "The $2.89T global defense TAM, dissecting Rheinmetall and Hanwha Aerospace's ten-bagger runs, and lessons from the 2026 pullback for cybersecurity multiples"
+subtitle_zh: "解析 $2.89 万亿全球军费市场、莱茵金属与韩华宇航的十倍股结构，以及 2026 年回调对网络安全高估值的启示"
+date: 2026-11-21
+sector: "Defense / Aerospace"
+cover_type: "Industry Primer"
+deal_size: "$2.89T 글로벌 국방비"
+deal_size_en: "$2.89T Global Spend"
+deal_size_zh: "$2.89万亿 全球军费"
+summary: "2022년 이후 국방 업종에서 10배 이상 오른 회사는 Rheinmetall(1889), 한화에어로스페이스(1977), Saab(1937) 같은 기존 리더였습니다. 시총 상승의 57–86%는 출발 P/S 0.3–0.8배에서의 멀티플 재평가였고, 2026년 가이던스 하향과 종전 기대 속에 고점 대비 27–75%를 반납했습니다. TAM이 커져도 출발 멀티플과 기대치 관리가 수익률을 결정합니다."
+summary_en: "Post-2022 defense ten-baggers were century-old incumbents like Rheinmetall, Hanwha Aerospace, and Saab—not newcomers. Multiple re-rating from 0.3–0.8x P/S accounted for 57–86% of their gains, leading to 27–75% drawdowns in 2026 as guidance slipped despite growing backlogs."
+summary_zh: "2022年以来军工行业的十倍股几乎全部出自莱茵金属、韩华宇航、萨博等老牌龙头，其中57–86%的市值涨幅来自0.3–0.8倍市销率起步的估值重估。2026年业绩指引下调后股价回撤27–75%，印证了起始估值与预期管理的关键作用。"
+---
+{% raw %}<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Defense Industry Primer — IGS Research</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23FFFFFF'/%3E%3Crect x='1' y='1' width='62' height='62' fill='none' stroke='%23141414' stroke-width='2'/%3E%3Crect x='0' y='58' width='64' height='6' fill='%236E0D25'/%3E%3Ctext x='32' y='38' text-anchor='middle' fill='%230A0A0A' font-family='Georgia,serif' font-size='21' font-weight='600' letter-spacing='2'%3EIGS%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;600;700&family=Noto+Serif+KR:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#FFFFFF; --surface:#FFFFFF; --surface-2:#F6F6F6; --ink:#0A0A0A; --muted:#5C5C5C; --faint:#858585;
+  --line:rgba(10,10,10,0.12); --grid:rgba(10,10,10,0.07);
+  --brand:#6E0D25; --brand-dark:#0A0A0A; --brand-soft:rgba(110,13,37,0.08);
+  --s1:#6E0D25; --s1-soft:rgba(110,13,37,0.12); --s2:#181818; --s2-soft:rgba(10,10,10,0.08); --s3:#767676; --s3-soft:rgba(10,10,10,0.06);
+  --good:#6E0D25; --warn:#555555; --crit:#0A0A0A;
+  --bull:#6E0D25; --bull-soft:rgba(110,13,37,0.10); --bear:#1A1A1A; --bear-soft:rgba(10,10,10,0.08);
+  --f-serif:"Cormorant Garamond","Noto Serif KR",Georgia,serif;
+  --f-body:"Inter","Noto Sans KR","Noto Sans SC",system-ui,-apple-system,sans-serif;
+  --f-mono:ui-monospace,"SF Mono",Menlo,monospace;
+  color-scheme:light;
+}
+:root[data-theme="dark"]{
+  --bg:#0E0D0E; --surface:#161516; --surface-2:#1E1C1D; --ink:#F2F0EE; --muted:#B2AEAB; --faint:#86827F;
+  --line:rgba(255,255,255,0.14); --grid:rgba(255,255,255,0.08);
+  --brand:#C84764; --brand-dark:#E06B86; --brand-soft:rgba(152,27,57,0.22);
+  --s1:#C84764; --s1-soft:rgba(152,27,57,0.22); --s2:#E2DEDB; --s2-soft:rgba(255,255,255,0.10); --s3:#8E8A87; --s3-soft:rgba(255,255,255,0.08);
+  --bull:#E06B86; --bull-soft:rgba(152,27,57,0.22); --bear:#B8B4B0; --bear-soft:rgba(255,255,255,0.10);
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:15.5px;line-height:1.65;word-break:keep-all}
+a{color:var(--s1)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 16px 80px}
+header.hero{background:linear-gradient(135deg,var(--brand-dark),var(--brand));color:#fff;padding:40px 0 30px}
+header.hero .wrap{padding-bottom:0}
+.kicker{font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;opacity:.85}
+h1{font-size:clamp(26px,4.4vw,40px);line-height:1.2;margin:8px 0 10px;letter-spacing:-.01em}
+.hero p.lede{max-width:760px;font-size:16.5px;opacity:.95;margin:0 0 22px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.tile{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);border-radius:10px;padding:12px 14px}
+.tile .v{font-size:26px;font-weight:700;font-family:var(--f-mono);line-height:1.15}
+.tile .l{font-size:12.5px;opacity:.9}
+nav.toc{position:sticky;top:0;z-index:5;background:var(--surface);border-bottom:1px solid var(--line)}
+nav.toc .wrap{display:flex;gap:4px;overflow-x:auto;padding:8px 16px;scrollbar-width:none}
+nav.toc a{flex:none;font-size:13px;color:var(--muted);text-decoration:none;padding:5px 10px;border-radius:999px}
+nav.toc a:hover{background:var(--grid);color:var(--ink)}
+section{margin-top:44px}
+h2{font-size:23px;margin:0 0 4px;letter-spacing:-.01em}
+h2 .num{color:var(--brand);font-family:var(--f-mono);font-size:15px;margin-right:8px;vertical-align:2px}
+.sub{color:var(--muted);margin:0 0 18px;max-width:820px}
+h3{font-size:17px;margin:0 0 6px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px}
+.chart-card{padding:14px 14px 8px}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.tag{display:inline-block;font-size:11.5px;font-weight:600;padding:1px 8px;border-radius:999px;background:var(--grid);color:var(--muted);margin:0 4px 4px 0;white-space:nowrap}
+.tag.b{background:var(--bull-soft);color:var(--bull)} .tag.r{background:var(--bear-soft);color:var(--bear)} .tag.k{background:var(--brand-soft);color:var(--brand)}
+.mono{font-family:var(--f-mono);font-variant-numeric:tabular-nums}
+.note{font-size:13px;color:var(--muted)}
+.callout{border-left:4px solid var(--brand);background:var(--surface);padding:14px 16px;border-radius:0 10px 10px 0;margin:14px 0}
+/* TL;DR pills */
+.pill{display:flex;gap:12px;align-items:flex-start}
+.pill .ix{flex:none;width:34px;height:34px;border-radius:50%;background:var(--brand);color:#fff;display:grid;place-items:center;font-weight:700}
+/* bets */
+.meter{height:10px;background:var(--grid);border-radius:999px;overflow:hidden;margin:10px 0 4px}
+.meter > i{display:block;height:100%;background:var(--s1);border-radius:999px}
+.status{font-size:12.5px;font-weight:600;display:inline-flex;align-items:center;gap:6px}
+.dot{width:10px;height:10px;border-radius:50%;display:inline-block}
+/* tables */
+.tbl-wrap{overflow-x:auto;background:var(--surface);border:1px solid var(--line);border-radius:12px}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{padding:10px 12px;text-align:left;vertical-align:top;border-bottom:1px solid var(--grid)}
+th{font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);background:var(--surface-2)}
+td.mono{white-space:nowrap}
+td.n,th.n{text-align:right;font-family:var(--f-mono);font-variant-numeric:tabular-nums;white-space:nowrap}
+tr:last-child td{border-bottom:0}
+.up{color:var(--bull);font-weight:700} .dn{color:var(--bear);font-weight:700}
+.deb td:nth-child(2){background:color-mix(in srgb,var(--bull-soft) 55%,transparent)}
+.deb td:nth-child(3){background:color-mix(in srgb,var(--bear-soft) 55%,transparent)}
+/* charts & diagrams */
+svg text{font-family:var(--f-body)}
+.diagram{width:100%;height:auto;display:block}
+.legend{display:flex;flex-wrap:wrap;gap:14px;font-size:13px;color:var(--muted);margin:0 0 6px}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.sw{width:14px;height:3px;border-radius:2px;display:inline-block}
+.sw.d{width:10px;height:10px;border-radius:50%}
+/* timeline */
+.tl{position:relative;margin-left:8px;padding-left:22px;border-left:2px solid var(--line)}
+.tl .ev{position:relative;margin-bottom:14px}
+.tl .ev::before{content:"";position:absolute;left:-29px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--surface);border:3px solid var(--faint)}
+.tl .ev.pos::before{border-color:var(--bull)} .tl .ev.neg::before{border-color:var(--bear)} .tl .ev.neu::before{border-color:var(--s1)}
+.tl .d{font-family:var(--f-mono);font-size:12.5px;color:var(--muted)}
+/* photos */
+.photos{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+figure.ph{margin:0;background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
+figure.ph.keep{border-top:6px solid var(--s1)}
+figure.ph.sell{border-top:6px solid var(--bear)}
+figure.ph img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block;background:var(--grid)}
+figure.ph.fit img{object-fit:contain;background:#fff}
+figure.ph.wide{grid-column:1/-1}
+figure.ph.wide img{aspect-ratio:auto;max-height:340px}
+figure.ph figcaption{padding:12px 14px 14px;font-size:14px}
+.cap-h{font-weight:700;margin-bottom:4px;font-size:15px}
+.credit{font-size:11.5px;color:var(--faint);margin-top:8px}
+.grp-h{display:flex;align-items:center;gap:10px;margin:26px 0 10px;font-weight:700;font-size:16px}
+.key{display:inline-flex;align-items:center;gap:6px;font-size:13px;color:var(--muted);margin-right:14px}
+.key i{display:inline-block;width:22px;height:6px;border-radius:2px}
+/* glossary */
+details.gl{background:var(--surface);border:1px solid var(--line);border-radius:12px}
+details.gl summary{cursor:pointer;padding:14px 18px;font-weight:700}
+.gl-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:0 22px;padding:0 18px 16px}
+.gl-grid div{padding:8px 0;border-top:1px solid var(--grid);font-size:14px}
+.gl-grid b{font-family:var(--f-mono);color:var(--brand)}
+.src li{margin-bottom:6px;font-size:14px}
+footer{margin-top:50px;font-size:12.5px;color:var(--faint)}
+@media (max-width:600px){ body{font-size:15px} .tile .v{font-size:22px} th,td{padding:8px 9px} }
+h1,h2{font-family:var(--f-serif);font-weight:500}
+.card,.tbl-wrap,details.gl,figure.ph{border-radius:0}
+.tile{border-radius:0;background:rgba(110,13,37,0.32);border:1px solid rgba(255,255,255,0.20)}
+.callout{border-radius:0;border-left:3px solid var(--brand);background:var(--brand-soft)}
+.igs-subbar{background:rgba(10,10,10,0.94);border-bottom:1px solid rgba(152,27,57,0.42);padding:10px 24px;display:flex;align-items:center;gap:12px;flex-wrap:wrap;color:#fff;font:500 11px/1 var(--f-body);letter-spacing:.12em;text-transform:uppercase}
+.igs-subbar a{color:#fff;text-decoration:none;padding:5px 10px;border:1px solid rgba(255,255,255,0.20);background:rgba(255,255,255,0.05)}
+.igs-subbar a.p{border-color:rgba(180,56,85,0.65);background:rgba(110,13,37,0.45)}
+.igs-subbar a:hover{border-color:#fff;background:#981B39}
+header.hero{background:linear-gradient(112deg,#060506 0%,#14060A 48%,#6E0D25 100%);border-bottom:1px solid rgba(152,27,57,0.5)}
+</style>
+</head>
+<body>
+<div class="igs-subbar">
+  <a class="p" href="https://ingyu-song.github.io/igs-partners/">← IGS Partners</a>
+  <a href="/igs-research/#sector">← IGS Research</a>
+  <span style="margin-left:auto;opacity:.72">IGS PARTNERS · RESEARCH DIVISION</span>
+</div>
+<header class="hero">
+  <div class="wrap">
+    <div class="kicker">Industry primer · Defense · 사이버 멀티플 비교용 analog · 21 Nov 2026 기준</div>
+    <h1>국방 10배는 100년 된 기존 강자가 가져갔고, 수익의 대부분은 멀티플 확장이었다</h1>
+    <p class="lede">2022년 이후 국방 업종에서 10배 이상 오른 회사는 신생 기업이 아니었습니다. Rheinmetall(1889년 설립), Hanwha Aerospace(1977년), Saab(1937년)처럼 원래 그 시장의 리더였던 회사들입니다. 이 페이지는 TAM(국방비)이 얼마나 크고 어떻게 자라는지, 그 10배가 매출과 멀티플 중 어디에서 나왔는지, 그리고 2026년에 왜 절반 이상을 반납했는지를 정리합니다. 마지막 두 섹션은 이 결과를 사이버 보안의 높은 멀티플과 비교합니다.</p>
+    <div class="tiles">
+      <div class="tile"><div class="v">$2.89T</div><div class="l">2025 세계 국방비 (SIPRI, 11년 연속 증가)</div></div>
+      <div class="tile"><div class="v">2.5%</div><div class="l">세계 GDP 대비 국방비 (2024년 2.4%)</div></div>
+      <div class="tile"><div class="v">3.5%+1.5%</div><div class="l">NATO 2035 목표 (core + 안보 인프라)</div></div>
+      <div class="tile"><div class="v">25.5×</div><div class="l">Rheinmetall 시총, 2021말 → 2025.10 고점</div></div>
+      <div class="tile"><div class="v">−66%</div><div class="l">Rheinmetall 고점 대비 현재 (21 Nov 2026)</div></div>
+    </div>
+  </div>
+</header>
+
+<nav class="toc" aria-label="Sections"><div class="wrap">
+  <a href="#tldr">TL;DR</a><a href="#how">작동 원리</a><a href="#size">TAM</a><a href="#chain">Value chain</a><a href="#photos">사진</a><a href="#ten">Ten-bagger 해부</a><a href="#mult">멀티플</a><a href="#bloom">Bloom 패턴</a><a href="#cyber">사이버 교훈</a><a href="#debate">Bull vs Bear</a><a href="#watch">Signposts</a><a href="#gloss">약어표</a><a href="#sources">Sources</a>
+  <a href="/igs-research/sector/insurance/">↗ 보험</a><a href="/igs-research/sector/physical-security/">↗ 물리보안</a>
+</div></nav>
+
+<main class="wrap">
+
+<section id="tldr">
+  <h2><span class="num">01</span>TL;DR — 30초 요약</h2>
+  <p class="sub">국방 TAM은 GDP에 비례해서 자랍니다. 한 번 올라간 GDP 대비 비중은 쉽게 내려오지 않습니다. 그래도 주가는 TAM이 아니라 <b>출발 멀티플이 얼마나 낮았는가</b>에 따라 움직였습니다.</p>
+  <div class="grid3">
+    <div class="card pill"><div class="ix">1</div><div><h3>TAM은 사이버의 약 12배</h3>세계 국방비는 2025년 $2,887B로 실질 +2.9% 늘었습니다(SIPRI, 2026.4). 유럽은 +14%로 $864B입니다. NATO 회원국이 core 국방비 3.5%를 달성하면 NATO 국방비는 2035년 $2.4T가 됩니다(Janes, 실질 +63%). 사이버 지출 ~$249B(Gartner, 자체 cyber 리서치 인용)보다 약 12배 큰 pool입니다.</div></div>
+    <div class="card pill"><div class="ix">2</div><div><h3>10배는 기존 리더가 가져갔다</h3>2021년 말 대비 고점 시총은 Hanwha Aerospace 25.7배, Rheinmetall 25.5배, Saab 13.2배, LIG Nex1 11.7배, Hyundai Rotem 10.5배, Leonardo 10.3배였습니다. 모두 수십 년 된 회사입니다. 반면 미국 prime인 Lockheed는 1.6배, General Dynamics는 1.9배에 그쳤습니다.</div></div>
+    <div class="card pill"><div class="ix">3</div><div><h3>수익의 57~86%는 멀티플이었다</h3>Rheinmetall의 P/S는 0.62배(2021)에서 8.08배(2025)로 13배 올랐습니다. 매출(USD)은 약 1.5배 늘었을 뿐입니다. Leonardo는 P/S가 0.25배에서 출발했습니다. 출발 P/S가 0.3~0.8배였기 때문에 10배가 가능했습니다.</div></div>
+  </div>
+  <div class="callout"><b>그런데 2026년에는 왜 빠졌나?</b> Rheinmetall은 2026년 11월 5일 3개월 만에 두 번째로 가이던스를 낮췄습니다. 2026년 매출 전망은 €13.7–14.2B에서 약 €13.2B로, 영업이익률 목표는 ~19%에서 ~18.5%로 내려갔습니다. 주가는 당일 −16%였고, 시총은 고점 $103.6B(2025.10)에서 $34.8B로 −66%입니다. 사업 자체는 여전히 자랍니다. 9M26 매출은 +38%, 영업이익은 +68%, backlog는 €78B입니다. 한국 방산도 같았습니다. Hanwha Aerospace는 3Q26 영업이익이 −46% YoY였고, Hyundai Rotem은 수주 공백 우려로 목표가가 최대 ~40% 깎였습니다. 여기에 이란 전쟁 종전 기대와 미국 중간선거 민주당 압승(국방예산 확대 제동 우려)이 겹쳤습니다(CNBC·FN News, 2026.11). <b>성장은 좋은데 기대만큼은 아닌 순간, 멀티플이 먼저 무너졌습니다.</b></div>
+</section>
+
+<section id="how">
+  <h2><span class="num">02</span>작동 원리 — 국방비는 어떻게 매출이 되나</h2>
+  <p class="sub">고객은 사실상 정부 하나(monopsony)입니다. 그래서 가격 결정권은 보통 약합니다. 예외는 공급이 막혔을 때입니다. 2022~2025년 155mm 포탄과 방공 미사일이 그랬습니다.</p>
+  <div class="grid2">
+    <div class="card">
+      <h3>TAM = GDP × 국방비 비중 × 장비 비중 × 내 점유율 (직접 그린 diagram)</h3>
+      <svg class="diagram" viewBox="0 0 520 290" role="img" aria-label="Defense TAM equals GDP times defense share of GDP times equipment share times market share">
+        <g font-size="12.5" text-anchor="middle">
+          <rect x="10" y="30" width="110" height="74" rx="10" fill="var(--surface-2)" stroke="var(--line)"/>
+          <text x="65" y="58" font-weight="700" fill="var(--ink)">세계 GDP</text><text x="65" y="80" fill="var(--muted)" font-size="11.5">~$115T</text><text x="65" y="96" fill="var(--muted)" font-size="10.5">(2.887÷2.5% 역산)</text>
+          <text x="133" y="72" fill="var(--muted)" font-size="18">×</text>
+          <rect x="146" y="30" width="110" height="74" rx="10" fill="var(--brand-soft)" stroke="var(--brand)"/>
+          <text x="201" y="58" font-weight="700" fill="var(--ink)">국방비/GDP</text><text x="201" y="80" fill="var(--ink)" font-size="11.5">2.5% (2025)</text><text x="201" y="96" fill="var(--muted)" font-size="10.5">NATO 목표 3.5%</text>
+          <text x="269" y="72" fill="var(--muted)" font-size="18">×</text>
+          <rect x="282" y="30" width="110" height="74" rx="10" fill="var(--surface-2)" stroke="var(--line)"/>
+          <text x="337" y="58" font-weight="700" fill="var(--ink)">장비·R&amp;D 비중</text><text x="337" y="80" fill="var(--muted)" font-size="11.5">NATO 기준 ≥20%</text><text x="337" y="96" fill="var(--muted)" font-size="10.5">나머지: 인건비·운영</text>
+          <text x="405" y="72" fill="var(--muted)" font-size="18">×</text>
+          <rect x="418" y="30" width="94" height="74" rx="10" fill="var(--surface-2)" stroke="var(--line)"/>
+          <text x="465" y="58" font-weight="700" fill="var(--ink)">점유율</text><text x="465" y="80" fill="var(--muted)" font-size="11.5">수출·자국</text><text x="465" y="96" fill="var(--muted)" font-size="10.5">우선 구매</text>
+        </g>
+        <g font-size="12" fill="var(--ink)">
+          <text x="14" y="140" font-weight="700">왜 이 식이 중요한가</text>
+          <text x="14" y="164">① 두 번째 항(GDP 대비 비중)이 1.5%→3.5%로 바뀌면 TAM은 2배 이상 됩니다.</text>
+          <text x="14" y="186">② 그 변화는 전쟁·동맹 같은 정치 이벤트로 한 번에 일어납니다(2022, 2025).</text>
+          <text x="14" y="208">③ 장비 비중이 높아질수록 인건비가 아니라 업체 매출로 갑니다.</text>
+          <text x="14" y="230">④ 수출 시장(폴란드·중동)에서는 납기가 점유율을 결정했습니다.</text>
+        </g>
+        <text x="14" y="272" font-size="11" fill="var(--muted)">직접 그린 diagram · 장비 비중은 NATO guideline이며 국가별 실제 비중은 다릅니다.</text>
+      </svg>
+    </div>
+    <div class="card">
+      <h3>돈의 흐름: 정부 → prime → 하위 공급망 (직접 그린 diagram)</h3>
+      <svg class="diagram" viewBox="0 0 520 290" role="img" aria-label="Government pays prime contractors through fixed-price or cost-plus contracts, primes pay subsystem and munitions suppliers; exports pay higher margins">
+        <defs><marker id="ahd" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--muted)"/></marker></defs>
+        <g font-size="12" text-anchor="middle">
+          <rect x="10" y="20" width="150" height="56" rx="10" fill="var(--surface-2)" stroke="var(--line)"/><text x="85" y="44" font-weight="700" fill="var(--ink)">정부 (국방부)</text><text x="85" y="62" fill="var(--muted)" font-size="11">예산 = 수요 상한</text>
+          <rect x="185" y="20" width="150" height="56" rx="10" fill="var(--brand-soft)" stroke="var(--brand)"/><text x="260" y="44" font-weight="700" fill="var(--ink)">Prime / 체계업체</text><text x="260" y="62" fill="var(--muted)" font-size="11">LMT·GD·Rheinmetall·Hanwha</text>
+          <rect x="360" y="20" width="150" height="56" rx="10" fill="var(--surface-2)" stroke="var(--line)"/><text x="435" y="44" font-weight="700" fill="var(--ink)">하위 공급망</text><text x="435" y="62" fill="var(--muted)" font-size="11">센서·미사일·화약·부품</text>
+          <rect x="10" y="150" width="150" height="56" rx="10" fill="var(--surface-2)" stroke="var(--line)"/><text x="85" y="174" font-weight="700" fill="var(--ink)">수출 고객</text><text x="85" y="192" fill="var(--muted)" font-size="11">폴란드·중동·NATO</text>
+          <rect x="185" y="150" width="150" height="56" rx="10" fill="var(--surface-2)" stroke="var(--line)"/><text x="260" y="174" font-weight="700" fill="var(--ink)">Backlog (수주잔고)</text><text x="260" y="192" fill="var(--muted)" font-size="11">Rheinmetall €78B (9M26)</text>
+          <rect x="360" y="150" width="150" height="56" rx="10" fill="var(--surface-2)" stroke="var(--line)"/><text x="435" y="174" font-weight="700" fill="var(--ink)">MRO · 탄약 소모</text><text x="435" y="192" fill="var(--muted)" font-size="11">전쟁 중 반복 매출</text>
+        </g>
+        <g stroke="var(--muted)" stroke-width="1.6" marker-end="url(#ahd)">
+          <line x1="160" y1="48" x2="183" y2="48"/><line x1="335" y1="48" x2="358" y2="48"/><line x1="160" y1="178" x2="183" y2="178"/><line x1="260" y1="78" x2="260" y2="148"/><line x1="435" y1="78" x2="435" y2="148"/>
+        </g>
+        <g font-size="10.5" fill="var(--muted)">
+          <text x="268" y="112">계약 → 수년간 인식</text><text x="20" y="232">수출은 마진이 높고 납기가 경쟁력</text><text x="20" y="250">자국 계약: fixed-price 또는 cost-plus → 마진 상한</text>
+        </g>
+        <text x="20" y="276" font-size="11" fill="var(--muted)">직접 그린 diagram · 미국 prime의 EBIT margin은 대체로 10% 안팎(업계 통념, 회사별 상이).</text>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<section id="size">
+  <h2><span class="num">03</span>TAM — 얼마나 크고, 얼마나 빨리 크나</h2>
+  <p class="sub">SIPRI(Stockholm International Peace Research Institute) 기준 세계 국방비는 2015년부터 11년 연속 늘었습니다. 2022년 이후 성장 속도가 빨라졌습니다. 다음 단계는 NATO의 2035 목표입니다.</p>
+  <div class="grid2">
+    <div class="card chart-card">
+      <h3>세계 국방비 ($B, 명목, SIPRI)</h3>
+      <svg id="tam" class="diagram" viewBox="0 0 520 260" role="img" aria-label="World military expenditure 2019 to 2025 rising from 1917 to 2887 billion dollars"></svg>
+      <p class="note">Source: SIPRI 연례 press release (각 연도 4월). 2019 $1,917B → 2025 $2,887B, 6년 CAGR 약 7.1%(명목).</p>
+    </div>
+    <div class="card chart-card">
+      <h3>NATO 국방비: 2025 실제 vs 2035 목표 달성 시 ($B)</h3>
+      <div class="legend"><span><i class="sw d" style="background:var(--s1)"></i>실제</span><span><i class="sw d" style="border:2px dashed var(--s1)"></i>시나리오</span></div>
+      <svg id="nato" class="diagram" viewBox="0 0 520 240" role="img" aria-label="NATO spending 1581 billion in 2025, 2400 billion in 2035 if 3.5 percent core target met"></svg>
+      <p class="note">Source: SIPRI(2025 NATO 합계 $1,581B, 세계의 55%), Janes(3.5% 달성 시 2035년 $2.4T, 실질 +63%). Janes는 국가별로 보면 평균 3.0% 도달을 더 현실적으로 봅니다.</p>
+    </div>
+  </div>
+  <div class="tbl-wrap" style="margin-top:14px"><table>
+    <thead><tr><th>변수</th><th>TAM을 키우는 쪽</th><th>TAM을 줄이는 쪽</th></tr></thead>
+    <tbody>
+      <tr><td>유럽</td><td>2025 +14% ($864B). 독일은 부채 브레이크 예외로 국방비 확대</td><td>목표는 '약속'이고 구속력이 없습니다. 스페인은 사실상 opt-out했습니다(Janes)</td></tr>
+      <tr><td>미국</td><td>의회가 2026년 $1T 이상 승인(SIPRI)</td><td>2025년 $954B로 −7.5%. 2026 중간선거 후 민주당 의회가 확대에 제동을 걸 수 있다는 우려가 있습니다</td></tr>
+      <tr><td>아시아</td><td>Asia·Oceania +8.1% ($681B). 중국은 $336B 추정</td><td>한국 업체는 원화 강세와 수주 지연으로 2026년 실적이 꺾였습니다</td></tr>
+      <tr><td>전쟁·평화</td><td>Ukraine·Middle East 소모전 → 탄약·방공 재고 보충</td><td>휴전·종전 뉴스마다 업종이 하락했습니다(2025.8, 2026.4, 2026.11)</td></tr>
+    </tbody>
+  </table></div>
+  <div class="callout"><b>사이버와 크기 비교:</b> 국방 $2.89T는 사이버 지출 ~$249B의 약 12배입니다. 국방 업체가 가져가는 부분(장비·R&amp;D 20~30%로 가정)만 봐도 $0.6–0.9T로 사이버의 3배 안팎입니다(추정). 그런데 국방 업종의 대표 P/S는 1.5~4배이고, 사이버 리더는 17~36배입니다. 차이를 만드는 것은 TAM 크기가 아니라 <b>마진 구조와 반복 매출의 질</b>입니다.</div>
+</section>
+
+<section id="chain">
+  <h2><span class="num">04</span>Value chain — 누가 이익을 가져가나</h2>
+  <p class="sub">2022~2025년에는 공급이 가장 막혀 있던 층(탄약·방공)이 가장 크게 올랐습니다. 아래 'power'는 공개 정보에 근거한 추론입니다.</p>
+  <div class="tbl-wrap"><table>
+    <thead><tr><th>층</th><th>어떻게 버나</th><th>누가</th><th>Power (추론)</th></tr></thead>
+    <tbody>
+      <tr><td><b>Prime · 플랫폼</b></td><td>전투기·전차·함정 체계를 장기 계약으로 납품. 미국은 fixed-price 비중 확대로 마진 압박</td><td>Lockheed, General Dynamics, Northrop, BAE, Hanwha Aerospace(K9), Hyundai Rotem(K2)</td><td><span class="tag">중간</span> 고객이 하나</td></tr>
+      <tr><td><b>탄약 · 화약</b></td><td>소모품. 전쟁 중에는 반복 매출이고 생산능력이 곧 점유율</td><td>Rheinmetall, Nammo(비상장), GD-OTS</td><td><span class="tag b">강함</span> 2022–25 capacity 부족</td></tr>
+      <tr><td><b>방공 · 미사일 · 센서</b></td><td>고단가 시스템과 요격탄 반복 구매</td><td>RTX, Kongsberg(NASAMS), Saab, LIG Nex1, Hensoldt</td><td><span class="tag b">강함</span> 드론·미사일 위협</td></tr>
+      <tr><td><b>Software · 데이터</b></td><td>표적·지휘통제 software 구독, AI</td><td>Palantir, Anduril(비상장)</td><td><span class="tag k">새로 커짐</span> 멀티플 최고</td></tr>
+      <tr><td><b>MRO · 후속지원</b></td><td>배치된 체계의 정비·부품. 30~40년 지속</td><td>Prime 전부, HEICO·TransDigm(부품)</td><td><span class="tag">안정</span></td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section id="photos">
+  <h2><span class="num">05</span>사진으로 보는 국방 10배의 주인공</h2>
+  <p class="sub">10배가 나온 회사들이 판 물건입니다. 모두 2022년 이전에 이미 있던 제품입니다. 위쪽 테두리 색은 해당 회사의 2021말→고점 시총 배수를 뜻합니다.</p>
+  <div><span class="key"><i style="background:var(--s1)"></i>10배 이상</span><span class="key"><i style="background:var(--faint)"></i>10배 미만</span></div>
+  <div class="photos">
+    <figure class="ph keep">
+      <img loading="lazy" referrerpolicy="no-referrer" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/A_Polish_K9_howitzer_fires_an_artillery_round_during_a_live_fire_demonstration.jpg/1280px-A_Polish_K9_howitzer_fires_an_artillery_round_during_a_live_fire_demonstration.jpg" alt="Polish Army K9 self-propelled howitzer firing on a range">
+      <figcaption><div class="cap-h">K9 자주포 · 폴란드 육군 · Hanwha Aerospace</div>K9은 1999년부터 한국군이 운용한 검증된 제품입니다. 2022년 폴란드가 K9·K2·FA-50·천무를 묶어 대규모 framework 계약을 맺으면서 '빨리 납품할 수 있는 서방 포'로 수출이 터졌습니다. Hanwha Aerospace 시총은 2021말 $2.0B에서 2026.4 고점 $52.2B(25.7배)까지 갔습니다. 2025년 유상증자가 있었기 때문에 주당 수익률은 시총 배수보다 낮습니다.<div class="credit">Photo: Staff Sgt. Matthew Foster (U.S. Army), Wikimedia Commons, Public domain</div></figcaption>
+    </figure>
+    <figure class="ph keep">
+      <img loading="lazy" referrerpolicy="no-referrer" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/155_mm_howitzer_shell_H%C3%A4meenlinna.JPG/1280px-155_mm_howitzer_shell_H%C3%A4meenlinna.JPG" alt="A 155 mm howitzer shell on display in a museum">
+      <figcaption><div class="cap-h">155mm 포탄 · Rheinmetall의 핵심 병목</div>참고 사진입니다(핀란드 박물관 전시품, Rheinmetall 제품 아님). 2022년 이후 우크라이나 소모전으로 서방의 155mm 재고가 바닥났고, 생산능력을 가진 회사가 가격과 물량을 모두 가져갔습니다. Rheinmetall P/S는 0.62배(2021)에서 8.08배(2025)로 올랐고, 시총은 2025.10 고점 $103.6B였습니다.<div class="credit">Photo: MKFI, Wikimedia Commons, Public domain</div></figcaption>
+    </figure>
+    <figure class="ph keep">
+      <img loading="lazy" referrerpolicy="no-referrer" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/2_x_Saab_JAS-39_Gripen_and_2_x_Aero_L-159_of_the_Czech_Air_Force%2C_based_at_AFB_%C4%8C%C3%A1slav%2C_inflight.jpg/1280px-2_x_Saab_JAS-39_Gripen_and_2_x_Aero_L-159_of_the_Czech_Air_Force%2C_based_at_AFB_%C4%8C%C3%A1slav%2C_inflight.jpg" alt="Czech Air Force Saab Gripen fighters flying in formation">
+      <figcaption><div class="cap-h">JAS-39 Gripen · 체코 공군 · Saab</div>Saab은 1937년에 세워졌고, Gripen은 1990년대부터 운용된 전투기입니다. 스웨덴의 NATO 가입(2024)과 북유럽 재무장이 겹치며 Saab 시총은 2021말 $3.3B에서 2026.1 고점 $42.8B(13.2배)가 됐습니다. 현재는 고점 대비 −27%로, 독일·한국 이름보다 덜 빠졌습니다.<div class="credit">Photo: Milan Nykodym, Wikimedia Commons, CC BY-SA 2.0</div></figcaption>
+    </figure>
+    <figure class="ph" style="border-top:6px solid var(--faint)">
+      <img loading="lazy" referrerpolicy="no-referrer" src="https://upload.wikimedia.org/wikipedia/commons/a/a1/MRAD_NASAMS_launcher_of_the_Dutch_Army.jpg" alt="NASAMS air defense launcher of the Dutch Army">
+      <figcaption><div class="cap-h">NASAMS 방공 발사대 · 네덜란드 육군 · Kongsberg/RTX</div>Kongsberg(1814년 설립)는 RTX와 함께 NASAMS를 만듭니다. 드론·미사일 위협으로 방공 수요가 늘며 Kongsberg 시총은 2021말 대비 고점 6.5배가 됐습니다. 2025년 해양 사업 분할 때문에 P/S 비교는 왜곡돼 있습니다.<div class="credit">Photo: Defensie (Netherlands MoD), Wikimedia Commons, CC BY-SA 4.0</div></figcaption>
+    </figure>
+    <figure class="ph" style="border-top:6px solid var(--faint)">
+      <img loading="lazy" referrerpolicy="no-referrer" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Leopard_2A7.jpg/1280px-Leopard_2A7.jpg" alt="Leopard 2A7 main battle tank at a defense exhibition">
+      <figcaption><div class="cap-h">Leopard 2A7 · 전차 · KNDS (Rheinmetall 주포·부품)</div>전차는 체계업체(KNDS, 비상장)와 주포·탄약 공급사(Rheinmetall)로 나뉩니다. 같은 전차 수요라도 상장된 공급사의 주가가 더 크게 움직였습니다. 독일 Boxer·전차 납품 지연이 2026년 Rheinmetall 가이던스 하향의 원인 중 하나였습니다.<div class="credit">Photo: Reise Reise, Wikimedia Commons, CC BY-SA 4.0</div></figcaption>
+    </figure>
+  </div>
+  <p class="note">사진은 원 출처(Wikimedia Commons)에서 직접 불러옵니다. 인터넷 연결이 있어야 보입니다.</p>
+</section>
+
+<section id="ten">
+  <h2><span class="num">06</span>Ten-bagger 해부 — 누가, 왜, 무엇으로 10배가 됐나</h2>
+  <p class="sub">기준은 우크라이나 침공 직전인 2021년 말 시총(USD, companiesmarketcap)입니다. '고점'은 주간 데이터 기준 최고 시총입니다. 시총은 유상증자·자사주 매입을 반영하므로 주당 수익률과 다를 수 있습니다.</p>
+  <div class="card chart-card">
+    <div class="legend"><span><i class="sw" style="background:var(--s1)"></i>Rheinmetall</span><span><i class="sw" style="background:var(--s2)"></i>Hanwha Aerospace</span><span><i class="sw" style="background:var(--s3)"></i>Lockheed Martin</span></div>
+    <svg id="path" class="diagram" viewBox="0 0 900 330" role="img" aria-label="Market cap indexed to end-2021: Rheinmetall peaked at 25.5x in Oct 2025 and is 8.6x now; Hanwha peaked at 24x in Apr 2026 and is 11.4x; Lockheed stayed between 1.0 and 1.5x"></svg>
+    <p class="note">2021년 12월 말 = 1.0. 분기 샘플(주간 데이터에서 추출)이라 실제 고점과 약간 다를 수 있습니다. Source: companiesmarketcap.com, 21 Nov 2026.</p>
+  </div>
+  <div class="card chart-card" style="margin-top:14px">
+    <h3>2021말 대비 고점 시총 배수 (괄호 = 현재 배수)</h3>
+    <svg id="peak" class="diagram" viewBox="0 0 760 380" role="img" aria-label="Peak market cap multiple versus end 2021 for defense companies"></svg>
+    <p class="note">* Palantir는 2022년 말 기준(상장 후 첫 저점 해). 나머지는 2021년 말 기준. Source: companiesmarketcap.com 주간 시총, 21 Nov 2026.</p>
+  </div>
+  <div class="tbl-wrap" style="margin-top:14px"><table>
+    <thead><tr><th>회사 (설립)</th><th>2022년 이전 위치</th><th>방아쇠</th><th class="n">시총 배수<br>2021→2025말</th><th class="n">P/S 배수</th><th class="n">매출 배수 (implied)</th><th class="n">멀티플 비중</th><th class="n">고점 대비 현재</th></tr></thead>
+    <tbody>
+      <tr><td><b>Rheinmetall</b> (1889)</td><td>독일 탄약·포·차량 1위. 2021 P/S 0.62</td><td>155mm·방공 capacity, 독일 재무장</td><td class="n">19.9×</td><td class="n">13.0×</td><td class="n">1.5×</td><td class="n">86%</td><td class="n dn">−66%</td></tr>
+      <tr><td><b>Hanwha Aerospace</b> (1977)</td><td>한국 자주포·엔진. 2021 P/S 0.38</td><td>폴란드 수출, 빠른 납기</td><td class="n">15.3×</td><td class="n">4.7×</td><td class="n">3.3×</td><td class="n">57%</td><td class="n dn">−56%</td></tr>
+      <tr><td><b>Saab</b> (1937)</td><td>스웨덴 항공·방공. 2021 P/S 0.73</td><td>스웨덴 NATO 가입, 북유럽 재무장</td><td class="n">9.5×</td><td class="n">5.2×</td><td class="n">1.8×</td><td class="n">73%</td><td class="n dn">−27%</td></tr>
+      <tr><td><b>Leonardo</b> (1948)</td><td>이탈리아 항공·전자. 2021 P/S 0.25</td><td>유럽 재무장, 저평가 해소</td><td class="n">8.2×</td><td class="n">6.0×</td><td class="n">1.4×</td><td class="n">85%</td><td class="n dn">−28%</td></tr>
+      <tr><td><b>Hyundai Rotem</b> (1999)</td><td>K2 전차·철도. 2021 P/S 0.77</td><td>폴란드 K2 수출</td><td class="n">7.2×</td><td class="n">4.6×</td><td class="n">1.6×</td><td class="n">78%</td><td class="n dn">−75%</td></tr>
+      <tr><td><b>BAE Systems</b> (1999)</td><td>영국 prime. 2021 P/S 1.06</td><td>유럽 재무장</td><td class="n">2.4×</td><td class="n">1.7×</td><td class="n">1.4×</td><td class="n">60%</td><td class="n dn">−23%</td></tr>
+      <tr><td><b>Lockheed Martin</b> (1995)</td><td>미국 최대 prime. 2021 P/S 1.44</td><td>— (미국 예산은 이미 높았음)</td><td class="n">1.2×</td><td class="n">1.1×</td><td class="n">1.1×</td><td class="n">—</td><td class="n dn">−16%</td></tr>
+      <tr><td><b>Palantir</b> (2003)</td><td>정부 data software. 2022 P/S 7.0</td><td>AI, 국방 software 예산</td><td class="n">33.7×*</td><td class="n">12.8×</td><td class="n">2.6×</td><td class="n">72%</td><td class="n dn">−31%</td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">계산: 매출 배수(implied) = 시총 배수 ÷ P/S 배수. 멀티플 비중 = ln(P/S 배수) ÷ ln(시총 배수). 모두 USD·연말 기준이고 P/S는 companiesmarketcap의 TTM 매출을 씁니다. 환율 효과가 섞여 있으니 방향만 보십시오. * Palantir는 2022→2025.</p>
+  <div class="callout"><b>패턴:</b> ① 10배 회사는 모두 2022년 이전부터 그 제품의 리더였습니다. ② 미국 prime은 출발 P/S가 이미 1.4배여서 크게 못 올랐습니다. 10배는 <b>출발 P/S 0.25~0.8배</b>였던 유럽·한국 회사에서 나왔습니다. ③ 매출은 1.4~3.3배만 늘었습니다. 나머지는 "국방이 다시 성장 산업이 됐다"는 멀티플 재평가였습니다. ④ 그래서 성장이 기대에 못 미치자 고점 대비 −56~−75%를 반납했습니다.</div>
+</section>
+
+<section id="mult">
+  <h2><span class="num">07</span>멀티플 — 지금 무엇이 가격에 들어가 있나</h2>
+  <p class="sub">국방 업종의 '정상' P/S는 과거 0.3~1.8배였습니다. 2025년에 유럽 이름들이 4~8배로 올라갔고, 2026년에 절반쯤 되돌아왔습니다.</p>
+  <div class="grid2">
+    <div class="card chart-card">
+      <h3>P/S 추이 (연말, 2026 = 현재)</h3>
+      <div class="legend"><span><i class="sw" style="background:var(--s1)"></i>Rheinmetall</span><span><i class="sw" style="background:var(--s2)"></i>Hanwha Aerospace</span><span><i class="sw" style="background:var(--s3)"></i>Lockheed Martin</span></div>
+      <svg id="pshist" class="diagram" viewBox="0 0 520 290" role="img" aria-label="Price to sales history 2015 to 2026: Rheinmetall from 0.5 to 8.1 then 4.1; Hanwha from 0.3 to 1.8; Lockheed flat around 1.5"></svg>
+      <p class="note">Source: companiesmarketcap.com P/S ratio (TTM 매출 기준), 21 Nov 2026.</p>
+    </div>
+    <div class="card chart-card">
+      <h3>현재 P/S — 국방 vs 사이버 리더</h3>
+      <svg id="psnow" class="diagram" viewBox="0 0 520 400" role="img" aria-label="Current price to sales: CrowdStrike 36, Palo Alto 23.6, Fortinet 16.8, then defense names from 7 down to 1.3"></svg>
+      <p class="note">Source: companiesmarketcap.com, 21 Nov 2026. Palantir(62.2배)는 축 밖이라 뺐습니다.</p>
+    </div>
+  </div>
+  <div class="tbl-wrap" style="margin-top:14px"><table>
+    <thead><tr><th>회사</th><th class="n">시총 ($B)</th><th class="n">P/S 현재</th><th class="n">P/S 2021말</th><th class="n">P/E 2025말 (trailing)</th><th>한 줄</th></tr></thead>
+    <tbody>
+      <tr><td>RTX</td><td class="n">256.6</td><td class="n">2.59</td><td class="n">2.00</td><td class="n">36.5</td><td>민항 엔진 aftermarket 비중이 높아 순수 국방보다 비쌈</td></tr>
+      <tr><td>Lockheed Martin</td><td class="n">130.6</td><td class="n">1.47</td><td class="n">1.44</td><td class="n">22.4</td><td>F-35 중심. 2022년 이후에도 멀티플 변화 거의 없음</td></tr>
+      <tr><td>General Dynamics</td><td class="n">92.3</td><td class="n">1.58</td><td class="n">1.50</td><td class="n">21.5</td><td>잠수함·Gulfstream</td></tr>
+      <tr><td>BAE Systems</td><td class="n">69.4</td><td class="n">n/a</td><td class="n">1.06</td><td class="n">24.7</td><td>유럽 prime 중 가장 '미국 prime 같은' 멀티플</td></tr>
+      <tr><td>Rheinmetall</td><td class="n">34.8</td><td class="n">4.14</td><td class="n">0.62</td><td class="n">101 ※</td><td>P/S가 고점 8.08의 절반. 그래도 2021의 6.7배</td></tr>
+      <tr><td>Saab</td><td class="n">31.2</td><td class="n">3.38</td><td class="n">0.73</td><td class="n">n/a</td><td>가장 덜 빠진 10배 종목</td></tr>
+      <tr><td>Leonardo</td><td class="n">30.3</td><td class="n">1.26</td><td class="n">0.25</td><td class="n">n/a</td><td>P/S는 여전히 낮은 편</td></tr>
+      <tr><td>Kongsberg</td><td class="n">29.4</td><td class="n">7.04</td><td class="n">1.83</td><td class="n">n/a</td><td>해양 분할로 매출 기준이 바뀜(왜곡)</td></tr>
+      <tr><td>Hanwha Aerospace</td><td class="n">23.2</td><td class="n">1.67</td><td class="n">0.38</td><td class="n">33.0</td><td>3Q26 영업이익 −46% YoY</td></tr>
+      <tr><td>Hyundai Rotem</td><td class="n">5.0</td><td class="n">2.81</td><td class="n">0.77</td><td class="n">26.6</td><td>고점 대비 −75%, 수주 공백 우려</td></tr>
+      <tr><td>Palantir</td><td class="n">345.7</td><td class="n">62.2</td><td class="n">23.7</td><td class="n">258</td><td>국방 software. 사이버보다도 비쌈</td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">※ companiesmarketcap의 연말 trailing P/E(reported EPS)입니다. 일회성 항목에 따라 왜곡될 수 있으니 forward P/E는 별도로 확인해야 합니다. 참고로 Webull 요약(2026.10)은 Rheinmetall trailing P/E 약 42배, 유럽 A&amp;D 평균 31배로 적었습니다.</p>
+</section>
+
+<section id="bloom">
+  <h2><span class="num">08</span>Bloom 패턴 — 10배가 나오는 조건과 국방의 대응</h2>
+  <p class="sub">Bloom Energy는 2001년 설립, 2018년 상장한 연료전지 회사입니다. AI 데이터센터가 전력망 연결을 기다릴 수 없게 되자 "몇 달 안에 깔 수 있는 전력"이 됐습니다. 같은 구조가 국방에서도 보였습니다.</p>
+  <div class="grid2">
+    <div class="card chart-card">
+      <h3>Bloom Energy 시총 (2023말 = 1.0)</h3>
+      <svg id="bloomline" class="diagram" viewBox="0 0 520 260" role="img" aria-label="Bloom Energy market cap indexed to end 2023 rising to about 28x in June 2026 and 12.7x now"></svg>
+      <p class="note">주간 고점은 2026-06-20 $93.6B(2023말 $3.3B의 28.2배)입니다. 현재 $42.1B(−55%). 2025.10 Fortune은 "12개월간 시총 $2.5B → $28B"로 보도했습니다(Oracle 협력 2025.7, Brookfield $5B 2025.10). P/S 2.49(2023) → 22.2(현재). Source: companiesmarketcap.com, Fortune.</p>
+    </div>
+    <div class="tbl-wrap"><table>
+      <thead><tr><th>조건</th><th>Bloom</th><th>국방 (Rheinmetall·Hanwha)</th></tr></thead>
+      <tbody>
+        <tr><td>① 오래된 리더, 검증된 제품</td><td>2001 설립, 2010년대 초부터 상업 설치</td><td>1889·1977 설립. K9·155mm는 수십 년 된 제품</td></tr>
+        <tr><td>② 외부 충격으로 수요가 비선형</td><td>AI DC 전력 부족</td><td>2022 침공, 2025 NATO 5%</td></tr>
+        <tr><td>③ 병목 속에서 '지금 납품 가능'</td><td>time-to-power: 몇 달</td><td>포탄 capacity, 폴란드 납기</td></tr>
+        <tr><td>④ 낮은 출발 멀티플</td><td>P/S 2.5</td><td>P/S 0.4–0.6</td></tr>
+        <tr><td>⑤ 결과</td><td>28배 → −55%</td><td>25배 → −56~−66%</td></tr>
+      </tbody>
+    </table></div>
+  </div>
+  <div class="callout"><b>읽는 법:</b> 다섯 조건 중 ①~④가 동시에 맞으면 10배가 나왔습니다. ⑤는 거의 예외 없이 따라왔습니다. 고점에서 P/S는 출발점의 5~13배가 되어 있었고, 성장률이 "좋지만 기대 이하"로 바뀌는 순간 멀티플이 반으로 줄었습니다.</div>
+  <figure class="ph" style="margin-top:14px;max-width:440px">
+    <img loading="lazy" referrerpolicy="no-referrer" src="https://upload.wikimedia.org/wikipedia/commons/c/cd/Bloom_Energy_Servers.jpg" alt="Row of Bloom Energy Server fuel cell units">
+    <figcaption><div class="cap-h">Bloom Energy Server</div>고체산화물 연료전지(SOFC) 발전기입니다. 이 제품은 2010년대 초부터 팔렸습니다. 바뀐 것은 제품이 아니라 '전력망을 기다릴 수 없는' 고객이 생겼다는 점입니다.<div class="credit">Photo: Bloom Energy, Wikimedia Commons, CC BY 2.0</div></figcaption>
+  </figure>
+</section>
+
+<section id="cyber">
+  <h2><span class="num">09</span>사이버에 주는 교훈 — 3개 산업 나란히</h2>
+  <p class="sub">세 primer(국방·보험·물리보안)에 같은 표를 넣었습니다. 핵심 질문은 "사이버의 P/S 17~36배를 정당화하려면 어떤 analog가 맞나"입니다.</p>
+  <div class="tbl-wrap"><table>
+    <thead><tr><th>산업</th><th>TAM (2025)</th><th>10배 리더 (설립)</th><th class="n">출발 P/S</th><th class="n">고점 P/S</th><th>10배의 원천</th><th>고점 후</th></tr></thead>
+    <tbody>
+      <tr><td><b>국방</b></td><td>$2.89T</td><td>Rheinmetall (1889), Hanwha Aero (1977), Saab (1937)</td><td class="n">0.4–0.7</td><td class="n">1.8–8.1</td><td>멀티플 57–86%</td><td class="dn">−27 ~ −75%</td></tr>
+      <tr><td><b>보험</b></td><td>비생명 $4.8T</td><td>Progressive (1937), AJG (1927), Kinsale (2009)</td><td class="n">0.8–5.0</td><td class="n">1.9–9.9</td><td>이익 성장 (멀티플 12–43%)</td><td class="dn">−20 ~ −27%</td></tr>
+      <tr><td><b>물리보안</b></td><td>제품 ~$121B + 서비스 ~$259B</td><td>Axon (1993), Motorola Sol. (1928), Hikvision (2001)</td><td class="n">2.1–8.3</td><td class="n">7.2–22.4</td><td>Axon 매출 7.8× + 멀티플 4.7×</td><td class="dn">−49 ~ −64%</td></tr>
+      <tr><td>참고: Bloom</td><td>AI DC 전력</td><td>Bloom (2001)</td><td class="n">2.5</td><td class="n">22.2</td><td>멀티플 82%</td><td class="dn">−55%</td></tr>
+      <tr><td><b>사이버</b></td><td>~$249B</td><td>PANW (2005), CRWD (2011), FTNT (2000)</td><td class="n">13.3 / 25.0</td><td class="n">현재 23.6 / 36.0</td><td>매출 (멀티플 4–7%)</td><td>−17 ~ −36% (2026.10 고점 대비)</td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">사이버 행: PANW 2012→2025 시총 35.9배 중 P/S 배수 1.2배, 매출 배수 30.6배. CRWD 2019→2025 시총 11.5배 중 P/S 1.2배, 매출 9.6배. FTNT 2011→2025 시총 17.6배 중 P/S 1.1배. Source: companiesmarketcap.com, 21 Nov 2026. 사이버 TAM은 자체 cyber 리서치(Gartner 인용)입니다.</p>
+  <div class="grid2" style="margin-top:14px">
+    <div class="card">
+      <h3>국방에서 사이버로 옮길 수 있는 것</h3>
+      <ul class="note">
+        <li><b>위협이 지출을 결정한다.</b> 국방비는 GDP 대비 비중이 정치 이벤트로 한 번에 바뀌었습니다. 사이버에서는 AI agent 공격이 그런 이벤트가 될 수 있습니다(자체 리서치: AI-enabled 공격 +89% YoY, CrowdStrike 2026 Threat Report).</li>
+        <li><b>TAM 자체는 줄지 않았다.</b> 국방비는 주가가 −66%일 때도 늘고 있었습니다. TAM이 맞아도 주가는 틀릴 수 있습니다.</li>
+        <li><b>리더가 가져간다.</b> 10배는 모두 기존 리더였습니다. 사이버에서 platform 리더(PANW·CRWD)가 유리하다는 'Platformization' thesis와 같은 방향입니다.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>옮길 수 없는 것</h3>
+      <ul class="note">
+        <li><b>출발 멀티플이 정반대다.</b> 국방 10배의 57~86%는 P/S가 0.3배→4~8배로 오른 재평가였습니다. 사이버는 이미 17~36배라 재평가 여지가 없습니다. 사이버의 다음 10배는 <b>매출로만</b> 만들어야 합니다.</li>
+        <li><b>물리적 병목이 없다.</b> 국방은 포탄 생산능력이 가격 결정력이었습니다. 사이버는 lock-in과 데이터(telemetry)가 그 역할을 해야 합니다.</li>
+        <li><b>되돌림의 크기.</b> 국방은 매출 +38%를 내면서도 −66%였습니다. 출발 멀티플이 훨씬 높은 사이버는 성장 둔화에 더 민감할 수 있습니다(추론).</li>
+      </ul>
+    </div>
+  </div>
+  <div class="tbl-wrap" style="margin-top:14px"><table>
+    <thead><tr><th>CRWD (P/S 36배)가 시총 10배가 되려면</th><th class="n">10년 뒤 P/S</th><th class="n">필요 매출 배수</th><th class="n">연 25% 성장 시 걸리는 기간</th></tr></thead>
+    <tbody>
+      <tr><td>멀티플 유지 (지금처럼 비쌈)</td><td class="n">36×</td><td class="n">10×</td><td class="n">10.3년</td></tr>
+      <tr><td>Axon 고점 수준으로 하락</td><td class="n">20×</td><td class="n">18×</td><td class="n">13.0년</td></tr>
+      <tr><td>FTNT 현재 수준으로 하락</td><td class="n">12×</td><td class="n">30×</td><td class="n">15.2년</td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">계산: 필요 매출 배수 = 10 × 36 ÷ 미래 P/S. 기간 = ln(배수) ÷ ln(1.25). 희석(SBC)은 무시했습니다. 희석을 넣으면 기간이 더 깁니다. 투자 조언이 아니라 산수입니다.</p>
+</section>
+
+<section id="debate">
+  <h2><span class="num">10</span>Bull vs Bear — 국방 업종, 지금</h2>
+  <div class="tbl-wrap deb"><table>
+    <thead><tr><th>Debate</th><th>Bull</th><th>Bear</th><th>What to watch</th></tr></thead>
+    <tbody>
+      <tr><td>예산</td><td>NATO 3.5% core 달성 시 NATO 국방비 2035년 $2.4T (Janes, 실질 +63%). 세계 국방비 11년 연속 증가</td><td>목표는 비구속적이고 Janes는 평균 3.0% 도달을 예상. 미국 2025 −7.5%, 중간선거 후 확대 제동 우려</td><td>각국 2027 예산안, NATO 연례 지출 보고서</td></tr>
+      <tr><td>실행</td><td>Rheinmetall backlog €78B, 9M26 매출 +38%</td><td>3개월 만에 두 번 가이던스 하향. Boxer·탄약 납품 지연</td><td>4Q26 수주·매출 인식 속도</td></tr>
+      <tr><td>평화</td><td>재고 보충과 재무장은 휴전과 무관한 구조적 수요라는 주장</td><td>휴전·종전 뉴스마다 −5~−8% 하락이 반복됨</td><td>우크라이나·중동 협상</td></tr>
+      <tr><td>밸류에이션</td><td>Rheinmetall P/S 4.1배로 고점 8.1배의 절반</td><td>그래도 2021년의 6.7배. 국방의 장기 평균(1~2배)보다 높음</td><td>forward P/E vs 성장률 재설정</td></tr>
+      <tr><td>한국</td><td>수출 pipeline(폴란드 2차, 중동)</td><td>Hanwha 3Q26 영업이익 −46%, 원화 강세, Rotem 수주 공백</td><td>대형 수출 계약 체결 여부</td></tr>
+    </tbody>
+  </table></div>
+  <div class="callout"><b>결정 변수:</b> TAM은 거의 확실히 커집니다. 문제는 <b>그 성장이 2021년의 3~7배로 올라간 멀티플을 정당화할 만큼 빠르냐</b>입니다. 사이버의 질문과 똑같습니다.</div>
+</section>
+
+<section id="watch">
+  <h2><span class="num">11</span>Signposts</h2>
+  <div class="tbl-wrap"><table>
+    <thead><tr><th>시점</th><th>이벤트</th><th>왜 중요한가</th></tr></thead>
+    <tbody>
+      <tr><td class="mono">2026.12~</td><td>각국 2027 국방예산 확정 (독일·폴란드·한국)</td><td>3.5% 경로가 실제 예산으로 바뀌는지</td></tr>
+      <tr><td class="mono">2027 상반기</td><td>Rheinmetall·Hanwha·Saab FY26 실적과 2027 가이던스 (날짜는 회사 공지 확인)</td><td>가이던스 하향이 멈추는지</td></tr>
+      <tr><td class="mono">2027 상반기</td><td>미국 FY2028 예산 요청</td><td>민주당 의회에서 국방 확대가 유지되는지</td></tr>
+      <tr><td class="mono">수시</td><td>우크라이나·중동 휴전 협상</td><td>업종 단기 변동의 최대 원인</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section id="gloss">
+  <h2><span class="num">12</span>약어표 · Who's who</h2>
+  <details class="gl" open><summary>펼치기/접기</summary><div class="gl-grid">
+    <div><b>TAM</b> Total Addressable Market. 이론상 최대 시장 규모.</div>
+    <div><b>SIPRI</b> Stockholm International Peace Research Institute. 세계 국방비 통계의 표준 출처.</div>
+    <div><b>NATO</b> North Atlantic Treaty Organization. 2025년 Hague 정상회의에서 2035년 GDP 5%(core 3.5% + 안보 인프라 1.5%) 목표에 합의.</div>
+    <div><b>P/S</b> Price-to-Sales. 시가총액 ÷ 최근 12개월 매출.</div>
+    <div><b>P/E</b> Price-to-Earnings. 시가총액 ÷ 순이익. trailing = 지난 12개월 기준.</div>
+    <div><b>TTM</b> Trailing Twelve Months. 최근 12개월 합계.</div>
+    <div><b>Prime</b> 체계종합업체. 정부와 직접 계약하는 최상위 업체.</div>
+    <div><b>Backlog</b> 수주잔고. 계약됐지만 아직 매출로 인식하지 않은 금액.</div>
+    <div><b>MRO</b> Maintenance, Repair &amp; Overhaul. 정비·수리·분해점검.</div>
+    <div><b>Fixed-price / Cost-plus</b> 고정가 계약(초과비용은 업체 부담) vs 원가+이윤 계약.</div>
+    <div><b>Monopsony</b> 구매자 독점. 국방에서는 정부가 유일한 고객.</div>
+    <div><b>SOFC</b> Solid Oxide Fuel Cell. Bloom Energy의 고체산화물 연료전지.</div>
+    <div><b>SBC</b> Stock-Based Compensation. 주식보상. 주주 지분을 희석합니다.</div>
+    <div><b>Rheinmetall</b> 독일 Düsseldorf, 1889년 설립. 탄약·포·군용차량.</div>
+    <div><b>Hanwha Aerospace</b> 구 삼성테크윈(1977 삼성정밀). 2015년 한화가 인수. K9·천무·항공엔진.</div>
+    <div><b>Hyundai Rotem</b> 1999년 설립. K2 전차와 철도차량.</div>
+    <div><b>LIG Nex1</b> 한국 유도무기(천궁 등). companiesmarketcap 표기 'LIG Defense &amp; Aerospace'.</div>
+    <div><b>Saab</b> 스웨덴, 1937년 설립. Gripen 전투기, 방공, 잠수함.</div>
+    <div><b>Kongsberg</b> 노르웨이, 1814년 설립. NASAMS 방공, 미사일. 2025년 해양 사업 분할.</div>
+    <div><b>Leonardo</b> 이탈리아, 1948년 Finmeccanica로 설립. 헬기·방산전자.</div>
+    <div><b>KNDS</b> 독일 KMW와 프랑스 Nexter의 합작사(비상장). Leopard 2 생산.</div>
+    <div><b>Palantir</b> 2003년 설립 data·AI software. 국방·정보기관 고객.</div>
+    <div><b>Bloom Energy</b> 2001년 설립(Ion America), 2018년 상장. 연료전지 발전.</div>
+    <div><b>PANW / CRWD / FTNT</b> Palo Alto Networks / CrowdStrike / Fortinet. 사이버 platform 리더.</div>
+  </div></details>
+</section>
+
+<section id="sources">
+  <h2><span class="num">13</span>Sources</h2>
+  <div class="grid2">
+    <div class="card"><h3>Internal Research Notes</h3><ul class="src">
+      <li>자체 Cybersecurity Industry Primer 리서치 노트 — 구조와 사이버 TAM($248.9B, Gartner 인용), AI 공격 통계 인용</li>
+      <li>Broker PDF는 직접 읽지 않았으므로 별도의 street view·목표가 섹션은 포함하지 않았습니다.</li>
+    </ul></div>
+    <div class="card"><h3>Online (2025–2026)</h3><ul class="src">
+      <li><a href="https://www.sipri.org/publications/2026/sipri-fact-sheets/trends-world-military-expenditure-2025">SIPRI — Trends in world military expenditure 2025 (2026.4)</a></li>
+      <li><a href="https://www.nato.int/cps/en/natohq/topics_49198.htm">NATO — Defence expenditures and the 5% commitment</a></li>
+      <li><a href="https://www.janes.com/osint-insights/defence-and-national-security-analysis/post/nato-leaders-agree-to-invest-5-of-gdp-on-defence-and-security-by-2035">Janes — NATO 5% by 2035 analysis</a></li>
+      <li><a href="https://www.euronews.com/2026/11/05/rheinmetall-shares-plunge-more-than-17-after-profit-warning-over-order-delays">Euronews — Rheinmetall profit warning (2026.11.5)</a></li>
+      <li><a href="https://live.euronext.com/en/financial-news/rheinmetall-shares-slide-investors-question-growth-outlook-after-second-guidance-cut">Euronext news — second guidance cut</a></li>
+      <li><a href="https://www.cnbc.com/2026/11/05/south-korea-defense-weapon-war-stocks-fall.html">CNBC — South Korea's defense firms (2026.11.5)</a></li>
+      <li><a href="https://en.fnnews.com/news/202611050959545940">FN News — defense stocks and Iran war end hopes (2026.11.5)</a></li>
+      <li><a href="https://www.zdfheute.de/wirtschaft/unternehmen/rheinmetall-ruestungsindustrie-aktien-gewinn-100.html">ZDF — Rheinmetall 주가 10배 (2024)</a></li>
+      <li><a href="https://fortune.com/2025/10/16/bloom-energy-stock-fuel-cells-ai-data-center-power/">Fortune — Bloom Energy 1,000% in a year (2025.10)</a></li>
+      <li><a href="https://companiesmarketcap.com/defense-contractors/largest-companies-by-market-cap/">companiesmarketcap.com — 시총·P/S·P/E 이력 (21 Nov 2026 조회)</a></li>
+    </ul><p class="note">StockAnalysis는 bot 확인 화면 때문에 열지 못했습니다. 그래서 forward P/E와 consensus는 넣지 않았습니다. 시총 기반 배수는 주당 수익률(배당·증자·자사주 반영)과 다릅니다.</p></div>
+  </div>
+  <footer>중요 고지사항: IGS Partners 및 IGS Research는 교육·분석 및 개인 포트폴리오 목적의 가상 사모펀드(PE) 모델 플랫폼이며, 등록·인가된 자산운용사 또는 투자자문업자가 아닙니다. 본 리포트는 교육·연구용 요약이며 투자 권유가 아닙니다. 수치는 출처의 정의(명목 USD, TTM 매출, reported EPS)를 따르며 회사·데이터 제공처마다 정의가 다릅니다.</footer>
+</section>
+
+</main>
+
+<script>
+/* ---------- Primer: tiny static chart library. Draws once; redraws on colour-scheme change. ---------- */
+const Primer=(function(){
+  const NS="http://www.w3.org/2000/svg";
+  const css=n=>getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+  const col=c=>c&&c.startsWith('--')?css(c):c;
+  const el=(tag,a,p,txt)=>{const e=document.createElementNS(NS,tag);for(const k in a)e.setAttribute(k,a[k]);if(txt!=null)e.textContent=txt;if(p)p.appendChild(e);return e;};
+  const vb=s=>s.viewBox.baseVal;
+  const fmt=(v,d)=>typeof v==='number'?v.toFixed(d==null?(Math.abs(v)<20&&v%1?2:0):d):v;
+  const jobs=[];const reg=f=>{jobs.push(f);f();};
+
+  /* bars(id,{data:[[label,value,'a'|'f']], max, ticks:[..], band:{at:label,lo,hi,label}, color:'--s1', dec}) */
+  function bars(id,o){reg(()=>{const s=document.getElementById(id);s.innerHTML='';const {width:W,height:H}=vb(s);
+    const L=40,R=o.band?80:10,T=18,B=32,max=o.max||Math.max(...o.data.map(d=>d[1]))*1.15,c=col(o.color||'--s1');
+    const y=v=>T+(H-T-B)*(1-v/max);
+    (o.ticks||[0,max/2,max]).forEach(g=>{el('line',{x1:L,x2:W-R,y1:y(g),y2:y(g),stroke:css('--grid')},s);el('text',{x:L-6,y:y(g)+4,'text-anchor':'end','font-size':11,fill:css('--muted')},s,fmt(g,0));});
+    const bw=(W-L-R)/o.data.length;
+    o.data.forEach((d,i)=>{const [lab,v,k]=d;const x=L+i*bw+bw*.2,w=bw*.6,a=k!=='f';
+      el('rect',{x,y:y(v),width:w,height:y(0)-y(v),rx:4,fill:a?c:'transparent',stroke:c,'stroke-width':a?0:2,'stroke-dasharray':a?'':'5 4'},s);
+      el('text',{x:x+w/2,y:y(v)-6,'text-anchor':'middle','font-size':12,'font-weight':700,fill:css('--ink')},s,fmt(v,o.dec));
+      el('text',{x:x+w/2,y:H-B+18,'text-anchor':'middle','font-size':11.5,fill:css('--muted')},s,lab);
+      if(o.band&&o.band.at===lab){el('rect',{x:x-3,y:y(o.band.hi),width:w+6,height:y(o.band.lo)-y(o.band.hi),rx:3,fill:css('--s2'),opacity:.85},s);
+        el('text',{x:x+w+8,y:y((o.band.lo+o.band.hi)/2)+4,'font-size':11,fill:css('--ink')},s,o.band.label);}
+    });});}
+
+  /* line(id,{x0,x1 (ms or numbers), y0,y1, yTicks:[..], yFmt, xTicks:[[x,label]], series:[{color,points:[[x,y]]}],
+            markers:[[x,y,label,dx,dy,anchor]], markerColor, notes:[[x,y,text,dx,dy]], refs:[{y,label,color,labelX}], band:{x0,x1,y0,y1,color}}) */
+  function line(id,o){reg(()=>{const s=document.getElementById(id);s.innerHTML='';const {width:W,height:H}=vb(s);
+    const L=46,R=16,T=16,B=36;const X=v=>typeof v==='string'?Date.parse(v):v;
+    const x=v=>L+(W-L-R)*(X(v)-X(o.x0))/(X(o.x1)-X(o.x0)), y=v=>T+(H-T-B)*(1-(v-o.y0)/(o.y1-o.y0));
+    (o.yTicks||[]).forEach(g=>{el('line',{x1:L,x2:W-R,y1:y(g),y2:y(g),stroke:css('--grid')},s);el('text',{x:L-8,y:y(g)+4,'text-anchor':'end','font-size':11,fill:css('--muted')},s,(o.yFmt||(v=>v))(g));});
+    (o.xTicks||[]).forEach(t=>{const xx=x(t[0]);el('line',{x1:xx,x2:xx,y1:T,y2:H-B,stroke:css('--grid'),'stroke-dasharray':'2 4'},s);el('text',{x:xx+4,y:H-B+18,'font-size':11.5,fill:css('--muted')},s,t[1]);});
+    if(o.band){const b=o.band;el('rect',{x:x(b.x0),y:y(b.y1),width:x(b.x1)-x(b.x0),height:y(b.y0)-y(b.y1),fill:col(b.color||'--s2'),opacity:.08},s);}
+    (o.refs||[]).forEach(r=>{el('line',{x1:L,x2:W-R,y1:y(r.y),y2:y(r.y),stroke:col(r.color||'--s2'),'stroke-dasharray':'6 5','stroke-width':1.5},s);
+      el('text',{x:r.labelX!=null?x(r.labelX):L+6,y:y(r.y)-8,'text-anchor':r.labelX!=null?'middle':'start','font-size':11.5,fill:css('--ink')},s,r.label);});
+    (o.series||[]).forEach(se=>{const c=col(se.color||'--s1');
+      el('path',{d:se.points.map((p,i)=>(i?'L':'M')+x(p[0]).toFixed(1)+' '+y(p[1]).toFixed(1)).join(' '),fill:'none',stroke:c,'stroke-width':2.5,'stroke-linejoin':'round','stroke-dasharray':se.dashed?'7 5':''},s);
+      se.points.forEach(p=>el('circle',{cx:x(p[0]),cy:y(p[1]),r:3.5,fill:c,stroke:css('--surface'),'stroke-width':2},s));
+      if(se.endLabel){const p=se.points[se.points.length-1];el('text',{x:x(p[0])-6,y:y(p[1])+20,'text-anchor':'end','font-size':12,'font-weight':700,fill:css('--ink')},s,se.endLabel);}});
+    (o.notes||[]).forEach(n=>el('text',{x:x(n[0])+(n[3]||0),y:y(n[1])+(n[4]||0),'text-anchor':'middle','font-size':11,fill:css('--muted')},s,n[2]));
+    (o.markers||[]).forEach(m=>{el('circle',{cx:x(m[0]),cy:y(m[1]),r:5,fill:col(o.markerColor||'--s2'),stroke:css('--surface'),'stroke-width':2},s);
+      el('text',{x:x(m[0])+(m[3]==null?10:m[3]),y:y(m[1])+(m[4]==null?4:m[4]),'text-anchor':m[5]||'start','font-size':11,fill:css('--ink')},s,m[2]);});
+    (o.texts||[]).forEach(t=>el('text',{x:x(t[0])+(t[3]||0),y:y(t[1])+(t[4]||0),'font-size':12,'font-weight':700,fill:css('--ink'),'text-anchor':t[5]||'start'},s,t[2]));
+  });}
+
+  /* dots(id,{rows:[[label,value]], v0,v1, ticks:[..], tickFmt, current:{v,label}, avg:{v,label}, fmt:(v)=>string, L,R (margins), fs (font size)})
+     sorted by caller; values below current are labelled on the left so text never sits on the connector */
+  function dots(id,o){reg(()=>{const s=document.getElementById(id);s.innerHTML='';const {width:W,height:H}=vb(s);
+    const L=o.L||96,R=o.R||80,T=12,B=30;const x=v=>L+(W-L-R)*(v-o.v0)/(o.v1-o.v0);const rh=(H-T-B)/o.rows.length;
+    (o.ticks||[]).forEach(g=>{el('line',{x1:x(g),x2:x(g),y1:T,y2:H-B,stroke:css('--grid')},s);el('text',{x:x(g),y:H-B+18,'text-anchor':'middle','font-size':11,fill:css('--muted')},s,(o.tickFmt||(v=>v))(g));});
+    if(o.current)el('line',{x1:x(o.current.v),x2:x(o.current.v),y1:T,y2:H-B,stroke:css('--ink'),'stroke-width':2},s);
+    if(o.avg)el('line',{x1:x(o.avg.v),x2:x(o.avg.v),y1:T,y2:H-B,stroke:css('--s2'),'stroke-width':2,'stroke-dasharray':'6 5'},s);
+    o.rows.forEach((r,i)=>{const cy=T+rh*i+rh/2;
+      el('text',{x:L-10,y:cy+4,'text-anchor':'end','font-size':o.fs||12.5,'font-weight':600,fill:css('--ink')},s,r[0]);
+      if(o.current)el('line',{x1:x(o.current.v),x2:x(r[1]),y1:cy,y2:cy,stroke:css('--s1'),'stroke-width':2,opacity:.45},s);
+      el('circle',{cx:x(r[1]),cy,r:7,fill:css('--s1'),stroke:css('--surface'),'stroke-width':2},s);
+      const lab=o.fmt?o.fmt(r[1]):fmt(r[1],2)+(o.current?'  '+((r[1]/o.current.v-1)*100>=0?'+':'')+Math.round((r[1]/o.current.v-1)*100)+'%':'');
+      const left=o.current&&r[1]<o.current.v;el('text',{x:x(r[1])+(left?-14:14),y:cy+4,'text-anchor':left?'end':'start','font-size':o.fs||12,fill:css('--ink'),'font-family':css('--f-mono')},s,lab);});
+  });}
+
+  /* waterfall(id,{items:[[label,value,'d'|'t']], max, min, ticks, caption}) */
+  function waterfall(id,o){reg(()=>{const s=document.getElementById(id);s.innerHTML='';const {width:W,height:H}=vb(s);
+    const L=40,R=10,T=20,B=44,max=o.max,min=o.min||0;const y=v=>T+(H-T-B)*(1-(v-min)/(max-min));
+    (o.ticks||[]).forEach(g=>{el('line',{x1:L,x2:W-R,y1:y(g),y2:y(g),stroke:css('--grid')},s);el('text',{x:L-6,y:y(g)+4,'text-anchor':'end','font-size':11,fill:css('--muted')},s,g);});
+    const bw=(W-L-R)/o.items.length;let run=0;
+    o.items.forEach((it,i)=>{const [lab,v,k]=it;let a,b,c;
+      if(k==='t'){a=0;b=v;run=v;c=css('--ink');}else{a=run;b=run+v;run=b;c=v>=0?css('--s1'):css('--bear');}
+      const top=y(Math.max(a,b)),bot=y(Math.min(a,b)),x=L+i*bw+bw*.18,w=bw*.64;
+      el('rect',{x,y:top,width:w,height:Math.max(2,bot-top),rx:4,fill:c},s);
+      el('text',{x:x+w/2,y:top-6,'text-anchor':'middle','font-size':12,'font-weight':700,fill:css('--ink')},s,(v>0&&k!=='t'?'+':'')+v);
+      el('text',{x:x+w/2,y:H-B+18,'text-anchor':'middle','font-size':11.5,fill:css('--muted')},s,lab);
+      if(i<o.items.length-1){const nx=L+(i+1)*bw+bw*.18;el('line',{x1:x+w,x2:nx,y1:y(run),y2:y(run),stroke:css('--faint'),'stroke-dasharray':'3 3'},s);}});
+    el('text',{x:L,y:H-6,'font-size':11,fill:css('--muted')},s,o.caption||'버건디 = 이익, 블랙 = 손실, 차콜 = 합계');
+  });}
+
+  /* stacked(id,{rows:[[label,[v1,v2,v3],endLabel]], colors:['--s1','--s2','--s3'], max, ticks, tickFmt, dec, L,R}) — horizontal; raise L for long row labels */
+  function stacked(id,o){reg(()=>{const s=document.getElementById(id);s.innerHTML='';const {width:W,height:H}=vb(s);
+    const L=o.L||60,R=o.R||80,T=14,B=26;const cols=(o.colors||['--s1','--s2','--s3']).map(col);
+    const max=o.max||Math.max(...o.rows.map(r=>r[1].reduce((a,b)=>a+b,0)));const x=v=>L+(W-L-R)*v/max;const rh=(H-T-B)/o.rows.length;
+    (o.ticks||[0,max/2,max]).forEach(g=>{el('line',{x1:x(g),x2:x(g),y1:T,y2:H-B,stroke:css('--grid')},s);el('text',{x:x(g),y:H-8,'text-anchor':'middle','font-size':11,fill:css('--muted')},s,(o.tickFmt||(v=>fmt(v,0)))(g));});
+    o.rows.forEach((r,i)=>{const cy=T+rh*i+rh*.2,h=rh*.6;let acc=0;
+      el('text',{x:L-8,y:cy+h/2+4,'text-anchor':'end','font-size':13,'font-weight':700,fill:css('--ink')},s,r[0]);
+      r[1].forEach((v,j)=>{if(!v)return;const xx=x(acc),w=x(acc+v)-x(acc)-2;
+        el('rect',{x:xx,y:cy,width:Math.max(1,w),height:h,rx:3,fill:cols[j]},s);
+        if(w>34)el('text',{x:xx+w/2,y:cy+h/2+4,'text-anchor':'middle','font-size':11.5,'font-weight':700,fill:'#fff'},s,fmt(v,o.dec));
+        acc+=v;});
+      if(r[2])el('text',{x:x(acc)+6,y:cy+h/2+4,'font-size':12,fill:css('--ink'),'font-family':css('--f-mono')},s,r[2]);});
+  });}
+
+  matchMedia('(prefers-color-scheme: dark)').addEventListener('change',()=>jobs.forEach(f=>f()));
+  return {bars,line,dots,waterfall,stacked};
+})();
+
+
+Primer.bars('tam',{data:[["2019",1917,"a"],["2020",1981,"a"],["2021",2113,"a"],["2022",2240,"a"],["2023",2443,"a"],["2024",2718,"a"],["2025",2887,"a"]],max:3300,ticks:[0,1000,2000,3000]});
+Primer.bars('nato',{data:[["NATO 2025",1581,"a"],["NATO 2035 (3.5% 달성 시)",2400,"f"]],max:2800,ticks:[0,1000,2000]});
+Primer.line('path',{x0:'2021-12-01',x1:'2027-03-15',y0:0,y1:28,yTicks:[0,5,10,15,20,25],yFmt:v=>v+'×',
+  xTicks:[['2022-01-01','2022'],['2023-01-01','2023'],['2024-01-01','2024'],['2025-01-01','2025'],['2026-01-01','2026']],
+  series:[{color:'--s1',points:[["2022-01-01",1.0],["2022-04-02",2.28],["2022-07-02",2.38],["2022-10-01",1.65],["2023-01-07",2.35],["2023-04-01",3.19],["2023-07-01",2.9],["2023-10-07",2.64],["2024-01-06",3.66],["2024-04-06",6.2],["2024-07-06",5.75],["2024-10-05",6.1],["2025-01-04",6.76],["2025-04-05",13.96],["2025-07-05",22.66],["2025-10-04",25.5],["2026-01-03",20.58],["2026-04-04",20.55],["2026-07-04",14.33],["2026-10-03",12.43],["2026-11-21",8.57]]},{color:'--s2',points:[["2022-01-31",0.98],["2022-04-29",1.05],["2022-07-29",1.23],["2022-10-31",1.16],["2023-01-31",1.62],["2023-04-12",2.11],["2023-07-01",2.39],["2023-10-07",1.8],["2024-01-06",2.48],["2024-04-06",4.19],["2024-07-06",4.35],["2024-10-05",5.59],["2025-01-04",5.49],["2025-04-05",10.73],["2025-07-05",14.05],["2025-10-04",19.65],["2026-01-03",16.53],["2026-04-04",24.2],["2026-07-04",19.37],["2026-10-03",20.09],["2026-11-21",11.36]]},{color:'--s3',points:[["2022-01-01",1.02],["2022-04-02",1.26],["2022-07-02",1.2],["2022-10-01",1.06],["2023-01-07",1.29],["2023-04-01",1.25],["2023-07-01",1.21],["2023-10-07",1.05],["2024-01-06",1.18],["2024-04-06",1.15],["2024-07-06",1.14],["2024-10-05",1.5],["2025-01-04",1.19],["2025-04-05",1.05],["2025-07-05",1.13],["2025-10-04",1.22],["2026-01-03",1.2],["2026-04-04",1.49],["2026-07-04",1.31],["2026-10-03",1.21],["2026-11-21",1.36]]}],
+  texts:[['2025-10-04',25.5,'Rheinmetall 25.5× (2025.10)',-10,-4,'end'],['2026-04-04',24.2,'Hanwha 24.2× (2026.4)',10,-6,'start'],['2026-11-21',8.57,'8.6×',8,4,'start'],['2026-11-21',11.36,'11.4×',8,-4,'start'],['2026-07-04',1.31,'Lockheed 1.4×',0,-12,'middle']]});
+Primer.dots('peak',{rows:[["Palantir*",37.6],["Hanwha Aerospace",25.7],["Rheinmetall",25.5],["Saab",13.2],["LIG Nex1",11.7],["Hyundai Rotem",10.5],["Leonardo",10.3],["Kongsberg",6.5],["BAE Systems",3.2],["General Dynamics",1.85],["Lockheed Martin",1.6]],
+  v0:0,v1:45,ticks:[0,10,20,30,40],tickFmt:v=>v+'×',L:130,R:150,
+  fmt:v=>({37.6:'37.6× (현재 25.9×)',25.7:'25.7× (현재 11.4×)',25.5:'25.5× (현재 8.6×)',13.2:'13.2× (현재 9.6×)',11.7:'11.7× (현재 4.5×)',10.5:'10.5× (현재 2.6×)',10.3:'10.3× (현재 7.4×)',6.5:'6.5× (현재 5.1×)',3.2:'3.2× (현재 2.5×)',1.85:'1.9× (현재 1.6×)',1.6:'1.6× (현재 1.4×)'})[v]});
+Primer.line('pshist',{x0:2015,x1:2026.4,y0:0,y1:9,yTicks:[0,2,4,6,8],yFmt:v=>v+'×',
+  xTicks:[[2015,'2015'],[2017,'2017'],[2019,'2019'],[2021,'2021'],[2023,'2023'],[2025,'2025']],
+  series:[{color:'--s1',points:[[2015,0.50],[2016,0.47],[2017,0.80],[2018,0.53],[2019,0.71],[2020,0.70],[2021,0.62],[2022,1.29],[2023,1.77],[2024,2.68],[2025,8.08],[2026,4.14]]},
+          {color:'--s2',points:[[2015,0.71],[2016,0.63],[2017,0.46],[2018,0.38],[2019,0.35],[2020,0.29],[2021,0.38],[2022,0.57],[2023,0.71],[2024,1.22],[2025,1.79],[2026,1.67]]},
+          {color:'--s3',points:[[2015,1.48],[2016,1.55],[2017,1.80],[2018,1.37],[2019,1.83],[2020,1.52],[2021,1.44],[2022,1.93],[2023,1.66],[2024,1.63],[2025,1.55],[2026,1.47]]}],
+  texts:[[2025,8.08,'8.08×',-8,-6,'end'],[2026,4.14,'4.14×',4,-8,'middle'],[2021,0.62,'0.62×',0,-12,'middle']]});
+Primer.dots('psnow',{rows:[["CrowdStrike",36.0],["Palo Alto",23.6],["Fortinet",16.8],["Kongsberg",7.04],["Rheinmetall",4.14],["Saab",3.38],["LIG Nex1",3.25],["Hyundai Rotem",2.81],["RTX",2.59],["Hanwha Aero",1.67],["General Dynamics",1.58],["Lockheed",1.47],["Leonardo",1.26]],
+  v0:0,v1:40,ticks:[0,10,20,30,40],tickFmt:v=>v+'×',L:120,R:60,fmt:v=>v.toFixed(v<10?2:1)+'×'});
+Primer.line('bloomline',{x0:'2023-12-01',x1:'2027-03-01',y0:0,y1:30,yTicks:[0,10,20,30],yFmt:v=>v+'×',
+  xTicks:[['2024-01-01','2024'],['2025-01-01','2025'],['2026-01-01','2026']],
+  series:[{color:'--s1',points:[["2024-01-06",0.93],["2024-04-06",0.8],["2024-07-06",0.83],["2024-10-05",0.75],["2025-01-04",1.68],["2025-04-05",1.15],["2025-07-05",1.7],["2025-10-04",6.37],["2026-01-03",7.04],["2026-04-04",11.48],["2026-07-04",23.24],["2026-10-03",25.68],["2026-11-21",12.7]]}],
+  markers:[['2026-06-20',28.2,'주간 고점 28.2× (2026.6)',-10,-2,'end']],
+  texts:[['2026-11-21',12.7,'12.7×',8,4,'start']]});
+
+</script>
+</body>
+</html>
+{% endraw %}
