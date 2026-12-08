@@ -1,5 +1,215 @@
 [
   {
+    "title": "[롯데렌탈 M&A] 내년 2월 상폐…개정 자본시장법 취지 '선제 반영'",
+    "summary": "글로벌 사모펀드 운용사 TPG가 특수목적법인(SPC)을 통해 롯데렌탈을 완전자회사로 편입하고 상장폐지를 추진하는 M&A 거래이다.",
+    "company": "롯데렌탈",
+    "acquirer": "텍사스퍼시픽그룹(TPG)",
+    "type": "acq",
+    "tags": [
+      "acq"
+    ],
+    "ev": null,
+    "deal_stage": "계약",
+    "url": "https://www.bloter.net/news/articleView.html?idxno=680752",
+    "date": "2026.12.08"
+  },
+  {
+    "title": "HB인베스트, 다원파워트론 매각에 회수 청신호…투자금 6배 기대",
+    "summary": "사모펀드 운용사 노앤파트너스가 다원파워트론 경영권 인수를 추진하는 과정에서, 재무적 투자자인 HB인베스트먼트가 보유한 지분도 함께 매각하여 투자금 회수를 추진하고 있다.",
+    "company": "다원파워트론",
+    "acquirer": "노앤파트너스",
+    "type": "exit",
+    "tags": [
+      "exit"
+    ],
+    "ev": null,
+    "deal_stage": "협상",
+    "url": "https://www.topdaily.kr/articles/113375",
+    "date": "2026.12.08"
+  },
+  {
+    "title": "F&F, 2.5조 빚내서 테일러메이드 삼킬까…믿었던 MLB·디스커버리 동반...",
+    "summary": "F&F가 센트로이드인베스트먼트파트너스가 보유한 테일러메이드 인수(콜옵션 행사 등)를 추진하는 과정에서 대규모 차입을 검토하고 있는 M&A 딜 기사이다.",
+    "company": "테일러메이드골프",
+    "acquirer": "에프앤에프",
+    "type": "strategic",
+    "tags": [
+      "strategic"
+    ],
+    "ev": "3조8000억원",
+    "deal_stage": "협상",
+    "url": "https://www.newsquest.co.kr/news/articleView.html?idxno=306728",
+    "date": "2026.12.08"
+  },
+  {
+    "title": "[단독] 우리투자증권, 한화생명 애큐온 인수 5030억원 주선…임종룡 비...",
+    "summary": "한화생명과 센트로이드인베스트먼트파트너스가 글로벌 PEF 운용사 EQT로부터 애큐온캐피탈을 인수하는 5030억원 규모의 주식매매계약(SPA)을 체결했다.",
+    "company": "애큐온캐피탈",
+    "acquirer": "한화생명",
+    "type": "acq",
+    "tags": [
+      "acq"
+    ],
+    "ev": "5030억원",
+    "deal_stage": "계약",
+    "url": "https://news.mtn.co.kr/article/2026120815192553404",
+    "date": "2026.12.08"
+  },
+  {
+    "title": "회생기업서 알짜 찾은 노앤파트너스…다원파워트론 인수로 반도체 투자...",
+    "summary": "국내 사모펀드 운용사 노앤파트너스가 회생절차 중인 반도체 전력장비 전문기업 다원파워트론 인수를 추진하며 반도체 부문 투자를 확대함.",
+    "company": "다원파워트론",
+    "acquirer": "노앤파트너스",
+    "type": "acq",
+    "tags": [
+      "acq"
+    ],
+    "ev": null,
+    "deal_stage": "협상",
+    "url": "https://www.etoday.co.kr/news/view/2658110",
+    "date": "2026.12.08"
+  },
+  {
+    "title": "TPG, 공개매수로 롯데렌탈 지분 94% 확보⋯'상장폐지' 청신호",
+    "summary": "글로벌 사모펀드(PE) TPG가 공개매수를 통해 롯데렌탈 지분 94%를 확보하며 상장폐지 절차를 밟게 되었다.",
+    "company": "롯데렌탈",
+    "acquirer": "TPG",
+    "type": "acq",
+    "tags": [
+      "acq"
+    ],
+    "ev": null,
+    "deal_stage": "완료",
+    "url": "https://www.etoday.co.kr/news/view/2657754",
+    "date": "2026.12.07"
+  },
+  {
+    "title": "덩치 키워도 주인 찾기 어렵다… 외식 프랜차이즈 매각 장기화",
+    "summary": "어피니티에쿼티파트너스가 버거킹과 팀홀튼 운영사인 BKR의 매각을 추진하고 있으나 장기화되고 있다.",
+    "company": "비케이알",
+    "acquirer": "어피니티에쿼티파트너스",
+    "type": "exit",
+    "tags": [
+      "exit"
+    ],
+    "ev": "1조원",
+    "deal_stage": "협상",
+    "url": "http://www.the-biz.co.kr/news/articleView.html?idxno=732174",
+    "date": "2026.11.26"
+  },
+  {
+    "title": "한진칼 최대주주 재탈환 노리는 조원태…370억 주식 거래 상대방은?",
+    "summary": "조원태 한진그룹 회장이 한진칼 지분 확보를 위해 원아시아파트너스가 운용하고 고려아연이 출자한 사모펀드의 투자목적회사와 블록딜 또는 장외거래 방식으로 370억 원 규모의 주식 거래를 추진하는 딜이다.",
+    "company": "한진칼",
+    "acquirer": "조원태 (또는 한진그룹)",
+    "type": "block",
+    "tags": [
+      "block"
+    ],
+    "ev": "370억원",
+    "deal_stage": "협상",
+    "url": "https://www.smarttoday.co.kr/ko-kr/articles/114375",
+    "date": "2026.12.07"
+  },
+  {
+    "title": "BNW인베스트, 브이엠 투자로 400억 벌었다",
+    "summary": "국내 사모펀드(PEF) 운용사 BNW인베스트먼트가 반도체 장비 기업 브이엠의 지분을 블록딜을 통해 전량 매각하며 엑싯을 완료했다.",
+    "company": "브이엠",
+    "acquirer": "BNW인베스트먼트",
+    "type": "block",
+    "tags": [
+      "block"
+    ],
+    "ev": null,
+    "deal_stage": "완료",
+    "url": "https://www.newstopkorea.com/ko-kr/articles/49528",
+    "date": "2026.12.04"
+  },
+  {
+    "title": "현대그룹 구한 ‘1세대 PEF’",
+    "summary": "토종 1세대 PEF인 H&Q에쿼티파트너스가 현대엘리베이터의 교환사채(EB)를 보통주로 전환한 후 블록딜을 통해 성공적으로 엑싯을 완료함.",
+    "company": "현대엘리베이터",
+    "acquirer": "H&Q에쿼티파트너스",
+    "type": "exit",
+    "tags": [
+      "exit"
+    ],
+    "ev": null,
+    "deal_stage": "완료",
+    "url": "https://biz.heraldcorp.com/article/10959218?ref=naver",
+    "date": "2026.12.04"
+  },
+  {
+    "title": "노앤파트너스, 산은·민간 DNA 융합…1조 하우스로",
+    "summary": "노앤파트너스가 산업용 파열판 및 방폭판 생산 기업인 FDC의 지분 100%를 약 350억원에 인수하며 경영권 인수를 완료했다.",
+    "company": "FDC",
+    "acquirer": "노앤파트너스",
+    "type": "acq",
+    "tags": [
+      "acq"
+    ],
+    "ev": "350억원",
+    "deal_stage": "완료",
+    "url": "https://dealsite.co.kr/articles/173866",
+    "date": "2026.12.08"
+  },
+  {
+    "title": "‘베이조스 참여’ 컨소시엄, EPL 리버풀 지분 38% 인수",
+    "summary": "제프 베이조스가 참여한 1892홀딩스 컨소시엄이 미국 팬웨이스포츠그룹으로부터 잉글랜드 프리미어리그 리버풀의 지분 38%를 인수하는 거래를 승인받았다.",
+    "company": "리버풀 FC",
+    "acquirer": "1892홀딩스 컨소시엄",
+    "type": "strategic",
+    "tags": [
+      "strategic"
+    ],
+    "ev": null,
+    "deal_stage": "완료",
+    "url": "https://www.mk.co.kr/article/12229222",
+    "date": "2026.12.08"
+  },
+  {
+    "title": "대동, 유증·경영권 매각 동시 '저울질'",
+    "summary": "농기계 제조 기업 대동이 대규모 유상증자 추진과 함께 자회사 및 본사 경영권 매각을 저울질하며 삼일회계법인을 자문사로 선정했다.",
+    "company": "대동",
+    "acquirer": "대동 (매각 추진)",
+    "type": "strategic",
+    "tags": [
+      "strategic"
+    ],
+    "ev": null,
+    "deal_stage": "협상",
+    "url": "https://www.mk.co.kr/article/12229220",
+    "date": "2026.12.08"
+  },
+  {
+    "title": "국내 1위 농기계 전문기업 대동, 경영권 매각 추진",
+    "summary": "국내 1위 농기계 전문기업 대동의 최대주주 측이 대형 회계법인을 매각 주관사로 선정하고 경영권 매각을 추진 중이다.",
+    "company": "대동",
+    "acquirer": "김준식 회장 등 최대주주 측",
+    "type": "strategic",
+    "tags": [
+      "strategic"
+    ],
+    "ev": null,
+    "deal_stage": "협상",
+    "url": "https://biz.chosun.com/stock/stock_general/2026/12/08/KVUAGTPYXBHZXANYOTN7JV6YWU/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+    "date": "2026.12.08"
+  },
+  {
+    "title": "김준식 대동그룹 회장, 경영 패착 인정 '반성문'…매각 전 몸값 올리기",
+    "summary": "대동그룹이 경영권 매각을 추진하기 전 기업 가치 제고 및 몸값 올리기를 위한 사전 정지 작업에 나선 것으로 평가되는 딜 관련 보도다.",
+    "company": "대동",
+    "acquirer": "대동그룹",
+    "type": "strategic",
+    "tags": [
+      "strategic"
+    ],
+    "ev": null,
+    "deal_stage": "소문",
+    "url": "https://dealsite.co.kr/articles/174296",
+    "date": "2026.12.08"
+  },
+  {
     "title": "'입점'서 '투자자'로…파라다이스, 제주 판 키운다",
     "summary": "파라다이스가 제주 카지노가 입점한 메종글래드 제주를 인수하는 사모펀드의 지분 투자자로 참여하여 제주 사업 기반을 확대한다.",
     "company": "글래드호텔앤드리조트",
@@ -1188,216 +1398,5 @@
     "deal_stage": "계약",
     "url": "https://biz.chosun.com/stock/stock_general/2026/11/25/ITMFQCMSPZEM3ETZG2H6A2BQUY/?utm_source=naver&utm_medium=original&utm_campaign=biz",
     "date": "2026.11.25"
-  },
-  {
-    "title": "[심층분석] 90억 들여 지분 늘리더니…반년 만에 불거진 다올투자증권 ...",
-    "summary": "다올금융그룹이 자회사인 다올투자증권 매각을 추진 중이며, 증권업 진출·확대를 노리는 기업이 잠재적 인수자로 거론되는 전략적 M&A 딜이다.",
-    "company": "다올투자증권",
-    "acquirer": null,
-    "type": "strategic",
-    "tags": [
-      "strategic"
-    ],
-    "ev": null,
-    "deal_stage": "소문",
-    "url": "https://www.tfmedia.co.kr/news/article.html?no=209214",
-    "date": "2026.11.25"
-  },
-  {
-    "title": "이병철 9년 공들인 다올투자증권 경영권 매각설, 중소형 증권사 매물 흥...",
-    "summary": "이병철 전 회장이 보유한 다올투자증권의 경영권 매각설이 제기되었고, 시장에서 중소형 증권사 매물에 대한 관심이 높아지고 있다.",
-    "company": "다올투자증권",
-    "acquirer": null,
-    "type": "strategic",
-    "tags": [
-      "strategic"
-    ],
-    "ev": null,
-    "deal_stage": "소문",
-    "url": "https://www.businesspost.co.kr/BP?command=article_view&num=452932",
-    "date": "2026.11.25"
-  },
-  {
-    "title": "다올투자증권, M&A 매물로…이병철 회장 경영권 매각 타진",
-    "summary": "이병철 회장이 다올투자증권의 경영권 매각을 추진하고 있으며, JB금융지주와 국내 사모펀드 운용사 등이 잠재 인수 후보로 거론되는 전략적 M&A 딜이다.",
-    "company": "다올투자증권",
-    "acquirer": "이병철 회장",
-    "type": "strategic",
-    "tags": [
-      "strategic"
-    ],
-    "ev": null,
-    "deal_stage": "협상",
-    "url": "https://www.etoday.co.kr/news/view/2652981",
-    "date": "2026.11.25"
-  },
-  {
-    "title": "삼성생명·화재 대표 유임 무게…금융계열사 '안정 속 쇄신' 택했다",
-    "summary": "삼성화재, KKR, KIC 컨소시엄이 영국 특수보험사 캐노피우스의 잔여 지분 60%를 약 22억달러에 인수 추진하는 PE/M&A 딜.",
-    "company": "Canopius",
-    "acquirer": "삼성화재, 콜버그크래비스로버츠(KKR), 한국투자공사(KIC)",
-    "type": "acq",
-    "tags": [
-      "acq"
-    ],
-    "ev": "22억달러",
-    "deal_stage": "협상",
-    "url": "https://www.thepublic.kr/news/articleView.html?idxno=328469",
-    "date": "2026.11.25"
-  },
-  {
-    "title": "IMM·스톤브릿지 컨소시엄, SK호라이즌 펀딩 속도[시그널]",
-    "summary": "글로벌 PEF KKR과 IMM·스톤브릿지 컨소시엄이 SK호라이즌에 약 3조 800억 원을 투자하여 지분을 인수하는 PEF의 기업 인수 거래이다.",
-    "company": "SK호라이즌",
-    "acquirer": "KKR, IMM, 스톤브릿지",
-    "type": "acq",
-    "tags": [
-      "acq"
-    ],
-    "ev": "3.08조원",
-    "deal_stage": "협상",
-    "url": "https://www.sedaily.com/article/20118804?ref=naver",
-    "date": "2026.11.25"
-  },
-  {
-    "title": "다올증권, 경영권 매각 추진…회사측은 \"구체적 결정사항 없어\"",
-    "summary": "다올투자증권이 경영권 매각을 추진하고 있으며, 구체적인 인수자는 아직 밝혀지지 않았다.",
-    "company": "다올투자증권",
-    "acquirer": null,
-    "type": "strategic",
-    "tags": [
-      "strategic"
-    ],
-    "ev": null,
-    "deal_stage": "소문",
-    "url": "https://www.yna.co.kr/view/AKR20261125151500008?input=1195m",
-    "date": "2026.11.25"
-  },
-  {
-    "title": "프리미어, 6800억 몸값 한국펀드파트너스 품는다…PTA '1000억 재베팅' [...",
-    "summary": "국내 사모펀드(PEF) 운용사 프리미어파트너스가 펀드 사무관리회사 한국펀드파트너스 인수를 위한 주식매매계약(SPA)을 체결하며, 기존 최대주주인 PTA에쿼티파트너스(PTA PE)는 엑시트한다.",
-    "company": "한국펀드파트너스",
-    "acquirer": "프리미어파트너스",
-    "type": "acq",
-    "tags": [
-      "acq"
-    ],
-    "ev": "6800억원",
-    "deal_stage": "계약",
-    "url": "https://www.fnnews.com/news/202611251648002248",
-    "date": "2026.11.25"
-  },
-  {
-    "title": "새 판 짜는 K-항공…내부 결속·서비스 차별화가 관건",
-    "summary": "VIG파트너스가 에어프레미아 인수를 추진하는 PE의 기업 인수 거래.",
-    "company": "에어프레미아",
-    "acquirer": "VIG파트너스",
-    "type": "acq",
-    "tags": [
-      "acq"
-    ],
-    "ev": null,
-    "deal_stage": "협상",
-    "url": "https://www.kpinews.kr/newsView/1065594030882618",
-    "date": "2026.11.25"
-  },
-  {
-    "title": "삼성생명·화재 CEO 유임 가닥…해외 사업 확장에 힘 싣는다",
-    "summary": "삼성화재가 글로벌 사모펀드 운용사 콜버그크래비스로버츠(KKR) 및 한국투자공사(KIC)와 함께 약 2조9700억원 규모의 영국 특수보험사 캐노피우스 잔여 지분 추가 인수를 진행 중이다.",
-    "company": "캐노피우스",
-    "acquirer": "삼성화재, 콜버그크래비스로버츠(KKR), 한국투자공사(KIC)",
-    "type": "strategic",
-    "tags": [
-      "strategic"
-    ],
-    "ev": "2조9700억원",
-    "deal_stage": "협상",
-    "url": "https://www.mediapen.com/news/view/1140056",
-    "date": "2026.11.25"
-  },
-  {
-    "title": "다올투자증권 경영권 매각설…이병철 회장, DB금융·유진·LF 등 원매자...",
-    "summary": "이병철 회장이 다올투자증권 경영권 매각을 추진 중이며, DB금융, 유진, LF, JB금융지주 등 전략적 투자자와 사모펀드(PEF) 운용사가 잠재적 인수 후보로 거론되는 전략적 M&A 및 PE 바이아웃 딜이다.",
-    "company": "다올투자증권",
-    "acquirer": "DB금융, 유진, LF, JB금융지주, 사모펀드(PEF) 운용사 등",
-    "type": "strategic",
-    "tags": [
-      "strategic",
-      "acq"
-    ],
-    "ev": null,
-    "deal_stage": "소문",
-    "url": "https://www.newsquest.co.kr/news/articleView.html?idxno=305853",
-    "date": "2026.11.25"
-  },
-  {
-    "title": "삼성금융 CEO 인사, 보험·증권 수장 유임 가닥",
-    "summary": "삼성화재는 글로벌 사모펀드 KKR, 한국투자공사와 함께 영국 특수보험사 캐노피우스의 잔여 지분 60%를 인수하는 거래를 추진 중이다. 이는 PE 및 전략적 투자자의 기업 인수 딜이다.",
-    "company": "캐노피우스",
-    "acquirer": "삼성화재, 콜버그크래비스로버츠(KKR), 한국투자공사(KIC)",
-    "type": "acq",
-    "tags": [
-      "acq"
-    ],
-    "ev": null,
-    "deal_stage": "협상",
-    "url": "https://it.chosun.com/news/articleView.html?idxno=3000000001824",
-    "date": "2026.11.25"
-  },
-  {
-    "title": "MBK-고려아연, 난타전…“절반 이상 손실” vs “자의적 해석”",
-    "summary": "PE펀드 MBK가 고려아연의 경영권 확보를 목표로 분쟁을 벌이며 인수(Buyout)를 추진하고 있다.",
-    "company": "고려아연",
-    "acquirer": "MBK파트너스",
-    "type": "acq",
-    "tags": [
-      "acq"
-    ],
-    "ev": null,
-    "deal_stage": "협상",
-    "url": "https://m.skyedaily.com/news_view.html?ID=315228",
-    "date": "2026.11.25"
-  },
-  {
-    "title": "다올투자증권 매물로…중소형 증권사 M&A 시장 재점화",
-    "summary": "다올투자증권의 이창수 회장과 특수관계인이 보유한 경영권 지분(28.99%) 매각을 추진하고 있으며, 이는 중소형 증권사 전략적 M&A 딜로 분류됩니다.",
-    "company": "다올투자증권",
-    "acquirer": "이창수 회장과 특수관계인",
-    "type": "strategic",
-    "tags": [
-      "strategic"
-    ],
-    "ev": null,
-    "deal_stage": "소문",
-    "url": "http://www.newstomato.com/ReadNews.aspx?no=1321794&inflow=N",
-    "date": "2026.11.25"
-  },
-  {
-    "title": "다올證 매각 막후에 '화우'…경영권 분쟁 3년 만에 재등장 [fn마켓워치]",
-    "summary": "다올투자증권이 매각을 추진 중이며, 유력 원매자 및 한 금융그룹이 인수를 검토하는 전략적 M&A 딜이다.",
-    "company": "다올투자증권",
-    "acquirer": null,
-    "type": "strategic",
-    "tags": [
-      "strategic"
-    ],
-    "ev": null,
-    "deal_stage": "협상",
-    "url": "https://www.fnnews.com/news/202611251333460342",
-    "date": "2026.11.25"
-  },
-  {
-    "title": "최윤범 겨눈 영풍·MBK…고려아연은 두 회사 '경영 성적표'로 맞대응",
-    "summary": "사모펀드 MBK파트너스가 영풍 및 최윤범 일가와 함께 고려아연의 경영권 확보 경쟁에 가세하여 전면화되었고, 고려아연은 이를 적대적 M&A 시도로 규정하며 자사주 공개매수로 맞대응했다.",
-    "company": "고려아연",
-    "acquirer": "MBK파트너스",
-    "type": "acq",
-    "tags": [
-      "acq"
-    ],
-    "ev": null,
-    "deal_stage": "협상",
-    "url": "https://www.kpinews.kr/newsView/1065604763642296",
-    "date": "2026.11.24"
   }
 ]
