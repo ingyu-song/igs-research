@@ -1,5 +1,47 @@
 [
   {
+    "title": "코오롱, '코오롱티슈진' 1000억 규모 유상증자에 참여",
+    "summary": "IMM크레딧앤솔루션이 파이프솔루션7호를 통해 코오롱티슈진의 1000억원 규모 교환사채(유상증자 연계 구조)를 인수하는 딜.",
+    "company": "코오롱티슈진",
+    "acquirer": "IMM크레딧앤솔루션",
+    "type": "acq",
+    "tags": [
+      "acq"
+    ],
+    "ev": "1000억원",
+    "deal_stage": "계약",
+    "url": "http://www.newsbrite.net/news/articleView.html?idxno=202039",
+    "date": "2026.12.09"
+  },
+  {
+    "title": "골드만삭스, 티맵 인수 추진 본궤도… 인수금융 주선사에 NH투자證",
+    "summary": "골드만삭스가 어펄마캐피탈과 이스트브릿지파트너스가 보유한 티맵모빌리티 인수를 추진하며, 인수금융 주선사로 NH투자증권을 선정하는 등 협상이 본궤도에 올랐다.",
+    "company": "티맵모빌리티",
+    "acquirer": "골드만삭스",
+    "type": "acq",
+    "tags": [
+      "acq"
+    ],
+    "ev": null,
+    "deal_stage": "협상",
+    "url": "https://biz.chosun.com/stock/market_trend/2026/12/09/OR4RCPEYEJDXPPOEPK32HEJETA/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+    "date": "2026.12.09"
+  },
+  {
+    "title": "45년 전통 메종글래드 제주호텔 2200억 매각",
+    "summary": "DL그룹 계열사인 ㈜글래드호텔앤리조트가 메종글래드제주 호텔을 재무적 투자자(FI)가 조성한 사모펀드에 2200억 원 규모로 매각하는 거래를 추진한다.",
+    "company": "글래드호텔앤리조트",
+    "acquirer": "사모펀드(FI)",
+    "type": "exit",
+    "tags": [
+      "exit"
+    ],
+    "ev": "2200억원",
+    "deal_stage": "협상",
+    "url": "https://www.jejusori.net/news/articleView.html?idxno=509123",
+    "date": "2026.12.09"
+  },
+  {
     "title": "[롯데렌탈 M&A] 내년 2월 상폐…개정 자본시장법 취지 '선제 반영'",
     "summary": "글로벌 사모펀드 운용사 TPG가 특수목적법인(SPC)을 통해 롯데렌탈을 완전자회사로 편입하고 상장폐지를 추진하는 M&A 거래이다.",
     "company": "롯데렌탈",
@@ -1355,48 +1397,6 @@
     "ev": null,
     "deal_stage": "협상",
     "url": "https://www.globalepic.co.kr/view.php?ud=2026112517482312237cc35ccc5c_29",
-    "date": "2026.11.25"
-  },
-  {
-    "title": "다올투자증권, 경영권 매각 착수…DB손보·유진· LF 물망",
-    "summary": "다올투자증권이 경영권 매각에 착수했으며, DB손해보험, 유진그룹, LF 등이 잠재적 인수자로 거론되고 있다.",
-    "company": "다올투자증권",
-    "acquirer": "DB손해보험, 유진그룹, LF",
-    "type": "strategic",
-    "tags": [
-      "strategic"
-    ],
-    "ev": null,
-    "deal_stage": "소문",
-    "url": "https://www.dt.co.kr/article/12097259?ref=naver",
-    "date": "2026.11.25"
-  },
-  {
-    "title": "현대그린푸드, '병원 간납사' 메디굿파트너스 인수 본계약",
-    "summary": "현대그린푸드가 병원 간납사 메디굿파트너스의 경영권을 인수하는 전략적 M&A 딜이다.",
-    "company": "메디굿파트너스",
-    "acquirer": "현대그린푸드",
-    "type": "strategic",
-    "tags": [
-      "strategic"
-    ],
-    "ev": null,
-    "deal_stage": "계약",
-    "url": "https://www.hankyung.com/article/202611250185r",
-    "date": "2026.11.25"
-  },
-  {
-    "title": "프리미어, 몸값 6600억 한국펀드파트너스 인수… PTA는 1000억 재출자",
-    "summary": "사모펀드(PEF) 운용사 프리미어파트너스가 펀드 사무관리회사 한국펀드파트너스를 인수하는 본계약을 체결했다. 기존 최대주주인 PTA PE는 지분을 매각하여 투자금을 회수한다.",
-    "company": "한국펀드파트너스",
-    "acquirer": "프리미어파트너스",
-    "type": "acq",
-    "tags": [
-      "acq"
-    ],
-    "ev": "6600억원",
-    "deal_stage": "계약",
-    "url": "https://biz.chosun.com/stock/stock_general/2026/11/25/ITMFQCMSPZEM3ETZG2H6A2BQUY/?utm_source=naver&utm_medium=original&utm_campaign=biz",
     "date": "2026.11.25"
   }
 ]
