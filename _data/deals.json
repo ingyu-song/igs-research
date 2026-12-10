@@ -1,5 +1,187 @@
 [
   {
+    "title": "김동선 햄버거 '파이브가이즈', 350억에 매각",
+    "summary": "사모펀드(PEF) 운용사 H&Q코리아가 파이브가이즈 국내 운영사인 에프지코리아의 구주 및 전환우선주를 인수하며 투자 및 경영에 참여한다.",
+    "company": "에프지코리아",
+    "acquirer": "H&Q코리아",
+    "type": "acq",
+    "tags": [
+      "acq"
+    ],
+    "ev": "523억원",
+    "deal_stage": "계약",
+    "url": "http://www.4th.kr/news/articleView.html?idxno=2123939",
+    "date": "2026.12.10"
+  },
+  {
+    "title": "한화갤러리아, 파이브가이즈 경영권 350억원에 매각…H&Q코리아 새 주인...",
+    "summary": "한화갤러리아가 에프지코리아(파이브가이즈 국내 법인)의 경영권을 사모투자펀드 운용사 H&Q코리아에 매각하며, 구주 매입과 신규 자본 투입을 합산한 거래 규모는 약 523억원이다.",
+    "company": "에프지코리아",
+    "acquirer": "H&Q코리아",
+    "type": "acq",
+    "tags": [
+      "acq"
+    ],
+    "ev": "523억원",
+    "deal_stage": "계약",
+    "url": "https://www.jemin.com/news/articleView.html?idxno=851202",
+    "date": "2026.12.10"
+  },
+  {
+    "title": "김동선표 파이브가이즈 새 주인 찾았다…한화갤러리아, 350억원에 매각",
+    "summary": "한화갤러리아가 미국 햄버거 브랜드 파이브가이즈의 국내 운영사인 에프지코리아의 경영권을 사모펀드(PEF) 운용사 H&Q코리아에 350억원에 매각했다.",
+    "company": "에프지코리아",
+    "acquirer": "H&Q코리아",
+    "type": "acq",
+    "tags": [
+      "acq"
+    ],
+    "ev": "350억원",
+    "deal_stage": "완료",
+    "url": "https://www.ddaily.co.kr/page/view/2026121020161027109",
+    "date": "2026.12.10"
+  },
+  {
+    "title": "한화갤러리아, 파이브가이즈 운영사 350억원에 매각…지분 9% 남긴다",
+    "summary": "한화갤러리아가 파이브가이즈 국내 운영사인 에프지코리아의 경영권 지분을 사모펀드 운용사 H&Q코리아의 SPC인 에프지아시아홀딩스에 약 350억원에 매각한다.",
+    "company": "에프지코리아",
+    "acquirer": "H&Q코리아",
+    "type": "exit",
+    "tags": [
+      "exit"
+    ],
+    "ev": "350억원",
+    "deal_stage": "계약",
+    "url": "https://daily.hankooki.com/news/articleView.html?idxno=1434449",
+    "date": "2026.12.10"
+  },
+  {
+    "title": "코오롱인더스트리, 전자재료 사업 2208억원에 매각…IMM PE와 본계약 체...",
+    "summary": "코오롱인더스트리가 전자재료 사업부문(중국 혜주법인 지분 전량 및 스페셜티 사업본부 DFR·OC)을 사모펀드 운용사 IMM PE에 2208억원에 매각하는 본계약을 체결했다.",
+    "company": "코오롱인더스트리",
+    "acquirer": "IMM프라이빗에쿼티",
+    "type": "exit",
+    "tags": [
+      "exit"
+    ],
+    "ev": "2208억원",
+    "deal_stage": "계약",
+    "url": "https://www.ziksir.com/news/articleView.html?idxno=156585",
+    "date": "2026.12.10"
+  },
+  {
+    "title": "[마켓인]IMM PE, 반도체 소부장 투자 속도…코오롱인더 소재 사업 인수",
+    "summary": "국내 사모펀드(PEF) 운용사 IMM프라이빗에쿼티(IMM PE)가 코오롱인더스트리의 반도체 및 디스플레이 소재 사업부를 카브아웃 방식으로 인수하는 거래를 추진한다.",
+    "company": "코오롱인더스트리",
+    "acquirer": "IMM프라이빗에쿼티",
+    "type": "acq",
+    "tags": [
+      "acq"
+    ],
+    "ev": null,
+    "deal_stage": "협상",
+    "url": "https://www.edaily.co.kr/News/Read?newsId=04313206645677208&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+    "date": "2026.12.10"
+  },
+  {
+    "title": "코오롱인더, 디스플레이·반도체 소재 사업부 IMM PE에 2208억에 매각",
+    "summary": "코오롱인더스트리가 디스플레이 및 반도체 소재 사업부를 사모펀드 운용사 IMM프라이빗에쿼티(IMM PE)에 2208억 원에 매각하는 계약을 체결함.",
+    "company": "코오롱인더스트리",
+    "acquirer": "IMM프라이빗에쿼티",
+    "type": "exit",
+    "tags": [
+      "exit"
+    ],
+    "ev": "2208억원",
+    "deal_stage": "계약",
+    "url": "https://www.hankyung.com/article/202612102803r",
+    "date": "2026.12.10"
+  },
+  {
+    "title": "IMM PE, 코오롱 소재 사업부 인수…SPA 체결 [시그널]",
+    "summary": "사모펀드(PEF) 운용사 IMM프라이빗에쿼티(PE)가 코오롱인더스트리의 디스플레이 코팅액 및 반도체 소재 사업부를 인수하는 주식매매계약(SPA)을 체결했다.",
+    "company": "코오롱인더스트리",
+    "acquirer": "IMM프라이빗에쿼티",
+    "type": "acq",
+    "tags": [
+      "acq"
+    ],
+    "ev": null,
+    "deal_stage": "계약",
+    "url": "https://www.sedaily.com/article/20125378?ref=naver",
+    "date": "2026.12.10"
+  },
+  {
+    "title": "한화갤러리아, 파이브가이즈 경영권 350억원에 매각…지분 9% 유지",
+    "summary": "한화갤러리아가 미국 버거 브랜드 파이브가이즈를 운영하는 에프지코리아의 경영권을 사모펀드(PEF) 운용사 H&Q코리아에 350억원에 매각하는 계약을 체결했다.",
+    "company": "에프지코리아",
+    "acquirer": "H&Q에쿼티파트너스",
+    "type": "acq",
+    "tags": [
+      "acq"
+    ],
+    "ev": "350억원",
+    "deal_stage": "계약",
+    "url": "https://www.ajunews.com/view/20261210180546231",
+    "date": "2026.12.10"
+  },
+  {
+    "title": "코오롱인더, IMM PE에 2208억 규모 전자재료 사업 매각",
+    "summary": "코오롱인더스트리가 스페셜티 사업본부 내 전자재료 사업부문과 관련 지분을 사모펀드 운용사 IMM프라이빗에쿼티(IMM PE)에 2208억 원 규모로 매각하는 본계약을 체결했다.",
+    "company": "코오롱인더스트리",
+    "acquirer": "IMM프라이빗에쿼티",
+    "type": "exit",
+    "tags": [
+      "exit"
+    ],
+    "ev": "2208억원",
+    "deal_stage": "계약",
+    "url": "https://www.m-i.kr/news/articleView.html?idxno=2029752",
+    "date": "2026.12.10"
+  },
+  {
+    "title": "코오롱인더, 전자재료 2208억에 매각…‘고부가 소재’ 집중",
+    "summary": "코오롱인더스트리가 전자재료 사업을 사모펀드 운용사 IMM프라이빗에쿼티(IMM PE)에 2208억원에 매각하는 계약을 체결했다.",
+    "company": "코오롱인더스트리",
+    "acquirer": "IMM프라이빗에쿼티",
+    "type": "exit",
+    "tags": [
+      "exit"
+    ],
+    "ev": "2208억원",
+    "deal_stage": "계약",
+    "url": "http://www.newstomato.com/ReadNews.aspx?no=1323816&inflow=N",
+    "date": "2026.12.10"
+  },
+  {
+    "title": "코오롱인더, 범용 전자재료 사업부문 2200억에 사모펀드에 매각",
+    "summary": "코오롱인더스트리가 범용 전자재료 사업부문 및 관련 지분을 2200억원에 사모펀드에 매각하는 안을 이사회에서 승인했다.",
+    "company": "코오롱인더스트리",
+    "acquirer": "사모펀드",
+    "type": "exit",
+    "tags": [
+      "exit"
+    ],
+    "ev": "2200억원",
+    "deal_stage": "계약",
+    "url": "https://www.livebiz.today/news/articleView.html?idxno=207480",
+    "date": "2026.12.10"
+  },
+  {
+    "title": "파이브가이즈 3년 만에 손 떼는 김동선…한화갤러리아, 사업재편 속도",
+    "summary": "한화갤러리아가 사모펀드(PEF) 운용사 H&Q에 파이브가이즈를 운영하는 에프지코리아 지분을 매각하고 경영권을 넘긴다.",
+    "company": "에프지코리아",
+    "acquirer": "H&Q",
+    "type": "acq",
+    "tags": [
+      "acq"
+    ],
+    "ev": "173억원",
+    "deal_stage": "계약",
+    "url": "https://dealsite.co.kr/articles/174480",
+    "date": "2026.12.10"
+  },
+  {
     "title": "코오롱, '코오롱티슈진' 1000억 규모 유상증자에 참여",
     "summary": "IMM크레딧앤솔루션이 파이프솔루션7호를 통해 코오롱티슈진의 1000억원 규모 교환사채(유상증자 연계 구조)를 인수하는 딜.",
     "company": "코오롱티슈진",
@@ -1216,187 +1398,5 @@
     "deal_stage": "완료",
     "url": "https://www.sedaily.com/article/20119901?ref=naver",
     "date": "2026.11.27"
-  },
-  {
-    "title": "맥쿼리운용, 화성코스메틱·나우코스 지분 전량 인수",
-    "summary": "글로벌 사모펀드(PEF) 운용사 맥쿼리자산운용이 PEF를 통해 화장품 ODM 기업 화성코스메틱과 나우코스의 지분을 어펄머캐피탈로부터 인수 완료한 거래.",
-    "company": "화성코스메틱, 나우코스",
-    "acquirer": "맥쿼리자산운용",
-    "type": "acq",
-    "tags": [
-      "acq"
-    ],
-    "ev": null,
-    "deal_stage": "완료",
-    "url": "https://www.g-enews.com/view.php?ud=202611271519323576153ddfb15a_1",
-    "date": "2026.11.27"
-  },
-  {
-    "title": "맥쿼리, 화성코스메틱·나우코스 인수 완료… 어펄마는 투자금 2배 회수",
-    "summary": "맥쿼리가 화성코스메틱과 나우코스를 인수 완료했으며, 매도자인 사모펀드 어펄마캐피탈은 이번 거래를 통해 투자금의 약 2배를 회수하는 엑싯에 성공했다.",
-    "company": "화성코스메틱, 나우코스",
-    "acquirer": "맥쿼리",
-    "type": "exit",
-    "tags": [
-      "exit"
-    ],
-    "ev": null,
-    "deal_stage": "완료",
-    "url": "https://biz.chosun.com/stock/stock_general/2026/11/27/MBLZEFLQENCR3NKPPQLO456P3Y/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-    "date": "2026.11.27"
-  },
-  {
-    "title": "홈플러스 또 셧다운...사모펀드 규제는 제자리",
-    "summary": "홈플러스가 매각 주관사를 통해 부동산 개발업체(디벨로퍼) 중심의 컨소시엄으로부터 인수의향서(LOI)를 받으며 매각을 추진 중이다.",
-    "company": "홈플러스",
-    "acquirer": "부동산 개발업체(디벨로퍼) 중심의 컨소시엄",
-    "type": "strategic",
-    "tags": [
-      "strategic"
-    ],
-    "ev": null,
-    "deal_stage": "협상",
-    "url": "http://www.00news.co.kr/news/articleView.html?idxno=108402",
-    "date": "2026.11.27"
-  },
-  {
-    "title": "현대LNG해운, 결국 인니에 팔렸다···'에너지 안보' 시험대 오른 K해운",
-    "summary": "국내 사모펀드가 보유했던 현대LNG해운의 인도네시아 기업으로의 매각이 완료되며 PE 엑싯 딜이 성사되었다.",
-    "company": "현대LNG해운",
-    "acquirer": null,
-    "type": "exit",
-    "tags": [
-      "exit"
-    ],
-    "ev": null,
-    "deal_stage": "완료",
-    "url": "https://www.seoulfn.com/news/articleView.html?idxno=644138",
-    "date": "2026.11.27"
-  },
-  {
-    "title": "맥쿼리, '색조·스킨케어' 한 지붕에…2500억 매출 플랫폼 확보 [fn마켓워...",
-    "summary": "맥쿼리자산운용의 사모펀드가 화성코스메틱과 나우코스의 지분 100% 인수를 완료한 PE 기업 인수 거래이다.",
-    "company": "화성코스메틱, 나우코스",
-    "acquirer": "맥쿼리자산운용",
-    "type": "acq",
-    "tags": [
-      "acq"
-    ],
-    "ev": null,
-    "deal_stage": "완료",
-    "url": "https://www.fnnews.com/news/202611271417103309",
-    "date": "2026.11.27"
-  },
-  {
-    "title": "[범한메카텍 IPO] 최대 수혜자 범한산업, 공모서 보유주식 더 판다",
-    "summary": "범한산업이 올해 5월 산은캐피탈, 제이앤알파, 브이엘구스타프 PEF 등 재무적투자자(FI)에게 범한메카텍 지분 26.83%를 매각하는 딜이 완료되었다.",
-    "company": "범한메카텍",
-    "acquirer": "산은캐피탈, 제이앤알파, 브이엘구스타프 PEF",
-    "type": "sec",
-    "tags": [
-      "sec"
-    ],
-    "ev": null,
-    "deal_stage": "완료",
-    "url": "https://www.the-stock.kr/news/articleView.html?idxno=33942",
-    "date": "2026.11.27"
-  },
-  {
-    "title": "[단독] SK '리밸런싱 마지막 퍼즐' 팜테코 소수지분 매각…맥쿼리·베인...",
-    "summary": "SK는 리밸런싱 전략의 일환으로 팜테코의 소수 지분 매각을 추진하고 있으며, 맥쿼리 및 베인과 같은 FI들이 바이아웃, 소수 지분 인수 등 다양한 방식으로 딜을 제안하며 인수 후보로 거론되고 있다.",
-    "company": "팜테코",
-    "acquirer": "맥쿼리, 베인",
-    "type": "exit",
-    "tags": [
-      "exit"
-    ],
-    "ev": null,
-    "deal_stage": "협상",
-    "url": "https://www.hankyung.com/article/202611250655r",
-    "date": "2026.11.27"
-  },
-  {
-    "title": "'4조대어' SK팜테코, 소수지분 매각 본격화",
-    "summary": "SK가 자회사 SK팜테코의 소수 지분 매각을 추진하며, 대형 사모펀드(PEF) 운용사들이 재무적투자자(FI)로 검토되는 지분 투자(acq) 딜이다.",
-    "company": "SK팜테코",
-    "acquirer": "사모펀드",
-    "type": "acq",
-    "tags": [
-      "acq"
-    ],
-    "ev": null,
-    "deal_stage": "협상",
-    "url": "https://www.mk.co.kr/article/12219648",
-    "date": "2026.11.26"
-  },
-  {
-    "title": "[속보] JYP 박진영 다음 ‘넘버2’ 미국 큰손 등극···1128억 쓸어담아",
-    "summary": "미국 큰손이 창업주 도용환 회장의 지분을 인수하여 사모펀드 운용사 스틱인베스트먼트의 최대주주가 되었으며, 딜 규모는 1128억으로 추정된다.",
-    "company": "스틱인베스트먼트",
-    "acquirer": "미국 큰손",
-    "type": "acq",
-    "tags": [
-      "acq"
-    ],
-    "ev": "1128억원",
-    "deal_stage": "완료",
-    "url": "https://sports.khan.co.kr/article/202611261723003?pt=nv",
-    "date": "2026.11.26"
-  },
-  {
-    "title": "다올證, 매각 추진 속 저축銀 지분 222억 추가 취득…무슨 거래?",
-    "summary": "다올투자증권은 경영권 매각을 추진 중이며, DB손해보험, 유진그룹, LF그룹, JB금융지주, 사모펀드(PEF) 등이 잠재적 인수 후보로 검토되고 있는 전략적 M&A 딜이다.",
-    "company": "다올투자증권",
-    "acquirer": "DB손해보험, 유진그룹, LF그룹, JB금융지주, 사모펀드(PEF)",
-    "type": "strategic",
-    "tags": [
-      "strategic"
-    ],
-    "ev": null,
-    "deal_stage": "협상",
-    "url": "https://www.ezyeconomy.com/news/articleView.html?idxno=242252",
-    "date": "2026.11.26"
-  },
-  {
-    "title": "[카리플렉스 M&A] 이상호 믿고 입찰 건너뛴 DL…KKR 한앤 제친 글랜우드",
-    "summary": "글랜우드PE가 카리플렉스 인수를 위해 인수의향서(LOI)를 접수하고 단독 협상 끝에 구속력 있는 양해각서(MOU)를 체결하며 딜이 추진되고 있다.",
-    "company": "카리플렉스",
-    "acquirer": "글랜우드PE",
-    "type": "acq",
-    "tags": [
-      "acq"
-    ],
-    "ev": null,
-    "deal_stage": "협상",
-    "url": "https://dealsite.co.kr/articles/172799",
-    "date": "2026.11.17"
-  },
-  {
-    "title": "삼성금융 계열 사장단 전원 유임 가닥… 성과주의 원칙 이어간다",
-    "summary": "삼성화재가 글로벌 사모펀드 KKR, 한국투자공사 KIC와 공동으로 영국 특종보험사 캐노피우스의 잔여 지분을 인수하는 PE/M&A 거래.",
-    "company": "캐노피우스",
-    "acquirer": "삼성화재, 콜버그크래비스로버츠(KKR), 한국투자공사(KIC)",
-    "type": "strategic",
-    "tags": [
-      "strategic"
-    ],
-    "ev": null,
-    "deal_stage": "계약",
-    "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261126010010050",
-    "date": "2026.11.25"
-  },
-  {
-    "title": "다올투자증권 매각 추진…이병철 회장 측 지분 28.99% 매물화 수순",
-    "summary": "이병철 회장 측이 보유한 다올투자증권 지분 28.99% 매각을 추진하고 있으며, PEF 운용사 KCGI가 잠재적 인수자로 거론되었으나 현재 인수 계획은 없다고 밝혔다.",
-    "company": "다올투자증권",
-    "acquirer": null,
-    "type": "strategic",
-    "tags": [
-      "strategic"
-    ],
-    "ev": null,
-    "deal_stage": "협상",
-    "url": "https://www.globalepic.co.kr/view.php?ud=2026112517482312237cc35ccc5c_29",
-    "date": "2026.11.25"
   }
 ]
