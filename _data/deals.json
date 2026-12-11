@@ -1,5 +1,117 @@
 [
   {
+    "title": "바이오플러스, 자회사 제이원글로벌 585억에 매각…CB 일부 상환 검토",
+    "summary": "바이오플러스가 자회사 제이원글로벌을 사모펀드(PEF) 운용사 케이스톤파트너스 측에 585억 원에 매각하는 계약을 체결했다.",
+    "company": "제이원글로벌",
+    "acquirer": "케이스톤파트너스",
+    "type": "exit",
+    "tags": [
+      "exit"
+    ],
+    "ev": "585억원",
+    "deal_stage": "계약",
+    "url": "https://www.edaily.co.kr/News/Read?newsId=04001606645677536&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+    "date": "2026.12.11"
+  },
+  {
+    "title": "한화갤러리아, 파이브가이즈 매각…김동선 사업 재편 속도",
+    "summary": "한화갤러리아가 파이브가이즈 국내 운영사인 에프지코리아의 지분 87.13%를 사모펀드 운용사 H&Q코리아에 약 350억원에 매각하는 경영권 매각 계약을 체결했다.",
+    "company": "에프지코리아",
+    "acquirer": "H&Q코리아",
+    "type": "exit",
+    "tags": [
+      "exit"
+    ],
+    "ev": "350억원",
+    "deal_stage": "계약",
+    "url": "https://www.sentv.co.kr/article/view/sentv202612110100",
+    "date": "2026.12.11"
+  },
+  {
+    "title": "[단독] 케이스톤, 필러제조사 ‘제이원글로벌’ 1420억에 인수 [시그널]",
+    "summary": "사모펀드(PEF) 운용사 케이스톤파트너스가 바이오플러스의 자회사인 필러 제조사 제이원글로벌을 1420억 원에 인수하는 계약을 체결했습니다.",
+    "company": "제이원글로벌",
+    "acquirer": "케이스톤파트너스",
+    "type": "acq",
+    "tags": [
+      "acq"
+    ],
+    "ev": "1420억원",
+    "deal_stage": "계약",
+    "url": "https://www.sedaily.com/article/20125746?ref=naver",
+    "date": "2026.12.11"
+  },
+  {
+    "title": "한화갤러리아, 파이브가이즈 경영권 350억에 매각 추진…잔여 지분 공동...",
+    "summary": "한화갤러리아가 파이브가이즈를 운영하는 에프지코리아의 경영권 주식을 사모펀드 운용사 H&Q코리아 측에 약 350억원에 매각하는 계약을 체결함.",
+    "company": "에프지코리아",
+    "acquirer": "H&Q코리아",
+    "type": "exit",
+    "tags": [
+      "exit"
+    ],
+    "ev": "350억원",
+    "deal_stage": "계약",
+    "url": "https://sateconomy.co.kr/news/view/1065590356531819",
+    "date": "2026.12.11"
+  },
+  {
+    "title": "코오롱인더스트리, 전자재료 사업 2208억원에 매각…고부가 핵심사업에...",
+    "summary": "코오롱인더스트리가 전자재료 사업부문을 사모펀드 운용사 IMM프라이빗에쿼티(IMM PE)에 2208억원에 매각하는 본계약을 체결했다.",
+    "company": "코오롱인더스트리",
+    "acquirer": "IMM프라이빗에쿼티",
+    "type": "acq",
+    "tags": [
+      "acq"
+    ],
+    "ev": "2208억원",
+    "deal_stage": "계약",
+    "url": "http://www.thefirstmedia.net/news/articleView.html?idxno=216199",
+    "date": "2026.12.11"
+  },
+  {
+    "title": "대기업 떠나고 사모펀드 채운다…5조 햄버거 지형 변화 빨라졌다",
+    "summary": "사모펀드 운용사 H&Q코리아가 한화갤러리아가 보유한 에프지코리아의 지분을 약 350억원에 인수하고 유상증자에 참여했다.",
+    "company": "에프지코리아",
+    "acquirer": "H&Q코리아",
+    "type": "acq",
+    "tags": [
+      "acq"
+    ],
+    "ev": "350억원",
+    "deal_stage": "완료",
+    "url": "https://www.newsway.co.kr/news/view?ud=2026121115453137262",
+    "date": "2026.12.11"
+  },
+  {
+    "title": "한화 3남이 들여온 ‘파이브가이즈’…3년 반 만에 사모펀드로",
+    "summary": "국내 사모펀드(PEF) 운용사 H&Q코리아가 한화갤러리아 자회사이자 파이브가이즈 국내 운영사인 에프지코리아의 지분과 유상증자 참여를 통해 경영권을 인수하는 거래를 추진한다.",
+    "company": "에프지코리아",
+    "acquirer": "H&Q코리아",
+    "type": "acq",
+    "tags": [
+      "acq"
+    ],
+    "ev": null,
+    "deal_stage": "계약",
+    "url": "https://www.mk.co.kr/article/12231907",
+    "date": "2026.12.11"
+  },
+  {
+    "title": "코오롱인더, 전자재료 사업 2208억원에 IMM PE로 넘긴다",
+    "summary": "코오롱인더스트리가 반도체 패키지와 디스플레이용 전자재료 사업을 2208억원에 사모펀드(PEF) 운용사인 IMM프라이빗에쿼티에 매각하기로 했다.",
+    "company": "코오롱인더스트리",
+    "acquirer": "IMM프라이빗에쿼티",
+    "type": "acq",
+    "tags": [
+      "acq"
+    ],
+    "ev": "2208억원",
+    "deal_stage": "계약",
+    "url": "https://www.thelec.kr/news/articleView.html?idxno=66676",
+    "date": "2026.12.11"
+  },
+  {
     "title": "김동선 햄버거 '파이브가이즈', 350억에 매각",
     "summary": "사모펀드(PEF) 운용사 H&Q코리아가 파이브가이즈 국내 운영사인 에프지코리아의 구주 및 전환우선주를 인수하며 투자 및 경영에 참여한다.",
     "company": "에프지코리아",
@@ -1285,118 +1397,6 @@
     "ev": "1조원대",
     "deal_stage": "계약",
     "url": "https://www.mt.co.kr/stock/2026/11/27/2026112714130336337",
-    "date": "2026.11.27"
-  },
-  {
-    "title": "맥쿼리운용, 화장품 ODM '화성코스메틱·나우코스' 지분 100% 확보",
-    "summary": "맥쿼리자산운용이 자사가 운용하는 사모펀드를 통해 국내 화장품 제조업자개발생산(ODM) 업체 화성코스메틱과 나우코스의 지분을 각각 100% 인수 완료했다.",
-    "company": "화성코스메틱, 나우코스",
-    "acquirer": "맥쿼리자산운용",
-    "type": "acq",
-    "tags": [
-      "acq"
-    ],
-    "ev": null,
-    "deal_stage": "완료",
-    "url": "https://www.newstopkorea.com/ko-kr/articles/49368",
-    "date": "2026.11.27"
-  },
-  {
-    "title": "[단독] '4000억 자구책' 다원시스, 결국 신사옥까지 묶어 2100억 매각",
-    "summary": "다원시스가 자구책 일환으로 신사옥을 포함한 2,100억원 규모의 자산 매각을 추진하며, 한 사모펀드가 인수를 제안했으나 기대가에 미치지 못해 협상이 진행 중이다.",
-    "company": "다원시스",
-    "acquirer": "사모펀드",
-    "type": "acq",
-    "tags": [
-      "acq"
-    ],
-    "ev": "2100억",
-    "deal_stage": "협상",
-    "url": "http://www.fieldnews.kr/news/articleView.html?idxno=33486",
-    "date": "2026.11.27"
-  },
-  {
-    "title": "맥쿼리자산운용, 화성코스메틱·나우코스 인수 완료",
-    "summary": "맥쿼리자산운용이 운용 중인 PEF를 통해 화성코스메틱과 나우코스의 지분 100% 인수를 완료했다.",
-    "company": "화성코스메틱, 나우코스",
-    "acquirer": "맥쿼리자산운용",
-    "type": "acq",
-    "tags": [
-      "acq"
-    ],
-    "ev": "null",
-    "deal_stage": "완료",
-    "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=508914",
-    "date": "2026.11.27"
-  },
-  {
-    "title": "맥쿼리자산운용, 화장품 ODM 업체 화성코스메틱·나우코스 지분 전량 인...",
-    "summary": "글로벌 사모펀드(PEF) 운용사 맥쿼리자산운용이 화장품 ODM 기업인 화성코스메틱과 나우코스의 지분 전량을 인수하는 거래를 완료했다.",
-    "company": "화성코스메틱, 나우코스",
-    "acquirer": "맥쿼리자산운용",
-    "type": "acq",
-    "tags": [
-      "acq"
-    ],
-    "ev": null,
-    "deal_stage": "완료",
-    "url": "https://www.livebiz.today/news/articleView.html?idxno=206991",
-    "date": "2026.11.27"
-  },
-  {
-    "title": "[CEO레이더] 윤재승 대웅제약 CVO② 분할·합병으로 커진 가족회사···...",
-    "summary": "IMM PE와 미국계 사모펀드 TA어소시에이츠가 코스닥 상장사 시지메드텍 관련 인수를 논의했으나 협상이 결렬된 PE 인수 거래.",
-    "company": "시지메드텍",
-    "acquirer": "IMM PE, TA어소시에이츠",
-    "type": "acq",
-    "tags": [
-      "acq"
-    ],
-    "ev": null,
-    "deal_stage": "협상",
-    "url": "https://www.globale.co.kr/news/articleView.html?idxno=41886",
-    "date": "2026.11.27"
-  },
-  {
-    "title": "맥쿼리자산운용, '화장품 ODM' 화성코스메틱·나우코스 인수",
-    "summary": "글로벌 사모펀드 운용사 맥쿼리자산운용이 운용 중인 PEF를 통해 국내 화장품 ODM 기업인 화성코스메틱과 나우코스의 지분 100% 인수를 완료했다.",
-    "company": "화성코스메틱, 나우코스",
-    "acquirer": "맥쿼리자산운용",
-    "type": "acq",
-    "tags": [
-      "acq"
-    ],
-    "ev": null,
-    "deal_stage": "완료",
-    "url": "https://biz.sbs.co.kr/article_hub/20000349407?division=NAVER",
-    "date": "2026.11.27"
-  },
-  {
-    "title": "에이피알 대표 김병훈 '닮은꼴 창업자' 유경화와 동행, 닥터멜락신 '제...",
-    "summary": "에이피알이 브랜드501의 지분 87.3%를 약 3900억 원에 인수하는 계약을 체결하며, 브랜드501이 에이피알의 연결 자회사로 편입되는 전략적 M&A 딜이다.",
-    "company": "브랜드501",
-    "acquirer": "에이피알",
-    "type": "strategic",
-    "tags": [
-      "strategic"
-    ],
-    "ev": "3900억원",
-    "deal_stage": "계약",
-    "url": "https://www.businesspost.co.kr/BP?command=article_view&num=453127",
-    "date": "2026.11.27"
-  },
-  {
-    "title": "맥쿼리, 화성코스메틱·나우코스 인수 완료…“글로벌 ODM 추진” [시그...",
-    "summary": "글로벌 사모펀드(PEF) 운용사 맥쿼리자산운용이 화장품 ODM 업체인 화성코스메틱과 나우코스의 지분 100% 인수를 완료했다.",
-    "company": "화성코스메틱, 나우코스",
-    "acquirer": "맥쿼리자산운용",
-    "type": "acq",
-    "tags": [
-      "acq"
-    ],
-    "ev": null,
-    "deal_stage": "완료",
-    "url": "https://www.sedaily.com/article/20119901?ref=naver",
     "date": "2026.11.27"
   }
 ]
