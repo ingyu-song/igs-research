@@ -1,5 +1,61 @@
 [
   {
+    "title": "나란히 미국 버거 들여왔는데…쉐이크쉑과 파이브가이즈의 다른 길",
+    "summary": "사모펀드(PEF) 운용사 H&Q코리아가 파이브가이즈 국내 운영사인 에프지코리아의 경영권을 인수하고 추가 투자를 진행한다.",
+    "company": "에프지코리아",
+    "acquirer": "H&Q코리아",
+    "type": "acq",
+    "tags": [
+      "acq"
+    ],
+    "ev": null,
+    "deal_stage": "계약",
+    "url": "https://www.bloter.net/news/articleView.html?idxno=681165",
+    "date": "2026.12.12"
+  },
+  {
+    "title": "안보심의 넘고 소수주주 보호까지…더존비즈온 인수 이끈 김앤장",
+    "summary": "글로벌 사모펀드 EQT파트너스가 약 1조3000억원을 투자해 더존비즈온의 주요 주주 주식을 매수하는 인수를 성사시켰다.",
+    "company": "더존비즈온",
+    "acquirer": "EQT파트너스",
+    "type": "acq",
+    "tags": [
+      "acq"
+    ],
+    "ev": "1조3000억원",
+    "deal_stage": "완료",
+    "url": "https://www.mt.co.kr/society/2026/12/12/2026120909211097838",
+    "date": "2026.12.12"
+  },
+  {
+    "title": "\"매일 사 먹으면서도 몰랐네\"…한국인 출근길부터 저녁 식탁까지 파고든...",
+    "summary": "졸리비와 사모펀드 엘리베이션에쿼티파트너스가 저가 커피 브랜드 컴포즈커피를 4700억원에 인수하고, 샤브올데이 운영사 지분을 1200억원에 인수했다.",
+    "company": "제이엠컴퍼니",
+    "acquirer": "엘리베이션에쿼티파트너스",
+    "type": "acq",
+    "tags": [
+      "acq"
+    ],
+    "ev": "4700억원",
+    "deal_stage": "완료",
+    "url": "https://view.asiae.co.kr/article/2026121110314830803",
+    "date": "2026.12.12"
+  },
+  {
+    "title": "태국 자본에 팔린 본촌치킨, 싱가포르 재진출에 '무늬만 K치킨' 논란",
+    "summary": "국내 사모펀드 운용사 VIG파트너스가 보유하던 본촌치킨의 경영권을 태국 자본에 매각하며 엑싯을 완료함.",
+    "company": "본촌치킨",
+    "acquirer": "VIG파트너스",
+    "type": "exit",
+    "tags": [
+      "exit"
+    ],
+    "ev": null,
+    "deal_stage": "완료",
+    "url": "https://www.theguru.co.kr/news/article.html?no=110782",
+    "date": "2026.12.12"
+  },
+  {
     "title": "바이오플러스, 자회사 제이원글로벌 585억에 매각…CB 일부 상환 검토",
     "summary": "바이오플러스가 자회사 제이원글로벌을 사모펀드(PEF) 운용사 케이스톤파트너스 측에 585억 원에 매각하는 계약을 체결했다.",
     "company": "제이원글로벌",
@@ -1341,62 +1397,6 @@
     "ev": "1000억원",
     "deal_stage": "협상",
     "url": "https://www.newstopkorea.com/ko-kr/articles/49334",
-    "date": "2026.11.27"
-  },
-  {
-    "title": "이문화 삼성화재 대표, 유임으로 경영 연속성 확보…글벌 보험사 도약...",
-    "summary": "글로벌 사모펀드 KKR과 한국투자공사(KIC)가 글로벌 보험사 캐노피우스의 잔여 지분 60%를 인수하는 PE/M&A 딜을 추진한다.",
-    "company": "캐노피우스",
-    "acquirer": "KKR, 한국투자공사(KIC)",
-    "type": "acq",
-    "tags": [
-      "acq"
-    ],
-    "ev": null,
-    "deal_stage": "계약",
-    "url": "https://www.fntimes.com/html/view.php?ud=2026112715085736639efc5ce4ae_18",
-    "date": "2026.11.27"
-  },
-  {
-    "title": "롯데손보, 19년 만에 간판 바꾼다…내년 7월 '신한손해보험'",
-    "summary": "신한금융지주가 롯데손해보험을 인수함에 따라, 롯데손해보험이 '신한손해보험'으로 사명을 변경하는 통합 작업이 진행 중이다. 이는 JKL파트너스의 롯데손보 매각 후 신한금융으로의 편입 과정의 일환이다.",
-    "company": "롯데손해보험",
-    "acquirer": "신한금융지주",
-    "type": "strategic",
-    "tags": [
-      "strategic"
-    ],
-    "ev": null,
-    "deal_stage": "완료",
-    "url": "https://dealsite.co.kr/articles/173709",
-    "date": "2026.11.27"
-  },
-  {
-    "title": "이문화 삼성화재 대표, 유임으로 경영 연속성 확보…글로벌 보험사 도약...",
-    "summary": "삼성화재가 글로벌 사모펀드 KKR, 한국투자공사(KIC)와 함께 보험사 캐노피우스의 잔여 지분 60%를 인수하기로 결정하며 지분율을 80.6%로 확대하는 전략적 M&A 거래이다.",
-    "company": "캐노피우스",
-    "acquirer": "삼성화재",
-    "type": "strategic",
-    "tags": [
-      "strategic"
-    ],
-    "ev": null,
-    "deal_stage": "계약",
-    "url": "https://www.fntimes.com/html/view.php?ud=2026112715085736639efc5ce4ae_18",
-    "date": "2026.11.27"
-  },
-  {
-    "title": "MBK, 넉 달 전부터 삼성과 협의…1조원대 와콤 공개매수 막전막후",
-    "summary": "MBK파트너스가 일본 와콤의 공개매수를 통해 1조원대 인수를 추진하며 삼성과 협의한 과정에 대한 기사입니다.",
-    "company": "와콤",
-    "acquirer": "MBK파트너스",
-    "type": "acq",
-    "tags": [
-      "acq"
-    ],
-    "ev": "1조원대",
-    "deal_stage": "계약",
-    "url": "https://www.mt.co.kr/stock/2026/11/27/2026112714130336337",
     "date": "2026.11.27"
   }
 ]
