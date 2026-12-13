@@ -1,5 +1,33 @@
 [
   {
+    "title": "매그넘 아이스크림, 비만치료제 열풍에도 자신감…프리미엄 디저트 시장...",
+    "summary": "사모펀드 운용사 블랙스톤과 클레이턴 듀빌리어 앤드 라이스(CD&R)가 유니레버에서 분리된 매그넘 아이스크림 인수를 검토하고 있다.",
+    "company": "매그넘",
+    "acquirer": "블랙스톤, 클레이턴 듀빌리어 앤드 라이스(CD&R)",
+    "type": "acq",
+    "tags": [
+      "acq"
+    ],
+    "ev": "91억 달러",
+    "deal_stage": "협상",
+    "url": "https://www.jemin.com/news/articleView.html?idxno=851697",
+    "date": "2026.12.13"
+  },
+  {
+    "title": "H&Q, 파이브가이즈 인수…직영 강점·일본 진출로 밸류업",
+    "summary": "국내 PEF 운용사 H&Q에쿼티파트너스가 한화갤러리아로부터 파이브가이즈 국내 운영사인 에프지코리아를 인수하는 바이아웃 거래를 추진한다.",
+    "company": "에프지코리아",
+    "acquirer": "H&Q에쿼티파트너스",
+    "type": "acq",
+    "tags": [
+      "acq"
+    ],
+    "ev": null,
+    "deal_stage": "협상",
+    "url": "https://www.newstopkorea.com/ko-kr/articles/49666",
+    "date": "2026.12.11"
+  },
+  {
     "title": "나란히 미국 버거 들여왔는데…쉐이크쉑과 파이브가이즈의 다른 길",
     "summary": "사모펀드(PEF) 운용사 H&Q코리아가 파이브가이즈 국내 운영사인 에프지코리아의 경영권을 인수하고 추가 투자를 진행한다.",
     "company": "에프지코리아",
@@ -1369,34 +1397,6 @@
     "ev": null,
     "deal_stage": "협상",
     "url": "https://www.bloter.net/news/articleView.html?idxno=679879",
-    "date": "2026.11.27"
-  },
-  {
-    "title": "맥쿼리, K-ODM 베팅…화성·나우코스 3000억 딜 클로징",
-    "summary": "맥쿼리가 K-뷰티 ODM 기업인 화성과 나우코스를 총 3000억원에 인수하는 딜을 완료했다.",
-    "company": "화성, 나우코스",
-    "acquirer": "맥쿼리",
-    "type": "acq",
-    "tags": [
-      "acq"
-    ],
-    "ev": "3000억원",
-    "deal_stage": "완료",
-    "url": "https://www.bloter.net/news/articleView.html?idxno=679878",
-    "date": "2026.11.27"
-  },
-  {
-    "title": "자본잠식 아이티엠반도체, 에이치PE ‘구원투수’ 등판하나",
-    "summary": "자본잠식 상태의 아이티엠반도체가 국내 사모펀드 운용사 에이치프라이빗에쿼티로부터 1000억원 규모의 신주 발행을 통한 투자를 추진하는 PEF의 기업 인수 딜이다.",
-    "company": "아이티엠반도체",
-    "acquirer": "에이치프라이빗에쿼티",
-    "type": "acq",
-    "tags": [
-      "acq"
-    ],
-    "ev": "1000억원",
-    "deal_stage": "협상",
-    "url": "https://www.newstopkorea.com/ko-kr/articles/49334",
     "date": "2026.11.27"
   }
 ]
