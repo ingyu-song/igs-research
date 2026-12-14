@@ -1,5 +1,61 @@
 [
   {
+    "title": "M&A 시장이 바뀌었다...'경영권 웃돈' 개미도 받는 시대",
+    "summary": "사모펀드 운용사 스틱인베스트먼트와 미리캐피탈 컨소시엄이 최은영 회장 일가의 지분을 인수한 유수홀딩스의 경영권 인수 거래 건이다.",
+    "company": "유수홀딩스",
+    "acquirer": "스틱인베스트먼트·미리캐피탈 컨소시엄",
+    "type": "acq",
+    "tags": [
+      "acq"
+    ],
+    "ev": null,
+    "deal_stage": "계약",
+    "url": "https://www.edaily.co.kr/News/Read?newsId=04014726645678520&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+    "date": "2026.12.14"
+  },
+  {
+    "title": "[마켓H] 유수홀딩스, 공개매수가 2배에 전량 매수까지…상한가 직행",
+    "summary": "사모펀드(PEF) 운용사 스틱인베스트먼트가 공개매수와 지분 인수를 통해 유수홀딩스 지분 100%를 확보하고 상장폐지를 추진하는 바이아웃 거래이다.",
+    "company": "유수홀딩스",
+    "acquirer": "스틱인베스트먼트",
+    "type": "acq",
+    "tags": [
+      "acq"
+    ],
+    "ev": null,
+    "deal_stage": "계약",
+    "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=893913",
+    "date": "2026.12.14"
+  },
+  {
+    "title": "싼 맛에 타던 비행기였는데…저가항공의 반란이 시작됐다",
+    "summary": "사모펀드 운용사인 VIG파트너스가 이스타항공에 이어 에어프레미아 경영권 인수를 추진하며 양사 노선을 연계한 사업 확장을 노리고 있다.",
+    "company": "에어프레미아",
+    "acquirer": "VIG파트너스",
+    "type": "acq",
+    "tags": [
+      "acq"
+    ],
+    "ev": null,
+    "deal_stage": "협상",
+    "url": "https://www.hankyung.com/article/2026121491881",
+    "date": "2026.12.14"
+  },
+  {
+    "title": "스틱, 알짜 싸이버로지텍 IPO 대신 장기투자",
+    "summary": "국내 PEF 운용사 스틱인베스트먼트가 유수홀딩스를 인수한 뒤 상장폐지를 추진하고 자회사 싸이버로지텍에 대한 장기 투자를 도모하는 경영권 인수 딜이다.",
+    "company": "유수홀딩스",
+    "acquirer": "스틱인베스트먼트",
+    "type": "acq",
+    "tags": [
+      "acq"
+    ],
+    "ev": null,
+    "deal_stage": "협상",
+    "url": "https://www.mk.co.kr/article/12233937",
+    "date": "2026.12.14"
+  },
+  {
     "title": "매그넘 아이스크림, 비만치료제 열풍에도 자신감…프리미엄 디저트 시장...",
     "summary": "사모펀드 운용사 블랙스톤과 클레이턴 듀빌리어 앤드 라이스(CD&R)가 유니레버에서 분리된 매그넘 아이스크림 인수를 검토하고 있다.",
     "company": "매그넘",
@@ -1342,61 +1398,5 @@
     "deal_stage": "계약",
     "url": "https://www.mt.co.kr/culture/2026/11/30/2026113016281432794",
     "date": "2026.11.30"
-  },
-  {
-    "title": "롯데관광개발, 나인앤컴퍼니 PEF에 400억원 출자… VIP 콘텐츠 확충",
-    "summary": "롯데관광개발이 나인앤컴퍼니의 경영권 지분을 인수한 사모펀드(PEF)에 유한책임사원(LP)으로 400억원을 출자하며 참여하는 딜.",
-    "company": "나인앤컴퍼니",
-    "acquirer": "나인앤컴퍼니 PEF",
-    "type": "acq",
-    "tags": [
-      "acq"
-    ],
-    "ev": "400억원",
-    "deal_stage": "계약",
-    "url": "https://biz.chosun.com/distribution/channel/2026/11/30/KL5FC4OSMRET3GVBK6HKK2Y7AA/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-    "date": "2026.11.30"
-  },
-  {
-    "title": "[Invest]부산EP, 넥스플렉스 계약금 납입 완료…잔여 대금 조달은 유동적",
-    "summary": "PEF 운용사 부산에쿼티파트너스(부산EP)가 넥스플렉스 인수를 위한 계약금을 납입했으나, 잔여 대금 조달 구조가 여전히 유동적인 PEF의 기업 인수 거래 동향 기사.",
-    "company": "넥스플렉스",
-    "acquirer": "부산에쿼티파트너스",
-    "type": "acq",
-    "tags": [
-      "acq"
-    ],
-    "ev": null,
-    "deal_stage": "계약",
-    "url": "https://www.investchosun.com/site/data/html_dir/2026/11/30/2026113080169.html",
-    "date": "2026.11.30"
-  },
-  {
-    "title": "K뷰티, '색조 전쟁'...수출 10%대 새 승부처",
-    "summary": "아시아 투자 전문 사모펀드 운용사 액사이트가 색조 ODM '화성코스메틱'과 스킨케어 ODM '나우코스'를 인수하며 한국 첫 투자를 단행했다.",
-    "company": "화성코스메틱, 나우코스",
-    "acquirer": "액사이트",
-    "type": "acq",
-    "tags": [
-      "acq"
-    ],
-    "ev": null,
-    "deal_stage": "완료",
-    "url": "http://www.metroseoul.co.kr/article/20261130500552",
-    "date": "2026.11.30"
-  },
-  {
-    "title": "[김동선의 뉴한화] 타임월드 못 판 갤러리아…명품관 재건축 '재원 숙제...",
-    "summary": "한화갤러리아가 사모펀드 운용사 H&Q에쿼티파트너스와 에프지코리아 지분 매각을 위한 양해각서(MOU)를 체결했으나, 해당 딜 추진이 지연되고 있다.",
-    "company": "에프지코리아",
-    "acquirer": "H&Q에쿼티파트너스",
-    "type": "exit",
-    "tags": [
-      "exit"
-    ],
-    "ev": null,
-    "deal_stage": "협상",
-    "url": "https://www.bloter.net/news/articleView.html?idxno=679879",
-    "date": "2026.11.27"
   }
 ]
