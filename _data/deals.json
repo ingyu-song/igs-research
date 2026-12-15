@@ -1,5 +1,145 @@
 [
   {
+    "title": "AP시스템, 삼성 반도체 협력사 1300억에 인수",
+    "summary": "반도체·디스플레이 장비 기업 AP시스템이 PEF 운용사 제이앤프라이빗에쿼티와 함께 삼성전자 반도체 협력사인 우익반도체를 1300억원에 공동 인수한다.",
+    "company": "우익반도체",
+    "acquirer": "AP시스템, 제이앤프라이빗에쿼티",
+    "type": "strategic",
+    "tags": [
+      "strategic"
+    ],
+    "ev": "1300억원",
+    "deal_stage": "계약",
+    "url": "https://www.hankyung.com/article/2026121519181",
+    "date": "2026.12.15"
+  },
+  {
+    "title": "[더벨]파이브가이즈 품는 H&Q, 성장자금·회수구조 함께 설계 '눈길'",
+    "summary": "사모투자펀드 운용사 H&Q코리아가 파이브가이즈 국내 운영사인 에프지코리아의 경영권 인수를 추진하며 기존 주주 지분 인수와 함께 회사 신규 성장 자금 투입 구조를 설계했다.",
+    "company": "에프지코리아",
+    "acquirer": "H&Q코리아",
+    "type": "acq",
+    "tags": [
+      "acq"
+    ],
+    "ev": null,
+    "deal_stage": "협상",
+    "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612101647332240102640",
+    "date": "2026.12.15"
+  },
+  {
+    "title": "발전 자산에 꽂힌 노앤PE…SGC그린파워에 2000억 투자 [fn마켓워치]",
+    "summary": "노앤파트너스가 SGC그린파워에 약 2000억원을 투자하여 경영권 인수를 추진하는 거래이다.",
+    "company": "SGC그린파워",
+    "acquirer": "노앤파트너스",
+    "type": "acq",
+    "tags": [
+      "acq"
+    ],
+    "ev": "2000억원",
+    "deal_stage": "협상",
+    "url": "https://www.fnnews.com/news/202612151620299504",
+    "date": "2026.12.15"
+  },
+  {
+    "title": "SGC에너지, SGC그린파워 지분 매각…AI 데이터센터 사업 속도",
+    "summary": "SGC에너지가 발전 자회사인 SGC그린파워 지분을 노앤파트너스가 조성하는 사모펀드(PEF)에 매각하여 AI 데이터센터 사업 확장을 위한 투자 재원을 확보한다.",
+    "company": "에스지씨그린파워",
+    "acquirer": "SGC에너지",
+    "type": "exit",
+    "tags": [
+      "exit"
+    ],
+    "ev": null,
+    "deal_stage": "협상",
+    "url": "https://www.ddaily.co.kr/page/view/2026121516523769668",
+    "date": "2026.12.15"
+  },
+  {
+    "title": "미국발 긴축·AI 우려에 2%대 하락 '5천피' 턱걸이···외국인 3조 '팔자...",
+    "summary": "스틱인베스트먼트와 미리캐피탈이 유수홀딩스의 경영권 인수를 추진하며 공개매수에 나섰다.",
+    "company": "유수홀딩스",
+    "acquirer": "스틱인베스트먼트·미리캐피탈",
+    "type": "acq",
+    "tags": [
+      "acq"
+    ],
+    "ev": null,
+    "deal_stage": "계약",
+    "url": "https://www.seoulfn.com/news/articleView.html?idxno=645883",
+    "date": "2026.12.15"
+  },
+  {
+    "title": "‘블룸에너지 대박’ SKS PE, 이번엔 변압기 ‘찜’…성진종합전기 투자",
+    "summary": "SKS PE가 변압기 제조업체 성진종합전기에 대한 투자를 단행하며 경영권 인수 또는 지분 투자를 추진함.",
+    "company": "성진종합전기",
+    "acquirer": "SKS PE",
+    "type": "acq",
+    "tags": [
+      "acq"
+    ],
+    "ev": null,
+    "deal_stage": "완료",
+    "url": "https://www.mk.co.kr/article/12234753",
+    "date": "2026.12.15"
+  },
+  {
+    "title": "12월 3주 주요 제조업 전망",
+    "summary": "삼성전자가 미국의 모덱서스를 인수하기로 임시 이사회에서 의결함.",
+    "company": "모덱서스",
+    "acquirer": "삼성전자",
+    "type": "strategic",
+    "tags": [
+      "strategic"
+    ],
+    "ev": null,
+    "deal_stage": "계약",
+    "url": "https://www.laborplus.co.kr/news/articleView.html?idxno=42007",
+    "date": "2026.12.15"
+  },
+  {
+    "title": "SKS PE, 성진종합전기에 투자… 美 변압기 생산기지 갖춰 장점",
+    "summary": "SKS PE가 미국 변압기 생산기지를 보유한 성진종합전기가 발행하는 전환사채(CB)와 상환전환우선주(RCPS)를 인수하는 방식으로 투자를 단행했다.",
+    "company": "성진종합전기",
+    "acquirer": "SKS PE",
+    "type": "acq",
+    "tags": [
+      "acq"
+    ],
+    "ev": null,
+    "deal_stage": "계약",
+    "url": "https://www.mk.co.kr/article/12234908",
+    "date": "2026.12.15"
+  },
+  {
+    "title": "[더벨]DL케미칼, 필름 자회사 DL에프엔씨 1000억에 판다",
+    "summary": "DL케미칼이 스페셜티 사업 확대 및 포트폴리오 조정을 위해 필름 자회사 DL에프엔씨를 매각하는 계약을 체결하고 거래 종결을 앞두고 있다.",
+    "company": "디엘에프엔씨",
+    "acquirer": "DL케미칼",
+    "type": "strategic",
+    "tags": [
+      "strategic"
+    ],
+    "ev": "1000억원",
+    "deal_stage": "계약",
+    "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612111700046480102593",
+    "date": "2026.12.15"
+  },
+  {
+    "title": "AP시스템, '메모리 후공정' 우익반도체 인수...900억원",
+    "summary": "AP시스템이 제이앤PE와 함께 메모리 후공정 기업 우익반도체를 900억원에 인수한다.",
+    "company": "우익반도체",
+    "acquirer": "AP시스템, 제이앤PE",
+    "type": "strategic",
+    "tags": [
+      "strategic"
+    ],
+    "ev": "900억원",
+    "deal_stage": "계약",
+    "url": "https://zdnet.co.kr/view/?no=20261215165611",
+    "date": "2026.12.15"
+  },
+  {
     "title": "M&A 시장이 바뀌었다...'경영권 웃돈' 개미도 받는 시대",
     "summary": "사모펀드 운용사 스틱인베스트먼트와 미리캐피탈 컨소시엄이 최은영 회장 일가의 지분을 인수한 유수홀딩스의 경영권 인수 거래 건이다.",
     "company": "유수홀딩스",
@@ -1258,145 +1398,5 @@
     "deal_stage": "계약",
     "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=328275",
     "date": "2026.12.01"
-  },
-  {
-    "title": "베인캐피탈, 타나베파마 亞 사업 매각…주관사에 BofA",
-    "summary": "글로벌 사모펀드 베인캐피탈이 일본 제약사 타나베파마의 아시아 사업부 매각을 추진 중이며, 투자자 인수가 유력한 PE 엑싯 거래입니다.",
-    "company": "타나베파마 아시아 사업부",
-    "acquirer": "베인캐피탈",
-    "type": "exit",
-    "tags": [
-      "exit"
-    ],
-    "ev": null,
-    "deal_stage": "협상",
-    "url": "https://www.mk.co.kr/article/12223139",
-    "date": "2026.12.01"
-  },
-  {
-    "title": "[마켓인]자금 조달 난항에…VIG 유영산업 매각 무산되나",
-    "summary": "PE VIG가 보유한 신발 제조사 유영산업의 매각이 추진 중인 가운데, 인수자로 나선 포컴파트너스의 자금 조달 난항으로 딜 무산 가능성이 제기되고 있다.",
-    "company": "유영산업",
-    "acquirer": "VIG",
-    "type": "exit",
-    "tags": [
-      "exit"
-    ],
-    "ev": null,
-    "deal_stage": "협상",
-    "url": "https://www.edaily.co.kr/News/Read?newsId=04470646645674256&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-    "date": "2026.12.01"
-  },
-  {
-    "title": "유진증권, 3000억원에 다올증권 경영권 인수…2년 내 합병 추진",
-    "summary": "유진증권이 3000억원에 다올투자증권의 경영권을 인수하는 전략적 M&A 딜이 추진되고 있다.",
-    "company": "다올투자증권",
-    "acquirer": "유진증권",
-    "type": "strategic",
-    "tags": [
-      "strategic"
-    ],
-    "ev": "3000억원",
-    "deal_stage": "계약",
-    "url": "https://www.seoul.co.kr/news/economy/securities/2026/12/01/20261201500293?wlog_tag3=naver",
-    "date": "2026.12.01"
-  },
-  {
-    "title": "“회수 후 재투자” SBVA, 노타 CB 254억 인수",
-    "summary": "SBVA 펀드가 노타가 발행하는 254억원 규모의 사모 전환사채(CB)를 인수하며, 이는 SBVA가 노타 지분을 매각한 후 1년여 만에 다시 투자하는 딜이다.",
-    "company": "노타",
-    "acquirer": "SBVA 펀드",
-    "type": "acq",
-    "tags": [
-      "acq"
-    ],
-    "ev": "254억원",
-    "deal_stage": "계약",
-    "url": "https://biz.chosun.com/stock/stock_general/2026/12/01/WEKTRGRKPRBMTGKXKLIFAAJNKI/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-    "date": "2026.12.01"
-  },
-  {
-    "title": "유진투자증권, 다올 지분 50% 인수 계약…2년 내외 합병 추진",
-    "summary": "유진투자증권이 다올투자증권의 경영권 지분 50%를 약 3002억원에 인수하는 주식매매계약(SPA)을 체결했다.",
-    "company": "다올투자증권",
-    "acquirer": "유진투자증권",
-    "type": "strategic",
-    "tags": [
-      "strategic"
-    ],
-    "ev": "3002억원",
-    "deal_stage": "계약",
-    "url": "https://www.koreareport.co.kr/news/articleView.html?idxno=55407",
-    "date": "2026.12.01"
-  },
-  {
-    "title": "IPO '진전 없는' LS MnM, 8,000억원 부담 커진다",
-    "summary": "사모펀드 케이스톤파트너스가 보유했던 LS EV코리아 지분 16%를 LS전선이 489억원에 인수 완료하며, 케이스톤파트너스의 엑싯이 성사되었다.",
-    "company": "LS EV코리아",
-    "acquirer": "케이스톤파트너스",
-    "type": "exit",
-    "tags": [
-      "exit"
-    ],
-    "ev": "489억원",
-    "deal_stage": "완료",
-    "url": "http://www.srtimes.kr/news/articleView.html?idxno=219172",
-    "date": "2026.12.01"
-  },
-  {
-    "title": "롯데관광개발, ‘뷰티·레저’ 펀드에 400억 출자…카지노 고객 연계 추...",
-    "summary": "롯데관광개발이 코스닥 상장사 나인앤컴퍼니의 경영권을 인수한 사모펀드에 400억 원을 출자하여 나인앤컴퍼니의 사업을 자사 카지노 사업과 연계하는 전략적 투자입니다.",
-    "company": "나인앤컴퍼니",
-    "acquirer": "롯데관광개발",
-    "type": "strategic",
-    "tags": [
-      "strategic"
-    ],
-    "ev": "400억 원",
-    "deal_stage": "추진",
-    "url": "https://www.sedaily.com/article/20120872?ref=naver",
-    "date": "2026.11.30"
-  },
-  {
-    "title": "롯데관광개발, 나인앤컴퍼니 인수 PEF에 400억 출자…제주 VIP 유치 총력",
-    "summary": "롯데관광개발이 코스닥 상장사 나인앤컴퍼니의 경영권 지분을 인수한 사모펀드(PEF)에 유한책임사원(LP) 자격으로 400억원을 출자하는 딜.",
-    "company": "나인앤컴퍼니",
-    "acquirer": "사모펀드",
-    "type": "acq",
-    "tags": [
-      "acq"
-    ],
-    "ev": "400억원",
-    "deal_stage": "계약",
-    "url": "https://www.mk.co.kr/article/12221990",
-    "date": "2026.11.30"
-  },
-  {
-    "title": "램리서치 협력사 일신정밀 … 2년 만에 다시 매물로 나와",
-    "summary": "사모펀드 운용사 원익투자파트너스가 인수 2년여 만에 일신정밀의 매각을 추진 중이며, 거래 금액은 1000억원대 초중반에서 논의되고 있는 PE 엑싯 딜이다.",
-    "company": "일신정밀",
-    "acquirer": "원익투자파트너스",
-    "type": "exit",
-    "tags": [
-      "exit"
-    ],
-    "ev": "1000억원대 초중반",
-    "deal_stage": "협상",
-    "url": "https://www.mk.co.kr/article/12221967",
-    "date": "2026.11.30"
-  },
-  {
-    "title": "롯데관광개발, 나인앤컴퍼니 인수펀드에 400억 출자…제주 VIP 공략",
-    "summary": "롯데관광개발이 나인앤컴퍼니의 경영권을 보유한 사모펀드(PEF)에 400억원을 출자하여 나인앤컴퍼니 인수에 간접 참여하고, 제주 VIP 시장을 공략하는 전략적 투자를 진행한다.",
-    "company": "나인앤컴퍼니",
-    "acquirer": "롯데관광개발",
-    "type": "strategic",
-    "tags": [
-      "strategic"
-    ],
-    "ev": "400억원",
-    "deal_stage": "계약",
-    "url": "https://www.mt.co.kr/culture/2026/11/30/2026113016281432794",
-    "date": "2026.11.30"
   }
 ]
