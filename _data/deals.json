@@ -1,5 +1,117 @@
 [
   {
+    "title": "아크앤파트너스, 화장품 패키징 업체 국일특수인쇄 인수",
+    "summary": "사모펀드(PEF) 운용사 아크앤파트너스가 블라인드 펀드를 통해 화장품 패키징 업체 국일특수인쇄를 인수하는 경영권 거래를 완료했다.",
+    "company": "국일특수인쇄",
+    "acquirer": "아크앤파트너스",
+    "type": "acq",
+    "tags": [
+      "acq"
+    ],
+    "ev": null,
+    "deal_stage": "완료",
+    "url": "https://www.donga.com/news/Economy/article/all/20261217/135219226/1",
+    "date": "2026.12.17"
+  },
+  {
+    "title": "스틱인베스트, 1조 펀드 마수걸이…AI 데이터센터 핵심 ‘이온’에 700억...",
+    "summary": "국내 사모펀드(PEF) 운용사 스틱인베스트먼트가 1조원 규모의 블라인드 펀드를 활용해 AI 데이터센터 전력·냉각 솔루션 기업 이온에 신주 및 구주 인수 방식으로 700억원을 투자했다.",
+    "company": "이온",
+    "acquirer": "스틱인베스트먼트",
+    "type": "acq",
+    "tags": [
+      "acq"
+    ],
+    "ev": "700억원",
+    "deal_stage": "완료",
+    "url": "https://www.newstopkorea.com/ko-kr/articles/49796",
+    "date": "2026.12.17"
+  },
+  {
+    "title": "스틱인베스트먼트, AI 데이터센터 인프라 기업 이온에 700억 투자",
+    "summary": "국내 PEF 운용사 스틱인베스트먼트가 국민성장펀드 스케일업 펀드를 통해 AI 데이터센터 인프라 기업 이온의 신주를 인수하며 700억 원 규모의 투자를 단행했다.",
+    "company": "이온",
+    "acquirer": "스틱인베스트먼트",
+    "type": "acq",
+    "tags": [
+      "acq"
+    ],
+    "ev": "700억원",
+    "deal_stage": "계약",
+    "url": "https://www.newsis.com/view/NISX20261217_0003913481",
+    "date": "2026.12.17"
+  },
+  {
+    "title": "스틱인베, 국민성장펀드 첫 투자처로 전력·냉각社 이온 낙점",
+    "summary": "사모펀드(PEF) 운용사 스틱인베스트먼트가 국민성장펀드인 ‘케이스케일업 펀드’의 1호 투자처로 전력·냉각 기업 이온을 낙점하고 신주 및 구주 인수 방식의 투자를 진행한다.",
+    "company": "이온",
+    "acquirer": "스틱인베스트먼트",
+    "type": "acq",
+    "tags": [
+      "acq"
+    ],
+    "ev": null,
+    "deal_stage": "계약",
+    "url": "https://www.mk.co.kr/article/12236676",
+    "date": "2026.12.17"
+  },
+  {
+    "title": "워버그핀커스, 의료기기업체 오버스니치 비상장화 추진…기업가치 7억4...",
+    "summary": "글로벌 사모펀드 운용사 워버그핀커스가 특수목적법인 헤일로 비드코를 통해 심혈관 의료기기 전문기업 오버스니치의 비상장화를 추진한다.",
+    "company": "오버스니치",
+    "acquirer": "워버그핀커스",
+    "type": "acq",
+    "tags": [
+      "acq"
+    ],
+    "ev": "7억4000만달러",
+    "deal_stage": "협상",
+    "url": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632298",
+    "date": "2026.12.17"
+  },
+  {
+    "title": "덩치는 진에어, 이익은 제주항공…LCC 재편 ‘D-90’",
+    "summary": "사모펀드 운용사 VIG파트너스가 AP홀딩스와 타이어뱅크가 보유한 에어프레미아 지분 약 70%를 인수하기 위해 추진 중인 M&A 거래이다.",
+    "company": "에어프레미아",
+    "acquirer": "VIG파트너스",
+    "type": "acq",
+    "tags": [
+      "acq"
+    ],
+    "ev": null,
+    "deal_stage": "협상",
+    "url": "https://www.asiatime.co.kr/article/20261217500348",
+    "date": "2026.12.17"
+  },
+  {
+    "title": "스틱인베, AI 데이터센터 솔루션 기업 이온에 700억 투자…스케일업 펀...",
+    "summary": "국내 사모펀드 운용사 스틱인베스트먼트가 스케일업 펀드를 통해 AI 데이터센터 전력 및 냉각 솔루션 기업 이온에 700억 원을 투자(구주 인수 및 신주 투자 병행)함.",
+    "company": "이온",
+    "acquirer": "스틱인베스트먼트",
+    "type": "acq",
+    "tags": [
+      "acq"
+    ],
+    "ev": "700억원",
+    "deal_stage": "계약",
+    "url": "https://www.etoday.co.kr/news/view/2662249",
+    "date": "2026.12.17"
+  },
+  {
+    "title": "성장엔진 AIDC 떼는 SKB…'매출 5조' 청사진에도 새 먹거리 물음표",
+    "summary": "글로벌 PEF 운용사 KKR과 IMM 컨소시엄이 SK텔레콤으로부터 SK호라이즌 구주 및 신주를 포함해 총 3조 811억원 규모의 지분을 인수하는 거래를 추진한다.",
+    "company": "SK호라이즌",
+    "acquirer": "KKR·IMM 컨소시엄",
+    "type": "acq",
+    "tags": [
+      "acq"
+    ],
+    "ev": "3조811억원",
+    "deal_stage": "계약",
+    "url": "https://www.bloter.net/news/articleView.html?idxno=681619",
+    "date": "2026.12.17"
+  },
+  {
     "title": "기업들, 데이터센터 투자 속도전…'알짜 자산'도 판다",
     "summary": "SGC에너지가 사모펀드 운용사 노앤파트너스에 자산 지분 4%를 2000억원에 매각하는 거래를 발표했다.",
     "company": "SGC에너지",
@@ -1286,117 +1398,5 @@
     "deal_stage": "협상",
     "url": "https://www.newspim.com/news/view/20261204001178",
     "date": "2026.12.05"
-  },
-  {
-    "title": "F&F, 테일러메이드 인수할까...우선 매수권 행사하려면 약 3조8천억 필요",
-    "summary": "F&F가 센트로이드인베스트먼트파트너스가 보유한 테일러메이드의 지분 인수를 위한 우선매수권 행사 여부를 검토 중인 거래 건.",
-    "company": "테일러메이드",
-    "acquirer": "F&F",
-    "type": "strategic",
-    "tags": [
-      "strategic"
-    ],
-    "ev": "3조8천억원",
-    "deal_stage": "협상",
-    "url": "https://www.livebiz.today/news/articleView.html?idxno=207283",
-    "date": "2026.12.04"
-  },
-  {
-    "title": "F&F, 테일러메이드 주식 양도 통지 수령…우선매수권 행사 검토",
-    "summary": "패션기업 F&F가 센트로이드인베스트먼트파트너스가 보유한 테일러메이드 지분 매각과 관련해 주식 양도 통지를 받고 우선매수권 행사 여부를 검토 중이다.",
-    "company": "테일러메이드골프",
-    "acquirer": "엔트라다파트너스 및 데이브 체케츠 컨소시엄",
-    "type": "strategic",
-    "tags": [
-      "strategic"
-    ],
-    "ev": "3조8000억원",
-    "deal_stage": "협상",
-    "url": "https://view.asiae.co.kr/article/2026120420151193844",
-    "date": "2026.12.04"
-  },
-  {
-    "title": "F&F, 테일러메이드 매각 통보받아…3.8조 인수 여부 주목",
-    "summary": "센트로이드인베스트먼트파트너스가 보유한 골프용품 기업 테일러메이드의 매각 절차를 통보받은 가운데, 우선매수권을 보유한 F&F의 3.8조원 규모 인수 여부가 주목받고 있다.",
-    "company": "테일러메이드골프",
-    "acquirer": "센트로이드인베스트먼트파트너스",
-    "type": "exit",
-    "tags": [
-      "exit"
-    ],
-    "ev": "3.8조원",
-    "deal_stage": "협상",
-    "url": "https://www.edaily.co.kr/News/Read?newsId=04247606645675240&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-    "date": "2026.12.04"
-  },
-  {
-    "title": "기업은행, KDB생명 인수 검토…산은 여덟 번째 매각 도전",
-    "summary": "KDB생명을 대상으로 산업은행이 매각을 재추진하는 가운데, 기업은행이 인수를 검토하고 있다.",
-    "company": "KDB생명보험",
-    "acquirer": "KDB생명보험",
-    "type": "strategic",
-    "tags": [
-      "strategic"
-    ],
-    "ev": null,
-    "deal_stage": "협상",
-    "url": "https://www.news1.kr/finance/insurance-card/6376855",
-    "date": "2026.12.04"
-  },
-  {
-    "title": "[Invest]소시어스PE·웰투시인베, 엠앤씨솔루션 매각 재시동…대기업·대...",
-    "summary": "소시어스PE와 웰투시인베스트먼트 컨소시엄이 포트폴리오 회사인 엠앤씨솔루션의 경영권 매각을 다시 추진하며 잠재 원매자들과 접촉하고 있다.",
-    "company": "엠앤씨솔루션",
-    "acquirer": "소시어스PE·웰투시인베스트먼트 컨소시엄",
-    "type": "exit",
-    "tags": [
-      "exit"
-    ],
-    "ev": null,
-    "deal_stage": "협상",
-    "url": "https://www.investchosun.com/site/data/html_dir/2026/12/04/2026120480067.html",
-    "date": "2026.12.04"
-  },
-  {
-    "title": "[단독] 8번째 매각 나선 KDB생명, 기업은행과 인수 단독협상",
-    "summary": "산업은행이 KDB생명 매각을 위해 IBK기업은행과 단독 협상을 진행 중인 M&A 딜 기사이다.",
-    "company": "KDB생명보험",
-    "acquirer": "IBK기업은행",
-    "type": "strategic",
-    "tags": [
-      "strategic"
-    ],
-    "ev": null,
-    "deal_stage": "협상",
-    "url": "https://www.mk.co.kr/article/12226001",
-    "date": "2026.12.04"
-  },
-  {
-    "title": "[미르의 머니무브]AI 전력 잡으려는 월가…아폴로·캐나다연금, 발전사...",
-    "summary": "미국 사모펀드 아폴로글로벌관리와 캐나다연금투자위원회가 공동으로 발전회사 캐피털파워 인수를 추진하고 있다.",
-    "company": "Capital Power Corporation",
-    "acquirer": "아폴로글로벌관리·캐나다연금투자위원회",
-    "type": "acq",
-    "tags": [
-      "acq"
-    ],
-    "ev": null,
-    "deal_stage": "협상",
-    "url": "https://www.mediapen.com/news/view/1142359",
-    "date": "2026.12.04"
-  },
-  {
-    "title": "키스톤PE, 아시아경제 최대주주 도약…지분 42% 돌파",
-    "summary": "사모펀드 운용사 키스톤프라이빗에쿼티(PE)가 아시아경제의 최대주주 올인이룸이 보유한 지분 전량을 인수하는 계약을 체결하고 자사주 소각 등에 힘입어 지분율 42%를 돌파하며 최대주주로 도약했다.",
-    "company": "아시아경제",
-    "acquirer": "키스톤프라이빗에쿼티",
-    "type": "acq",
-    "tags": [
-      "acq"
-    ],
-    "ev": "271억6500만원",
-    "deal_stage": "계약",
-    "url": "https://www.newstopkorea.com/ko-kr/articles/49511",
-    "date": "2026.12.04"
   }
 ]
