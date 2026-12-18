@@ -1,5 +1,19 @@
 [
   {
+    "title": "F&F, 테일러메이드 우선매수권 행사 안 한다…투자금 회수 추진",
+    "summary": "F&F가 테일러메이드 인수를 위해 조성한 펀드의 우선매수권을 행사하지 않기로 결정하고 투자금 회수(엑싯)를 추진한다.",
+    "company": "테일러메이드골프",
+    "acquirer": "센트로이드인베스트먼트파트너스",
+    "type": "exit",
+    "tags": [
+      "exit"
+    ],
+    "ev": null,
+    "deal_stage": "협상",
+    "url": "https://www.bloter.net/news/articleView.html?idxno=681809",
+    "date": "2026.12.18"
+  },
+  {
     "title": "아크앤파트너스, 화장품 패키징 업체 국일특수인쇄 인수",
     "summary": "사모펀드(PEF) 운용사 아크앤파트너스가 블라인드 펀드를 통해 화장품 패키징 업체 국일특수인쇄를 인수하는 경영권 거래를 완료했다.",
     "company": "국일특수인쇄",
@@ -1383,20 +1397,6 @@
     "ev": null,
     "deal_stage": "협상",
     "url": "https://www.edaily.co.kr/News/Read?newsId=01692486645675568&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-    "date": "2026.12.05"
-  },
-  {
-    "title": "테일러메이드 주인 이달 중순 가려진다…F&F, 우선매수권 검토 착수",
-    "summary": "센트로이드가 보유한 골프용품사 테일러메이드 매각을 앞두고, F&F가 우선매수권 행사를 검토하며 인수 주체가 결정될 예정인 딜이다.",
-    "company": "테일러메이드골프",
-    "acquirer": "센트로이드인베스트먼트파트너스",
-    "type": "exit",
-    "tags": [
-      "exit"
-    ],
-    "ev": "약 17억달러 이상",
-    "deal_stage": "협상",
-    "url": "https://www.newspim.com/news/view/20261204001178",
     "date": "2026.12.05"
   }
 ]
