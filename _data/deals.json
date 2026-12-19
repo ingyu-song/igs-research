@@ -1,5 +1,145 @@
 [
   {
+    "title": "日 르네사스, 美 소프트웨어 기업 아라스 3조원에 인수",
+    "summary": "일본 반도체 기업 르네사스 일렉트로닉스가 소프트웨어 사업 영역 확대를 위해 사모펀드 운용사 등이 보유한 미국 제품개발 소프트웨어 업체 아라스를 약 3조원에 인수한다.",
+    "company": "아라스",
+    "acquirer": "르네사스 일렉트로닉스",
+    "type": "strategic",
+    "tags": [
+      "strategic"
+    ],
+    "ev": "3조원",
+    "deal_stage": "계약",
+    "url": "https://www.mediafine.co.kr/news/articleView.html?idxno=97128",
+    "date": "2026.12.19"
+  },
+  {
+    "title": "[2026결산/보험] 새 주인 찾고 해외 영토 넓히고…M&A로 다시 짜는 보험...",
+    "summary": "신한금융지주가 JKL파트너스로부터 롯데손해보험 지분 77.04%를 6933억원에 인수하는 주식매매계약(SPA)을 체결했다.",
+    "company": "롯데손해보험",
+    "acquirer": "신한금융지주",
+    "type": "strategic",
+    "tags": [
+      "strategic"
+    ],
+    "ev": "6933억원",
+    "deal_stage": "계약",
+    "url": "https://www.ddaily.co.kr/page/view/2026121410065920072",
+    "date": "2026.12.19"
+  },
+  {
+    "title": "CVC, 유럽 가정용 보안 1위 베리슈어 인수 타진…상장 1년 만에 사모펀드...",
+    "summary": "글로벌 사모펀드(PE) CVC가 유럽 가정용 보안 기업 베리슈어의 인수를 타진하며 상장 폐지까지 염두에 둔 초기 검토에 들어갔다.",
+    "company": "베리슈어",
+    "acquirer": "CVC",
+    "type": "acq",
+    "tags": [
+      "acq"
+    ],
+    "ev": null,
+    "deal_stage": "협상",
+    "url": "https://www.jemin.com/news/articleView.html?idxno=853172",
+    "date": "2026.12.19"
+  },
+  {
+    "title": "日르네사스, 美 제품개발 SW '아라스' 3조원 인수…SW 생태계 확장",
+    "summary": "일본 반도체 기업 르네사스가 사모펀드 GI파트너스가 보유한 미국 소프트웨어 기업 아라스의 지분 100%를 약 3조원에 인수하기로 합의함.",
+    "company": "아라스",
+    "acquirer": "르네사스",
+    "type": "strategic",
+    "tags": [
+      "strategic"
+    ],
+    "ev": "3조원",
+    "deal_stage": "계약",
+    "url": "https://www.livebiz.today/news/articleView.html?idxno=207822",
+    "date": "2026.12.19"
+  },
+  {
+    "title": "[마켓인]매출 13배 주고 적자 회사 샀다…日르네사스 주가 8% 급락",
+    "summary": "일본 르네사스가 미국 자회사를 통해 미국 사모펀드 GI파트너스가 보유한 아라스 지주회사 지분 100%를 약 3645억엔에 인수하는 계약을 체결했다.",
+    "company": "아라스",
+    "acquirer": "르네사스",
+    "type": "strategic",
+    "tags": [
+      "strategic"
+    ],
+    "ev": "3645억엔",
+    "deal_stage": "계약",
+    "url": "https://www.edaily.co.kr/News/Read?newsId=01781046645680160&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+    "date": "2026.12.19"
+  },
+  {
+    "title": "日르네사스, 美 소프트웨어업체 아라스 3조원 인수",
+    "summary": "일본 반도체 기업 르네사스가 사모펀드 운용사 GI파트너스가 보유한 미국 소프트웨어업체 아라스의 지분 전량을 약 3조원에 인수하기로 합의함.",
+    "company": "아라스",
+    "acquirer": "르네사스",
+    "type": "strategic",
+    "tags": [
+      "strategic"
+    ],
+    "ev": "3조원",
+    "deal_stage": "계약",
+    "url": "https://www.yna.co.kr/view/AKR20261219023600009?input=1195m",
+    "date": "2026.12.19"
+  },
+  {
+    "title": "F&F, 테일러메이드 우선매수권 포기…3조8,000억 미국 컨소시엄 매각",
+    "summary": "사모펀드 센트로이드가 골프용품 제조사 테일러메이드를 3조 8,000억 원 규모로 미국 컨소시엄에 매각하는 계약을 추진하며, 기존 투자자인 F&F가 우선매수권을 포기함.",
+    "company": "테일러메이드골프",
+    "acquirer": "미국 컨소시엄",
+    "type": "exit",
+    "tags": [
+      "exit"
+    ],
+    "ev": "3조8000억원",
+    "deal_stage": "계약",
+    "url": "https://www.jemin.com/news/articleView.html?idxno=853132",
+    "date": "2026.12.19"
+  },
+  {
+    "title": "[2026 금융 결산서③] 수익성 둔화·규제 강화…보험산업 재편 본격화",
+    "summary": "한화생명은 센트로이드인베스트먼트파트너스와 손잡고 EQT가 보유한 애큐온캐피탈의 경영권을 인수하기로 했다.",
+    "company": "애큐온캐피탈",
+    "acquirer": "한화생명·센트로이드인베스트먼트파트너스",
+    "type": "acq",
+    "tags": [
+      "acq"
+    ],
+    "ev": null,
+    "deal_stage": "계약",
+    "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=895982",
+    "date": "2026.12.19"
+  },
+  {
+    "title": "F&F, 우선매수권 포기...테일러메이드 美 품에 [시그널]",
+    "summary": "미국 엔트라다가 센트로이드인베스트먼트파트너스로부터 골프용품업체 테일러메이드를 인수하는 본계약을 체결했다.",
+    "company": "테일러메이드",
+    "acquirer": "엔트라다",
+    "type": "acq",
+    "tags": [
+      "acq"
+    ],
+    "ev": "2조원",
+    "deal_stage": "계약",
+    "url": "https://www.sedaily.com/article/20128588?ref=naver",
+    "date": "2026.12.18"
+  },
+  {
+    "title": "F&F, 테일러메이드 인수 전격 포기…\"3.8조 무리수 대신 '현금 실탄' 택...",
+    "summary": "F&F가 센트로이드인베스트먼트파트너스가 보유한 테일러메이드 인수를 포기하고 철회 결정을 내렸다.",
+    "company": "테일러메이드골프",
+    "acquirer": "에프앤에프",
+    "type": "strategic",
+    "tags": [
+      "strategic"
+    ],
+    "ev": "3조 8000억원",
+    "deal_stage": "협상",
+    "url": "https://www.newsquest.co.kr/news/articleView.html?idxno=307464",
+    "date": "2026.12.18"
+  },
+  {
     "title": "F&F, 테일러메이드 우선매수권 행사 안 한다…투자금 회수 추진",
     "summary": "F&F가 테일러메이드 인수를 위해 조성한 펀드의 우선매수권을 행사하지 않기로 결정하고 투자금 회수(엑싯)를 추진한다.",
     "company": "테일러메이드골프",
@@ -1258,145 +1398,5 @@
     "deal_stage": "소문",
     "url": "https://www.newsian.co.kr/news/articleView.html?idxno=102762",
     "date": "2026.12.07"
-  },
-  {
-    "title": "파라다이스, 메종글래드 인수에 500억 출자…펀드 활용",
-    "summary": "파라다이스가 코람코자산신탁이 설정한 부동산 펀드에 500억원을 출자하여 제주 메종글래드 호텔의 지분 약 38%를 인수하는 거래를 추진한다.",
-    "company": "글래드호텔앤드리조트",
-    "acquirer": "파라다이스",
-    "type": "acq",
-    "tags": [
-      "acq"
-    ],
-    "ev": "3000억원",
-    "deal_stage": "협상",
-    "url": "https://www.newspost.kr/news/articleView.html?idxno=228182",
-    "date": "2026.12.07"
-  },
-  {
-    "title": "[기획] 다올 품는 유진증권, 인수 자금 '현금 지출' 괜찮을까",
-    "summary": "유진투자증권이 다올투자증권의 인수를 추진하며 자본건전성과 자금 조달 방식에 대한 시장의 관심이 집중되고 있다.",
-    "company": "다올투자증권",
-    "acquirer": "유진투자증권",
-    "type": "strategic",
-    "tags": [
-      "strategic"
-    ],
-    "ev": null,
-    "deal_stage": "협상",
-    "url": "https://www.tleaves.co.kr/news/articleView.html?idxno=10247",
-    "date": "2026.12.07"
-  },
-  {
-    "title": "센트로이드, 잭니클라우스GC 인수 추진",
-    "summary": "국내 사모펀드(PEF) 운용사인 센트로이드인베스트먼트파트너스가 포스코그룹이 매물로 내놓은 잭니클라우스 골프클럽(GC) 인수를 추진하고 있다.",
-    "company": "잭니클라우스 골프클럽",
-    "acquirer": "센트로이드인베스트먼트파트너스",
-    "type": "acq",
-    "tags": [
-      "acq"
-    ],
-    "ev": "3600억원",
-    "deal_stage": "협상",
-    "url": "https://www.mk.co.kr/article/12227255",
-    "date": "2026.12.06"
-  },
-  {
-    "title": "[단독] 센트로이드PE, 잭니클라우스GC 인수 추진",
-    "summary": "센트로이드인베스트먼트파트너스가 전략적 투자자와 손잡고 포스코그룹이 매물로 내놓은 잭니클라우스골프클럽코리아 인수를 추진하고 있다.",
-    "company": "잭니클라우스골프클럽코리아",
-    "acquirer": "센트로이드인베스트먼트파트너스",
-    "type": "acq",
-    "tags": [
-      "acq"
-    ],
-    "ev": null,
-    "deal_stage": "협상",
-    "url": "https://www.mk.co.kr/article/12227059",
-    "date": "2026.12.06"
-  },
-  {
-    "title": "SK스퀘어, AI·반도체로 무게추 이동…11번가 향방은?",
-    "summary": "SK플래닛이 국내외 사모펀드(PEF) 및 전략적투자자(SI)들을 상대로 자회사인 11번가 매각을 위한 인수 의향을 타진하며 M&A 절차가 추진되고 있다.",
-    "company": "십일번가",
-    "acquirer": "SK플래닛",
-    "type": "exit",
-    "tags": [
-      "exit"
-    ],
-    "ev": null,
-    "deal_stage": "협상",
-    "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=890779",
-    "date": "2026.12.05"
-  },
-  {
-    "title": "기업은행, KDB생명 인수 검토…보험업 확장 결단 내릴까?",
-    "summary": "KDB생명을 대상으로 기업은행이 신규 인수를 검토하며 전략적 M&A 절차가 추진 중인 딜",
-    "company": "KDB생명보험",
-    "acquirer": "중소기업은행",
-    "type": "strategic",
-    "tags": [
-      "strategic"
-    ],
-    "ev": null,
-    "deal_stage": "소문",
-    "url": "https://www.econovill.com/news/articleView.html?idxno=759719",
-    "date": "2026.12.05"
-  },
-  {
-    "title": "타이틀리스트 이어 테일러메이드까지…세계적 골프 브랜드 품는 한국 패...",
-    "summary": "센트로이드PE가 보유한 테일러메이드 인수를 위해 F&F가 유력 인수 후보로 거론되며, 세계적인 골프 브랜드의 경영권 인수 딜이 추진되고 있다.",
-    "company": "테일러메이드",
-    "acquirer": "F&F / 센트로이드PE",
-    "type": "acq",
-    "tags": [
-      "acq"
-    ],
-    "ev": null,
-    "deal_stage": "협상",
-    "url": "https://www.greened.kr/news/articleView.html?idxno=356543",
-    "date": "2026.12.05"
-  },
-  {
-    "title": "초콜릿 왕국 허쉬, 3.6조 원 규모 베팅해 단백질 바 기업 '빌트' 품었다",
-    "summary": "미국 초콜릿 기업 허쉬가 단백질 바 제조사인 빌트를 약 3조 6000억 원 규모로 인수하는 전략적 M&A를 성사시켰다.",
-    "company": "빌트",
-    "acquirer": "허쉬",
-    "type": "strategic",
-    "tags": [
-      "strategic"
-    ],
-    "ev": "3.6조 원",
-    "deal_stage": "완료",
-    "url": "https://www.g-enews.com/view.php?ud=202612051722498327fda4f5ab74_1",
-    "date": "2026.12.05"
-  },
-  {
-    "title": "전기차 충전업계, 대기업·대형 자본으로 재편 가속…초고속 인프라 등...",
-    "summary": "LG유플러스가 카카오모빌리티가 보유한 LG유플러스볼트업 지분 전량을 510억원에 인수하며 단독 경영 체제로 전환했다.",
-    "company": "엘지유플러스볼트업",
-    "acquirer": "LG유플러스",
-    "type": "strategic",
-    "tags": [
-      "strategic"
-    ],
-    "ev": "510억원",
-    "deal_stage": "완료",
-    "url": "https://www.etnews.com/20261205000100",
-    "date": "2026.12.05"
-  },
-  {
-    "title": "삼성, AI 데이터센터 '냉각' 승부수…모덱서스 인수 막바지",
-    "summary": "삼성전자가 AI 데이터센터 액체냉각 기술 확보를 위해 글로벌 데이터센터 냉각 기업인 모덱서스 인수를 목전에 두고 있다.",
-    "company": "모덱서스",
-    "acquirer": "삼성전자",
-    "type": "strategic",
-    "tags": [
-      "strategic"
-    ],
-    "ev": null,
-    "deal_stage": "협상",
-    "url": "https://www.edaily.co.kr/News/Read?newsId=01692486645675568&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-    "date": "2026.12.05"
   }
 ]
