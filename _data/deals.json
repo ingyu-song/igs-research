@@ -1,5 +1,19 @@
 [
   {
+    "title": "몸값만 '3조8000억원' 골프 투자 잭팟…1조원대 '돈방석' 앉는 패션기업",
+    "summary": "사모펀드 운용사 센트로이드인베스트먼트가 엔트라다파트너스-데이브 체케츠 컨소시엄에 테일러메이드 지분 100%를 약 3조 8000억원에 매각하는 딜을 완료함.",
+    "company": "테일러메이드",
+    "acquirer": "센트로이드인베스트먼트",
+    "type": "exit",
+    "tags": [
+      "exit"
+    ],
+    "ev": "3조8000억원",
+    "deal_stage": "완료",
+    "url": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612180164&t=NN",
+    "date": "2026.12.19"
+  },
+  {
     "title": "日 르네사스, 美 소프트웨어 기업 아라스 3조원에 인수",
     "summary": "일본 반도체 기업 르네사스 일렉트로닉스가 소프트웨어 사업 영역 확대를 위해 사모펀드 운용사 등이 보유한 미국 제품개발 소프트웨어 업체 아라스를 약 3조원에 인수한다.",
     "company": "아라스",
@@ -1383,20 +1397,6 @@
     "ev": null,
     "deal_stage": "협상",
     "url": "https://www.joongangenews.com/news/articleView.html?idxno=569495",
-    "date": "2026.12.07"
-  },
-  {
-    "title": "기업은행, KDB생명 인수 검토…\"확정된 사항 없어\"",
-    "summary": "IBK기업은행이 KDB생명의 인수를 검토하고 있으나 아직 확정된 사항은 없다고 밝혔다.",
-    "company": "KDB생명보험",
-    "acquirer": "IBK기업은행",
-    "type": "strategic",
-    "tags": [
-      "strategic"
-    ],
-    "ev": null,
-    "deal_stage": "소문",
-    "url": "https://www.newsian.co.kr/news/articleView.html?idxno=102762",
     "date": "2026.12.07"
   }
 ]
