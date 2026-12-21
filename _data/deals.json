@@ -1,5 +1,131 @@
 [
   {
+    "title": "스틱인베스트먼트, 육가공기업 에쓰푸드에 700억원 투자",
+    "summary": "사모펀드(PEF) 운용사 스틱인베스트먼트가 국내 육가공 전문기업 에쓰푸드가 발행한 700억원 규모의 영구사채를 인수하며 투자를 단행했다.",
+    "company": "에쓰푸드",
+    "acquirer": "스틱인베스트먼트",
+    "type": "acq",
+    "tags": [
+      "acq"
+    ],
+    "ev": "700억원",
+    "deal_stage": "완료",
+    "url": "https://www.fetv.co.kr/news/articleView.html?idxno=315742",
+    "date": "2026.12.21"
+  },
+  {
+    "title": "美 K푸드·IPO 겨냥…에쓰푸드 700억 수혈",
+    "summary": "사모펀드 운용사 스틱인베스트먼트가 육가공업체 에쓰푸드가 발행한 700억 원 규모의 영구사채를 인수하며 자금을 투입했다.",
+    "company": "에쓰푸드",
+    "acquirer": "스틱인베스트먼트",
+    "type": "acq",
+    "tags": [
+      "acq"
+    ],
+    "ev": "700억원",
+    "deal_stage": "완료",
+    "url": "https://www.newstopkorea.com/ko-kr/articles/49863",
+    "date": "2026.12.21"
+  },
+  {
+    "title": "日 알프레사, 타나베 인수…아시아 7개 법인 품는다",
+    "summary": "글로벌 사모펀드 베인캐피탈이 보유한 미쓰비시다나베파마의 사업 재편 일환으로, 일본 알프레사홀딩스가 미쓰비시다나베파마를 인수한다.",
+    "company": "미쓰비시다나베파마",
+    "acquirer": "알프레사홀딩스",
+    "type": "strategic",
+    "tags": [
+      "strategic"
+    ],
+    "ev": null,
+    "deal_stage": "계약",
+    "url": "https://new.dailypharm.com/user/news/345951?REFERER=NP",
+    "date": "2026.12.21"
+  },
+  {
+    "title": "스틱인베스트, 에쓰푸드 700억 투자…크레딧 부문 투자금 소진 순항",
+    "summary": "사모펀드 운용사 스틱인베스트먼트가 스틱하이브리드크레딧 펀드를 통해 육가공 전문기업 에쓰푸드에 700억 원 규모의 메자닌(전환사채 등) 투자를 단행했다.",
+    "company": "에쓰푸드",
+    "acquirer": "스틱인베스트먼트",
+    "type": "acq",
+    "tags": [
+      "acq"
+    ],
+    "ev": "700억원",
+    "deal_stage": "완료",
+    "url": "https://www.topdaily.kr/articles/113564",
+    "date": "2026.12.21"
+  },
+  {
+    "title": "스틱인베스트먼트, 육가공기업 에쓰푸드에 700억원 투자",
+    "summary": "사모펀드(PEF) 운용사 스틱인베스트먼트가 프리미엄 육가공 전문기업 에쓰푸드가 발행한 700억원 규모의 영구사채를 인수하며 투자를 단행했다.",
+    "company": "에쓰푸드",
+    "acquirer": "스틱인베스트먼트",
+    "type": "acq",
+    "tags": [
+      "acq"
+    ],
+    "ev": "700억원",
+    "deal_stage": "완료",
+    "url": "https://biz.sbs.co.kr/article_hub/20000354108?division=NAVER",
+    "date": "2026.12.21"
+  },
+  {
+    "title": "스틱인베스트먼트, 육가공기업 에쓰푸드에 700억원 투자",
+    "summary": "사모펀드(PEF) 운용사 스틱인베스트먼트가 프리미엄 육가공 전문기업 에쓰푸드가 발행한 700억원 규모의 영구사채를 인수하며 투자를 단행했다.",
+    "company": "에쓰푸드",
+    "acquirer": "스틱인베스트먼트",
+    "type": "acq",
+    "tags": [
+      "acq"
+    ],
+    "ev": "700억원",
+    "deal_stage": "완료",
+    "url": "https://www.yna.co.kr/view/AKR20261221115200008?input=1195m",
+    "date": "2026.12.21"
+  },
+  {
+    "title": "스틱인베, '베이컨 1위' 에쓰푸드에 700억 투자…美 시장 공략 지원",
+    "summary": "사모펀드(PEF) 운용사 스틱인베스트먼트가 국내 베이컨 시장 점유율 1위 업체인 에쓰푸드에 700억 원을 투자하여 해외 사업 확장과 추가 인수합병(M&A) 및 IPO를 지원할 예정이다.",
+    "company": "에쓰푸드",
+    "acquirer": "스틱인베스트먼트",
+    "type": "acq",
+    "tags": [
+      "acq"
+    ],
+    "ev": "700억원",
+    "deal_stage": "계약",
+    "url": "https://www.etoday.co.kr/news/view/2663510",
+    "date": "2026.12.21"
+  },
+  {
+    "title": "'MBK 픽' 엑시스와이, 글로벌 100국서 누적 2000만개 팔았다",
+    "summary": "MBK파트너스가 아시아마스터트레이드의 지분 40%를 약 1720억원에 인수하는 거래를 완료하며 경영 참여형 투자를 단행했다.",
+    "company": "아시아마스터트레이드",
+    "acquirer": "MBK파트너스",
+    "type": "acq",
+    "tags": [
+      "acq"
+    ],
+    "ev": "1720억원",
+    "deal_stage": "완료",
+    "url": "https://www.theguru.co.kr/news/article.html?no=111329",
+    "date": "2026.12.21"
+  },
+  {
+    "title": "이규호 코오롱그룹 회장 취임…4세 경영 본격화",
+    "summary": "코오롱인더스트리가 사모펀드 운용사 IMM프라이빗에쿼티(PE)에 전자재료 사업부문을 2208억원에 매각하는 계약을 체결했다.",
+    "company": "코오롱인더스트리",
+    "acquirer": "IMM프라이빗에쿼티",
+    "type": "exit",
+    "tags": [
+      "exit"
+    ],
+    "ev": "2208억원",
+    "deal_stage": "계약",
+    "url": "https://www.ajunews.com/view/20261221132835088",
+    "date": "2026.12.21"
+  },
+  {
     "title": "몸값만 '3조8000억원' 골프 투자 잭팟…1조원대 '돈방석' 앉는 패션기업",
     "summary": "사모펀드 운용사 센트로이드인베스트먼트가 엔트라다파트너스-데이브 체케츠 컨소시엄에 테일러메이드 지분 100%를 약 3조 8000억원에 매각하는 딜을 완료함.",
     "company": "테일러메이드",
@@ -1272,131 +1398,5 @@
     "deal_stage": "협상",
     "url": "http://www.the-biz.co.kr/news/articleView.html?idxno=732174",
     "date": "2026.11.26"
-  },
-  {
-    "title": "한진칼 최대주주 재탈환 노리는 조원태…370억 주식 거래 상대방은?",
-    "summary": "조원태 한진그룹 회장이 한진칼 지분 확보를 위해 원아시아파트너스가 운용하고 고려아연이 출자한 사모펀드의 투자목적회사와 블록딜 또는 장외거래 방식으로 370억 원 규모의 주식 거래를 추진하는 딜이다.",
-    "company": "한진칼",
-    "acquirer": "조원태 (또는 한진그룹)",
-    "type": "block",
-    "tags": [
-      "block"
-    ],
-    "ev": "370억원",
-    "deal_stage": "협상",
-    "url": "https://www.smarttoday.co.kr/ko-kr/articles/114375",
-    "date": "2026.12.07"
-  },
-  {
-    "title": "BNW인베스트, 브이엠 투자로 400억 벌었다",
-    "summary": "국내 사모펀드(PEF) 운용사 BNW인베스트먼트가 반도체 장비 기업 브이엠의 지분을 블록딜을 통해 전량 매각하며 엑싯을 완료했다.",
-    "company": "브이엠",
-    "acquirer": "BNW인베스트먼트",
-    "type": "block",
-    "tags": [
-      "block"
-    ],
-    "ev": null,
-    "deal_stage": "완료",
-    "url": "https://www.newstopkorea.com/ko-kr/articles/49528",
-    "date": "2026.12.04"
-  },
-  {
-    "title": "현대그룹 구한 ‘1세대 PEF’",
-    "summary": "토종 1세대 PEF인 H&Q에쿼티파트너스가 현대엘리베이터의 교환사채(EB)를 보통주로 전환한 후 블록딜을 통해 성공적으로 엑싯을 완료함.",
-    "company": "현대엘리베이터",
-    "acquirer": "H&Q에쿼티파트너스",
-    "type": "exit",
-    "tags": [
-      "exit"
-    ],
-    "ev": null,
-    "deal_stage": "완료",
-    "url": "https://biz.heraldcorp.com/article/10959218?ref=naver",
-    "date": "2026.12.04"
-  },
-  {
-    "title": "노앤파트너스, 산은·민간 DNA 융합…1조 하우스로",
-    "summary": "노앤파트너스가 산업용 파열판 및 방폭판 생산 기업인 FDC의 지분 100%를 약 350억원에 인수하며 경영권 인수를 완료했다.",
-    "company": "FDC",
-    "acquirer": "노앤파트너스",
-    "type": "acq",
-    "tags": [
-      "acq"
-    ],
-    "ev": "350억원",
-    "deal_stage": "완료",
-    "url": "https://dealsite.co.kr/articles/173866",
-    "date": "2026.12.08"
-  },
-  {
-    "title": "‘베이조스 참여’ 컨소시엄, EPL 리버풀 지분 38% 인수",
-    "summary": "제프 베이조스가 참여한 1892홀딩스 컨소시엄이 미국 팬웨이스포츠그룹으로부터 잉글랜드 프리미어리그 리버풀의 지분 38%를 인수하는 거래를 승인받았다.",
-    "company": "리버풀 FC",
-    "acquirer": "1892홀딩스 컨소시엄",
-    "type": "strategic",
-    "tags": [
-      "strategic"
-    ],
-    "ev": null,
-    "deal_stage": "완료",
-    "url": "https://www.mk.co.kr/article/12229222",
-    "date": "2026.12.08"
-  },
-  {
-    "title": "대동, 유증·경영권 매각 동시 '저울질'",
-    "summary": "농기계 제조 기업 대동이 대규모 유상증자 추진과 함께 자회사 및 본사 경영권 매각을 저울질하며 삼일회계법인을 자문사로 선정했다.",
-    "company": "대동",
-    "acquirer": "대동 (매각 추진)",
-    "type": "strategic",
-    "tags": [
-      "strategic"
-    ],
-    "ev": null,
-    "deal_stage": "협상",
-    "url": "https://www.mk.co.kr/article/12229220",
-    "date": "2026.12.08"
-  },
-  {
-    "title": "국내 1위 농기계 전문기업 대동, 경영권 매각 추진",
-    "summary": "국내 1위 농기계 전문기업 대동의 최대주주 측이 대형 회계법인을 매각 주관사로 선정하고 경영권 매각을 추진 중이다.",
-    "company": "대동",
-    "acquirer": "김준식 회장 등 최대주주 측",
-    "type": "strategic",
-    "tags": [
-      "strategic"
-    ],
-    "ev": null,
-    "deal_stage": "협상",
-    "url": "https://biz.chosun.com/stock/stock_general/2026/12/08/KVUAGTPYXBHZXANYOTN7JV6YWU/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-    "date": "2026.12.08"
-  },
-  {
-    "title": "김준식 대동그룹 회장, 경영 패착 인정 '반성문'…매각 전 몸값 올리기",
-    "summary": "대동그룹이 경영권 매각을 추진하기 전 기업 가치 제고 및 몸값 올리기를 위한 사전 정지 작업에 나선 것으로 평가되는 딜 관련 보도다.",
-    "company": "대동",
-    "acquirer": "대동그룹",
-    "type": "strategic",
-    "tags": [
-      "strategic"
-    ],
-    "ev": null,
-    "deal_stage": "소문",
-    "url": "https://dealsite.co.kr/articles/174296",
-    "date": "2026.12.08"
-  },
-  {
-    "title": "'입점'서 '투자자'로…파라다이스, 제주 판 키운다",
-    "summary": "파라다이스가 제주 카지노가 입점한 메종글래드 제주를 인수하는 사모펀드의 지분 투자자로 참여하여 제주 사업 기반을 확대한다.",
-    "company": "글래드호텔앤드리조트",
-    "acquirer": "파라다이스",
-    "type": "strategic",
-    "tags": [
-      "strategic"
-    ],
-    "ev": null,
-    "deal_stage": "협상",
-    "url": "https://www.joongangenews.com/news/articleView.html?idxno=569495",
-    "date": "2026.12.07"
   }
 ]
