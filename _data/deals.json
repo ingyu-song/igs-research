@@ -1,5 +1,145 @@
 [
   {
+    "title": "약손명가, 173억 소송에도 M&A 추진…45% 영업이익률의 이면",
+    "summary": "국내 사모펀드 운용사 NPX프라이빗에쿼티(NPX PE)가 약손명가의 인수 우선협상대상자로 선정되어 내년 3월 본계약 체결을 목표로 M&A를 추진하고 있다.",
+    "company": "약손명가",
+    "acquirer": "NPX프라이빗에쿼티",
+    "type": "acq",
+    "tags": [
+      "acq"
+    ],
+    "ev": null,
+    "deal_stage": "협상",
+    "url": "https://www.ppss.kr/news/articleView.html?idxno=328040",
+    "date": "2026.12.22"
+  },
+  {
+    "title": "사업 재편 속도 낸 韓 대기업…PE들 투자 기회에 '방긋'",
+    "summary": "IMM PE가 이화다이아몬드공업 경영권을 인수하며 반도체·디스플레이 소재·부품·장비 분야로 투자를 확대함.",
+    "company": "이화다이아몬드공업",
+    "acquirer": "IMM PE",
+    "type": "acq",
+    "tags": [
+      "acq"
+    ],
+    "ev": null,
+    "deal_stage": "완료",
+    "url": "https://www.edaily.co.kr/News/Read?newsId=02145126645680816&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+    "date": "2026.12.21"
+  },
+  {
+    "title": "반도체 소부장에 사모펀드 뭉칫돈 몰렸다",
+    "summary": "IMM PE가 이화다이아몬드 경영권 지분 65%를 약 4000억원에 인수하고 코오롱인더스트리 스페셜티 사업본부 산하 사업부를 인수하는 등 반도체 소부장 관련 딜을 성사시켰다.",
+    "company": "이화다이아몬드공업",
+    "acquirer": "IMM PE",
+    "type": "acq",
+    "tags": [
+      "acq"
+    ],
+    "ev": "4000억원",
+    "deal_stage": "완료",
+    "url": "https://biz.heraldcorp.com/article/10973917?ref=naver",
+    "date": "2026.12.18"
+  },
+  {
+    "title": "반도체 소부장에 ‘1.5조원’…올해 뭉칫돈 몰렸다",
+    "summary": "IMM PE가 올해 반도체 소부장 관련하여 이화다이아몬드 경영권 인수 및 코오롱인더스트리 스페셜티 사업본부 관련 거래를 성사시켰다.",
+    "company": "이화다이아몬드공업",
+    "acquirer": "IMM PE",
+    "type": "acq",
+    "tags": [
+      "acq"
+    ],
+    "ev": "4000억원",
+    "deal_stage": "완료",
+    "url": "https://biz.heraldcorp.com/article/10972846?ref=naver",
+    "date": "2026.12.17"
+  },
+  {
+    "title": "[Invest]IMM PE, 에어퍼스트 컨티뉴 펀드 연내 결성…기존 출자자 절반은...",
+    "summary": "IMM프라이빗에쿼티가 에어퍼스트의 지분을 담기 위한 1조 8000억원 규모의 컨티뉴에이션 펀드 결성 작업을 마무리하고 있다.",
+    "company": "에어퍼스트",
+    "acquirer": "IMM프라이빗에쿼티",
+    "type": "sec",
+    "tags": [
+      "sec"
+    ],
+    "ev": "1조8000억원",
+    "deal_stage": "완료",
+    "url": "https://www.investchosun.com/site/data/html_dir/2026/12/16/2026121680119.html",
+    "date": "2026.12.17"
+  },
+  {
+    "title": "SK네트웍스, 글로벌 통합물류 기업 'FSK L&S' 품는다",
+    "summary": "SK네트웍스가 글로벌 통합물류 기업 FSK L&S의 경영권을 인수하며 사업 포트폴리오를 재편한다.",
+    "company": "에프에스케이에스엘앤에스",
+    "acquirer": "SK네트웍스",
+    "type": "strategic",
+    "tags": [
+      "strategic"
+    ],
+    "ev": null,
+    "deal_stage": "계약",
+    "url": "https://www.econovill.com/news/articleView.html?idxno=761679",
+    "date": "2026.12.21"
+  },
+  {
+    "title": "스틱, 국민성장펀드 첫 투자는 ‘이온’…700억 투입",
+    "summary": "사모펀드 운용사 스틱인베스트먼트가 국민성장펀드를 활용해 AI 데이터센터 전력·냉각 설루션 기업 이온에 700억 원을 투자하는 신규 거래를 성사시켰다.",
+    "company": "이온",
+    "acquirer": "스틱인베스트먼트",
+    "type": "acq",
+    "tags": [
+      "acq"
+    ],
+    "ev": "700억원",
+    "deal_stage": "완료",
+    "url": "https://biz.heraldcorp.com/article/10973881?ref=naver",
+    "date": "2026.12.18"
+  },
+  {
+    "title": "공정위, ‘다우·CJ컨소시엄’ 중앙일보 기업결합 승인",
+    "summary": "다우기술·사람인·CJ·신세계 컨소시엄의 중앙일보 경영권 인수를 위한 공정거래위원회 기업결합 심사가 승인되면서 매각이 막바지 단계에 진입함.",
+    "company": "중앙일보",
+    "acquirer": "다우기술·사람인·CJ·신세계 컨소시엄",
+    "type": "strategic",
+    "tags": [
+      "strategic"
+    ],
+    "ev": null,
+    "deal_stage": "계약",
+    "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8745333&ref=A",
+    "date": "2026.12.22"
+  },
+  {
+    "title": "급식에서 오션뷰 뷔페까지... 한화 품서 외연 넓히는 아워홈",
+    "summary": "한화호텔앤드리조트가 오너가 경영권 분쟁으로 매물로 나온 아워홈을 인수하며 사업 외연을 넓히는 전략적 M&A를 추진했다.",
+    "company": "아워홈",
+    "acquirer": "한화호텔앤드리조트",
+    "type": "strategic",
+    "tags": [
+      "strategic"
+    ],
+    "ev": null,
+    "deal_stage": "완료",
+    "url": "https://www.insight.co.kr/news/587128",
+    "date": "2026.12.22"
+  },
+  {
+    "title": "홈플러스 매각 불확실성 지속…한투 투자 의향 철회",
+    "summary": "MBK파트너스가 추진 중인 홈플러스 매각 과정에서 한국투자증권이 인수 금융 투자의향을 철회하는 등 딜 진행의 불확실성이 지속되고 있다.",
+    "company": "홈플러스",
+    "acquirer": "MBK파트너스",
+    "type": "exit",
+    "tags": [
+      "exit"
+    ],
+    "ev": null,
+    "deal_stage": "협상",
+    "url": "https://zdnet.co.kr/view/?no=20261222143838",
+    "date": "2026.12.22"
+  },
+  {
     "title": "스틱인베스트먼트, 육가공기업 에쓰푸드에 700억원 투자",
     "summary": "사모펀드(PEF) 운용사 스틱인베스트먼트가 국내 육가공 전문기업 에쓰푸드가 발행한 700억원 규모의 영구사채를 인수하며 투자를 단행했다.",
     "company": "에쓰푸드",
@@ -1258,145 +1398,5 @@
     "deal_stage": "계약",
     "url": "https://dealsite.co.kr/articles/174480",
     "date": "2026.12.10"
-  },
-  {
-    "title": "코오롱, '코오롱티슈진' 1000억 규모 유상증자에 참여",
-    "summary": "IMM크레딧앤솔루션이 파이프솔루션7호를 통해 코오롱티슈진의 1000억원 규모 교환사채(유상증자 연계 구조)를 인수하는 딜.",
-    "company": "코오롱티슈진",
-    "acquirer": "IMM크레딧앤솔루션",
-    "type": "acq",
-    "tags": [
-      "acq"
-    ],
-    "ev": "1000억원",
-    "deal_stage": "계약",
-    "url": "http://www.newsbrite.net/news/articleView.html?idxno=202039",
-    "date": "2026.12.09"
-  },
-  {
-    "title": "골드만삭스, 티맵 인수 추진 본궤도… 인수금융 주선사에 NH투자證",
-    "summary": "골드만삭스가 어펄마캐피탈과 이스트브릿지파트너스가 보유한 티맵모빌리티 인수를 추진하며, 인수금융 주선사로 NH투자증권을 선정하는 등 협상이 본궤도에 올랐다.",
-    "company": "티맵모빌리티",
-    "acquirer": "골드만삭스",
-    "type": "acq",
-    "tags": [
-      "acq"
-    ],
-    "ev": null,
-    "deal_stage": "협상",
-    "url": "https://biz.chosun.com/stock/market_trend/2026/12/09/OR4RCPEYEJDXPPOEPK32HEJETA/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-    "date": "2026.12.09"
-  },
-  {
-    "title": "45년 전통 메종글래드 제주호텔 2200억 매각",
-    "summary": "DL그룹 계열사인 ㈜글래드호텔앤리조트가 메종글래드제주 호텔을 재무적 투자자(FI)가 조성한 사모펀드에 2200억 원 규모로 매각하는 거래를 추진한다.",
-    "company": "글래드호텔앤리조트",
-    "acquirer": "사모펀드(FI)",
-    "type": "exit",
-    "tags": [
-      "exit"
-    ],
-    "ev": "2200억원",
-    "deal_stage": "협상",
-    "url": "https://www.jejusori.net/news/articleView.html?idxno=509123",
-    "date": "2026.12.09"
-  },
-  {
-    "title": "[롯데렌탈 M&A] 내년 2월 상폐…개정 자본시장법 취지 '선제 반영'",
-    "summary": "글로벌 사모펀드 운용사 TPG가 특수목적법인(SPC)을 통해 롯데렌탈을 완전자회사로 편입하고 상장폐지를 추진하는 M&A 거래이다.",
-    "company": "롯데렌탈",
-    "acquirer": "텍사스퍼시픽그룹(TPG)",
-    "type": "acq",
-    "tags": [
-      "acq"
-    ],
-    "ev": null,
-    "deal_stage": "계약",
-    "url": "https://www.bloter.net/news/articleView.html?idxno=680752",
-    "date": "2026.12.08"
-  },
-  {
-    "title": "HB인베스트, 다원파워트론 매각에 회수 청신호…투자금 6배 기대",
-    "summary": "사모펀드 운용사 노앤파트너스가 다원파워트론 경영권 인수를 추진하는 과정에서, 재무적 투자자인 HB인베스트먼트가 보유한 지분도 함께 매각하여 투자금 회수를 추진하고 있다.",
-    "company": "다원파워트론",
-    "acquirer": "노앤파트너스",
-    "type": "exit",
-    "tags": [
-      "exit"
-    ],
-    "ev": null,
-    "deal_stage": "협상",
-    "url": "https://www.topdaily.kr/articles/113375",
-    "date": "2026.12.08"
-  },
-  {
-    "title": "F&F, 2.5조 빚내서 테일러메이드 삼킬까…믿었던 MLB·디스커버리 동반...",
-    "summary": "F&F가 센트로이드인베스트먼트파트너스가 보유한 테일러메이드 인수(콜옵션 행사 등)를 추진하는 과정에서 대규모 차입을 검토하고 있는 M&A 딜 기사이다.",
-    "company": "테일러메이드골프",
-    "acquirer": "에프앤에프",
-    "type": "strategic",
-    "tags": [
-      "strategic"
-    ],
-    "ev": "3조8000억원",
-    "deal_stage": "협상",
-    "url": "https://www.newsquest.co.kr/news/articleView.html?idxno=306728",
-    "date": "2026.12.08"
-  },
-  {
-    "title": "[단독] 우리투자증권, 한화생명 애큐온 인수 5030억원 주선…임종룡 비...",
-    "summary": "한화생명과 센트로이드인베스트먼트파트너스가 글로벌 PEF 운용사 EQT로부터 애큐온캐피탈을 인수하는 5030억원 규모의 주식매매계약(SPA)을 체결했다.",
-    "company": "애큐온캐피탈",
-    "acquirer": "한화생명",
-    "type": "acq",
-    "tags": [
-      "acq"
-    ],
-    "ev": "5030억원",
-    "deal_stage": "계약",
-    "url": "https://news.mtn.co.kr/article/2026120815192553404",
-    "date": "2026.12.08"
-  },
-  {
-    "title": "회생기업서 알짜 찾은 노앤파트너스…다원파워트론 인수로 반도체 투자...",
-    "summary": "국내 사모펀드 운용사 노앤파트너스가 회생절차 중인 반도체 전력장비 전문기업 다원파워트론 인수를 추진하며 반도체 부문 투자를 확대함.",
-    "company": "다원파워트론",
-    "acquirer": "노앤파트너스",
-    "type": "acq",
-    "tags": [
-      "acq"
-    ],
-    "ev": null,
-    "deal_stage": "협상",
-    "url": "https://www.etoday.co.kr/news/view/2658110",
-    "date": "2026.12.08"
-  },
-  {
-    "title": "TPG, 공개매수로 롯데렌탈 지분 94% 확보⋯'상장폐지' 청신호",
-    "summary": "글로벌 사모펀드(PE) TPG가 공개매수를 통해 롯데렌탈 지분 94%를 확보하며 상장폐지 절차를 밟게 되었다.",
-    "company": "롯데렌탈",
-    "acquirer": "TPG",
-    "type": "acq",
-    "tags": [
-      "acq"
-    ],
-    "ev": null,
-    "deal_stage": "완료",
-    "url": "https://www.etoday.co.kr/news/view/2657754",
-    "date": "2026.12.07"
-  },
-  {
-    "title": "덩치 키워도 주인 찾기 어렵다… 외식 프랜차이즈 매각 장기화",
-    "summary": "어피니티에쿼티파트너스가 버거킹과 팀홀튼 운영사인 BKR의 매각을 추진하고 있으나 장기화되고 있다.",
-    "company": "비케이알",
-    "acquirer": "어피니티에쿼티파트너스",
-    "type": "exit",
-    "tags": [
-      "exit"
-    ],
-    "ev": "1조원",
-    "deal_stage": "협상",
-    "url": "http://www.the-biz.co.kr/news/articleView.html?idxno=732174",
-    "date": "2026.11.26"
   }
 ]
