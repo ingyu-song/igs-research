@@ -1,5 +1,103 @@
 [
   {
+    "title": "[Invest]웰투시, 내년 신일글로벌 매각 가시화…연초 주관사 선정 전망",
+    "summary": "사모펀드 운용사 웰투시인베스트먼트가 보유한 선회베어링 제조업체 신일글로벌의 매각을 위해 내년 초 주관사를 선정하고 M&A 시장에 매물로 내놓을 예정이다.",
+    "company": "신일글로벌",
+    "acquirer": "웰투시인베스트먼트",
+    "type": "exit",
+    "tags": [
+      "exit"
+    ],
+    "ev": null,
+    "deal_stage": "소문",
+    "url": "https://www.investchosun.com/site/data/html_dir/2026/12/23/2026122380155.html",
+    "date": "2026.12.23"
+  },
+  {
+    "title": "매출 5.5배 큰 기업 품는 아이텍…900억 유증으로 AI 소재사업 승부수",
+    "summary": "반도체 테스트 기업 아이텍이 사모펀드(PEF) 운용사 부산에쿼티파트너스가 인수한 넥스플렉스 지분 인수에 참여하며 AI 소재 사업 확장을 추진한다.",
+    "company": "넥스플렉스",
+    "acquirer": "아이텍",
+    "type": "strategic",
+    "tags": [
+      "strategic"
+    ],
+    "ev": null,
+    "deal_stage": "계약",
+    "url": "https://www.fnnews.com/news/202612231515115891",
+    "date": "2026.12.23"
+  },
+  {
+    "title": "美 에너지퓨얼스, 호주산 희토류 원료 추가 확보…탈중국 공급망 강화",
+    "summary": "미국 에너지퓨얼스가 사모펀드 아라파트너스로부터 독일 자성체 전문기업 바쿰슈멜체(VAC) 지분 100%를 약 19억 달러에 인수하는 최종 계약을 체결함.",
+    "company": "바쿰슈멜체",
+    "acquirer": "에너지퓨얼스",
+    "type": "strategic",
+    "tags": [
+      "strategic"
+    ],
+    "ev": "약 19억 달러",
+    "deal_stage": "계약",
+    "url": "https://www.theguru.co.kr/news/article.html?no=111461",
+    "date": "2026.12.23"
+  },
+  {
+    "title": "SK텔레콤, AI 인프라 사업 지분가치 6.3조원…경영권 유지하며 3조원 투...",
+    "summary": "SK텔레콤이 AI 인프라 사업의 경영권을 유지한 채 글로벌 사모펀드 운용사 등에 지분 49%를 개방하여 약 3조원 규모의 투자를 유치하는 거래를 추진한다.",
+    "company": "에스케이텔레콤",
+    "acquirer": "글로벌 사모펀드 운용사",
+    "type": "acq",
+    "tags": [
+      "acq"
+    ],
+    "ev": "6.3조원",
+    "deal_stage": "협상",
+    "url": "https://sateconomy.co.kr/news/view/1065587621647547",
+    "date": "2026.12.23"
+  },
+  {
+    "title": "아이텍, 900억 유상증자로 넥스플렉스 인수 속도…AI 사업 시너지 주목",
+    "summary": "코스닥 상장사 아이텍이 900억원 규모의 유상증자를 통해 부산에쿼티파트너스의 넥스플렉스 인수전에 참여하며 경영권 인수 절차를 추진하고 있다.",
+    "company": "넥스플렉스",
+    "acquirer": "부산에쿼티파트너스",
+    "type": "acq",
+    "tags": [
+      "acq"
+    ],
+    "ev": "6900억원",
+    "deal_stage": "계약",
+    "url": "https://www.greened.kr/news/articleView.html?idxno=358449",
+    "date": "2026.12.23"
+  },
+  {
+    "title": "[TOP's Pick] 아이텍, 넥스플렉스 인수 본궤도…신성장동력 확보",
+    "summary": "부산에쿼티파트너스가 설립한 인수목적회사 비이피고진이 MBK파트너스 측으로부터 넥스플렉스 지분 83.13%를 6900억원에 인수하는 주식매매계약(SPA)을 체결하며 인수를 추진하고 있다.",
+    "company": "넥스플렉스",
+    "acquirer": "부산에쿼티파트너스",
+    "type": "acq",
+    "tags": [
+      "acq"
+    ],
+    "ev": "6900억원",
+    "deal_stage": "계약",
+    "url": "https://www.topdaily.kr/articles/113601",
+    "date": "2026.12.23"
+  },
+  {
+    "title": "SK텔레콤, AIDC 투자 8조 원 확보 전망",
+    "summary": "SK텔레콤은 인적분할로 출범하는 SK호라이즌의 지분 일부를 사모펀드(PE)에 매각하여 투자금을 유치할 계획이며, 기업가치는 약 5조원으로 평가된다.",
+    "company": "에스케이호라이즌",
+    "acquirer": "사모펀드(PE)",
+    "type": "sec",
+    "tags": [
+      "sec"
+    ],
+    "ev": "5조원",
+    "deal_stage": "협상",
+    "url": "https://www.consumuch.com/news/articleView.html?idxno=79912",
+    "date": "2026.12.23"
+  },
+  {
     "title": "약손명가, 173억 소송에도 M&A 추진…45% 영업이익률의 이면",
     "summary": "국내 사모펀드 운용사 NPX프라이빗에쿼티(NPX PE)가 약손명가의 인수 우선협상대상자로 선정되어 내년 3월 본계약 체결을 목표로 M&A를 추진하고 있다.",
     "company": "약손명가",
@@ -1299,104 +1397,6 @@
     "ev": null,
     "deal_stage": "협상",
     "url": "https://www.edaily.co.kr/News/Read?newsId=04313206645677208&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-    "date": "2026.12.10"
-  },
-  {
-    "title": "코오롱인더, 디스플레이·반도체 소재 사업부 IMM PE에 2208억에 매각",
-    "summary": "코오롱인더스트리가 디스플레이 및 반도체 소재 사업부를 사모펀드 운용사 IMM프라이빗에쿼티(IMM PE)에 2208억 원에 매각하는 계약을 체결함.",
-    "company": "코오롱인더스트리",
-    "acquirer": "IMM프라이빗에쿼티",
-    "type": "exit",
-    "tags": [
-      "exit"
-    ],
-    "ev": "2208억원",
-    "deal_stage": "계약",
-    "url": "https://www.hankyung.com/article/202612102803r",
-    "date": "2026.12.10"
-  },
-  {
-    "title": "IMM PE, 코오롱 소재 사업부 인수…SPA 체결 [시그널]",
-    "summary": "사모펀드(PEF) 운용사 IMM프라이빗에쿼티(PE)가 코오롱인더스트리의 디스플레이 코팅액 및 반도체 소재 사업부를 인수하는 주식매매계약(SPA)을 체결했다.",
-    "company": "코오롱인더스트리",
-    "acquirer": "IMM프라이빗에쿼티",
-    "type": "acq",
-    "tags": [
-      "acq"
-    ],
-    "ev": null,
-    "deal_stage": "계약",
-    "url": "https://www.sedaily.com/article/20125378?ref=naver",
-    "date": "2026.12.10"
-  },
-  {
-    "title": "한화갤러리아, 파이브가이즈 경영권 350억원에 매각…지분 9% 유지",
-    "summary": "한화갤러리아가 미국 버거 브랜드 파이브가이즈를 운영하는 에프지코리아의 경영권을 사모펀드(PEF) 운용사 H&Q코리아에 350억원에 매각하는 계약을 체결했다.",
-    "company": "에프지코리아",
-    "acquirer": "H&Q에쿼티파트너스",
-    "type": "acq",
-    "tags": [
-      "acq"
-    ],
-    "ev": "350억원",
-    "deal_stage": "계약",
-    "url": "https://www.ajunews.com/view/20261210180546231",
-    "date": "2026.12.10"
-  },
-  {
-    "title": "코오롱인더, IMM PE에 2208억 규모 전자재료 사업 매각",
-    "summary": "코오롱인더스트리가 스페셜티 사업본부 내 전자재료 사업부문과 관련 지분을 사모펀드 운용사 IMM프라이빗에쿼티(IMM PE)에 2208억 원 규모로 매각하는 본계약을 체결했다.",
-    "company": "코오롱인더스트리",
-    "acquirer": "IMM프라이빗에쿼티",
-    "type": "exit",
-    "tags": [
-      "exit"
-    ],
-    "ev": "2208억원",
-    "deal_stage": "계약",
-    "url": "https://www.m-i.kr/news/articleView.html?idxno=2029752",
-    "date": "2026.12.10"
-  },
-  {
-    "title": "코오롱인더, 전자재료 2208억에 매각…‘고부가 소재’ 집중",
-    "summary": "코오롱인더스트리가 전자재료 사업을 사모펀드 운용사 IMM프라이빗에쿼티(IMM PE)에 2208억원에 매각하는 계약을 체결했다.",
-    "company": "코오롱인더스트리",
-    "acquirer": "IMM프라이빗에쿼티",
-    "type": "exit",
-    "tags": [
-      "exit"
-    ],
-    "ev": "2208억원",
-    "deal_stage": "계약",
-    "url": "http://www.newstomato.com/ReadNews.aspx?no=1323816&inflow=N",
-    "date": "2026.12.10"
-  },
-  {
-    "title": "코오롱인더, 범용 전자재료 사업부문 2200억에 사모펀드에 매각",
-    "summary": "코오롱인더스트리가 범용 전자재료 사업부문 및 관련 지분을 2200억원에 사모펀드에 매각하는 안을 이사회에서 승인했다.",
-    "company": "코오롱인더스트리",
-    "acquirer": "사모펀드",
-    "type": "exit",
-    "tags": [
-      "exit"
-    ],
-    "ev": "2200억원",
-    "deal_stage": "계약",
-    "url": "https://www.livebiz.today/news/articleView.html?idxno=207480",
-    "date": "2026.12.10"
-  },
-  {
-    "title": "파이브가이즈 3년 만에 손 떼는 김동선…한화갤러리아, 사업재편 속도",
-    "summary": "한화갤러리아가 사모펀드(PEF) 운용사 H&Q에 파이브가이즈를 운영하는 에프지코리아 지분을 매각하고 경영권을 넘긴다.",
-    "company": "에프지코리아",
-    "acquirer": "H&Q",
-    "type": "acq",
-    "tags": [
-      "acq"
-    ],
-    "ev": "173억원",
-    "deal_stage": "계약",
-    "url": "https://dealsite.co.kr/articles/174480",
     "date": "2026.12.10"
   }
 ]
