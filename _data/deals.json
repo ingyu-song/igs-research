@@ -1,5 +1,61 @@
 [
   {
+    "title": "넥스플렉스 인수에 2190억 투입하는 아이텍...자금 조달 어떻게 하나",
+    "summary": "아이텍이 사모펀드 출자금과 우선주 투자금 등 총 2190억원을 투입해 넥스플렉스 인수를 추진하며 구체적인 자금 조달 방안이 드러났다.",
+    "company": "넥스플렉스",
+    "acquirer": "아이텍",
+    "type": "acq",
+    "tags": [
+      "acq"
+    ],
+    "ev": "2190억원",
+    "deal_stage": "계약",
+    "url": "https://www.fnnews.com/news/202612241520424823",
+    "date": "2026.12.24"
+  },
+  {
+    "title": "일감 넘치는데 현금 빠듯···STX엔진, 통매각이냐 쪼개기냐",
+    "summary": "최대주주 유암코가 보유한 STX엔진 경영권 매각을 추진 중인 가운데, 통매각 방식과 사업부 분할 매각(쪼개기)을 놓고 저울질하고 있다.",
+    "company": "에스티엑스엔진",
+    "acquirer": "유암코",
+    "type": "exit",
+    "tags": [
+      "exit"
+    ],
+    "ev": null,
+    "deal_stage": "협상",
+    "url": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=725930",
+    "date": "2026.12.24"
+  },
+  {
+    "title": "[더벨][유증&디테일] 아이텍, 창사 이래 최대 투자에 900억 증자",
+    "summary": "코스닥 상장사 아이텍이 부산EP가 조성하는 사모펀드(PEF) 및 인수목적법인(SPC)에 총 2190억원을 투자하기 위해 900억원 규모의 유상증자를 추진한다.",
+    "company": "아이텍",
+    "acquirer": "아이텍",
+    "type": "strategic",
+    "tags": [
+      "strategic"
+    ],
+    "ev": "900억원",
+    "deal_stage": "협상",
+    "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612210146517650105769",
+    "date": "2026.12.24"
+  },
+  {
+    "title": "약손명가, 12년간 200여 명 ‘해외 무비자 불법 취업 알선’ 고발 당해",
+    "summary": "국내 사모펀드 운용사 NPX프라이빗에쿼티(NPX PE)가 약손명가 인수 우선협상대상자로 선정되어 본 계약을 목표로 협상을 진행 중이다.",
+    "company": "약손명가",
+    "acquirer": "NPX프라이빗에쿼티",
+    "type": "acq",
+    "tags": [
+      "acq"
+    ],
+    "ev": null,
+    "deal_stage": "협상",
+    "url": "https://ilyo.co.kr/?ac=article_view&entry_id=514231",
+    "date": "2026.12.24"
+  },
+  {
     "title": "[Invest]웰투시, 내년 신일글로벌 매각 가시화…연초 주관사 선정 전망",
     "summary": "사모펀드 운용사 웰투시인베스트먼트가 보유한 선회베어링 제조업체 신일글로벌의 매각을 위해 내년 초 주관사를 선정하고 M&A 시장에 매물로 내놓을 예정이다.",
     "company": "신일글로벌",
@@ -1341,62 +1397,6 @@
     "ev": "523억원",
     "deal_stage": "계약",
     "url": "https://www.jemin.com/news/articleView.html?idxno=851202",
-    "date": "2026.12.10"
-  },
-  {
-    "title": "김동선표 파이브가이즈 새 주인 찾았다…한화갤러리아, 350억원에 매각",
-    "summary": "한화갤러리아가 미국 햄버거 브랜드 파이브가이즈의 국내 운영사인 에프지코리아의 경영권을 사모펀드(PEF) 운용사 H&Q코리아에 350억원에 매각했다.",
-    "company": "에프지코리아",
-    "acquirer": "H&Q코리아",
-    "type": "acq",
-    "tags": [
-      "acq"
-    ],
-    "ev": "350억원",
-    "deal_stage": "완료",
-    "url": "https://www.ddaily.co.kr/page/view/2026121020161027109",
-    "date": "2026.12.10"
-  },
-  {
-    "title": "한화갤러리아, 파이브가이즈 운영사 350억원에 매각…지분 9% 남긴다",
-    "summary": "한화갤러리아가 파이브가이즈 국내 운영사인 에프지코리아의 경영권 지분을 사모펀드 운용사 H&Q코리아의 SPC인 에프지아시아홀딩스에 약 350억원에 매각한다.",
-    "company": "에프지코리아",
-    "acquirer": "H&Q코리아",
-    "type": "exit",
-    "tags": [
-      "exit"
-    ],
-    "ev": "350억원",
-    "deal_stage": "계약",
-    "url": "https://daily.hankooki.com/news/articleView.html?idxno=1434449",
-    "date": "2026.12.10"
-  },
-  {
-    "title": "코오롱인더스트리, 전자재료 사업 2208억원에 매각…IMM PE와 본계약 체...",
-    "summary": "코오롱인더스트리가 전자재료 사업부문(중국 혜주법인 지분 전량 및 스페셜티 사업본부 DFR·OC)을 사모펀드 운용사 IMM PE에 2208억원에 매각하는 본계약을 체결했다.",
-    "company": "코오롱인더스트리",
-    "acquirer": "IMM프라이빗에쿼티",
-    "type": "exit",
-    "tags": [
-      "exit"
-    ],
-    "ev": "2208억원",
-    "deal_stage": "계약",
-    "url": "https://www.ziksir.com/news/articleView.html?idxno=156585",
-    "date": "2026.12.10"
-  },
-  {
-    "title": "[마켓인]IMM PE, 반도체 소부장 투자 속도…코오롱인더 소재 사업 인수",
-    "summary": "국내 사모펀드(PEF) 운용사 IMM프라이빗에쿼티(IMM PE)가 코오롱인더스트리의 반도체 및 디스플레이 소재 사업부를 카브아웃 방식으로 인수하는 거래를 추진한다.",
-    "company": "코오롱인더스트리",
-    "acquirer": "IMM프라이빗에쿼티",
-    "type": "acq",
-    "tags": [
-      "acq"
-    ],
-    "ev": null,
-    "deal_stage": "협상",
-    "url": "https://www.edaily.co.kr/News/Read?newsId=04313206645677208&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
     "date": "2026.12.10"
   }
 ]
