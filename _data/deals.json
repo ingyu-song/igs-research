@@ -1,5 +1,103 @@
 [
   {
+    "title": "빚 1조원 육박하는데…MBK, 골프존카운티 매각 앞두고 또 배당 '논란'",
+    "summary": "사모펀드 MBK파트너스가 골프존카운티의 매각을 추진 중인 가운데, 더시에나그룹이 새로운 인수자로 거론되고 있다.",
+    "company": "골프존카운티",
+    "acquirer": "MBK파트너스",
+    "type": "exit",
+    "tags": [
+      "exit"
+    ],
+    "ev": null,
+    "deal_stage": "협상",
+    "url": "http://www.queen.co.kr/news/articleView.html?idxno=468550",
+    "date": "2026.12.25"
+  },
+  {
+    "title": "골드만삭스, 티맵모빌리티 6천억원에 경영권 인수…SK스퀘어 2대주주로",
+    "summary": "골드만삭스가 티맵모빌리티의 경영권을 6천억원에 인수하고, 기존 대주주인 SK스퀘어는 2대 주주로 남게 되는 M&A 거래가 추진됨.",
+    "company": "티맵모빌리티",
+    "acquirer": "골드만삭스",
+    "type": "acq",
+    "tags": [
+      "acq"
+    ],
+    "ev": "6천억원",
+    "deal_stage": "협상",
+    "url": "https://www.jemin.com/news/articleView.html?idxno=855123",
+    "date": "2026.12.25"
+  },
+  {
+    "title": "티맵, 골드만삭스가 6000억원에 인수···임직원은 고용 승계",
+    "summary": "골드만삭스가 티맵을 6000억원 규모에 인수하며 임직원 고용을 승계하기로 함.",
+    "company": "티맵",
+    "acquirer": "골드만삭스",
+    "type": "acq",
+    "tags": [
+      "acq"
+    ],
+    "ev": "6000억원",
+    "deal_stage": "계약",
+    "url": "https://www.todaykorea.co.kr/news/articleView.html?idxno=411034",
+    "date": "2026.12.25"
+  },
+  {
+    "title": "[뉴욕 특징주] XPLR 인프라, 아레스 피인수에 96% 폭등…AI 전력 수요에...",
+    "summary": "미국 재생에너지 기업 XPLR 인프라스트럭처가 사모펀드 아레스 매니지먼트에 피인수된다는 소식에 주가가 급등했다.",
+    "company": "XPLR 인프라스트럭처",
+    "acquirer": "아레스 매니지먼트",
+    "type": "acq",
+    "tags": [
+      "acq"
+    ],
+    "ev": null,
+    "deal_stage": "계약",
+    "url": "https://www.moneystorm.kr/news/articleView.html?idxno=10039",
+    "date": "2026.12.25"
+  },
+  {
+    "title": "美 재생에너지 XPLR, 아레스에 인수...주가 96%↑",
+    "summary": "미국 재생에너지 업체 XPLR 인프라스트럭처가 투자운용사 아레스 매니지먼트에 피인수되는 거래가 발표됐다.",
+    "company": "XPLR 인프라스트럭처",
+    "acquirer": "아레스 매니지먼트",
+    "type": "acq",
+    "tags": [
+      "acq"
+    ],
+    "ev": null,
+    "deal_stage": "계약",
+    "url": "http://www.opinionnews.co.kr/news/articleView.html?idxno=148886",
+    "date": "2026.12.25"
+  },
+  {
+    "title": "티맵, 6000억원에 팔렸다..골드만삭스 경영권 인수",
+    "summary": "골드만삭스가 티맵모빌리티의 경영권을 6000억원에 인수하는 거래가 성사되었습니다.",
+    "company": "티맵모빌리티",
+    "acquirer": "골드만삭스",
+    "type": "acq",
+    "tags": [
+      "acq"
+    ],
+    "ev": "6000억원",
+    "deal_stage": "계약",
+    "url": "http://www.breaknews.com/1264053",
+    "date": "2026.12.25"
+  },
+  {
+    "title": "아레스, 美재생에너지 XPLR 인수 합의…XPLR 주가 96%↑",
+    "summary": "글로벌 사모펀드 아레스가 미국 재생에너지 업체 XPLR 인프라스트럭처를 인수하기로 합의했다고 발표했다.",
+    "company": "XPLR 인프라스트럭처",
+    "acquirer": "아레스",
+    "type": "acq",
+    "tags": [
+      "acq"
+    ],
+    "ev": null,
+    "deal_stage": "계약",
+    "url": "https://www.yna.co.kr/view/AKR20261225010600009?input=1195m",
+    "date": "2026.12.25"
+  },
+  {
     "title": "넥스플렉스 인수에 2190억 투입하는 아이텍...자금 조달 어떻게 하나",
     "summary": "아이텍이 사모펀드 출자금과 우선주 투자금 등 총 2190억원을 투입해 넥스플렉스 인수를 추진하며 구체적인 자금 조달 방안이 드러났다.",
     "company": "넥스플렉스",
@@ -1300,103 +1398,5 @@
     "deal_stage": "계약",
     "url": "https://www.sedaily.com/article/20125746?ref=naver",
     "date": "2026.12.11"
-  },
-  {
-    "title": "한화갤러리아, 파이브가이즈 경영권 350억에 매각 추진…잔여 지분 공동...",
-    "summary": "한화갤러리아가 파이브가이즈를 운영하는 에프지코리아의 경영권 주식을 사모펀드 운용사 H&Q코리아 측에 약 350억원에 매각하는 계약을 체결함.",
-    "company": "에프지코리아",
-    "acquirer": "H&Q코리아",
-    "type": "exit",
-    "tags": [
-      "exit"
-    ],
-    "ev": "350억원",
-    "deal_stage": "계약",
-    "url": "https://sateconomy.co.kr/news/view/1065590356531819",
-    "date": "2026.12.11"
-  },
-  {
-    "title": "코오롱인더스트리, 전자재료 사업 2208억원에 매각…고부가 핵심사업에...",
-    "summary": "코오롱인더스트리가 전자재료 사업부문을 사모펀드 운용사 IMM프라이빗에쿼티(IMM PE)에 2208억원에 매각하는 본계약을 체결했다.",
-    "company": "코오롱인더스트리",
-    "acquirer": "IMM프라이빗에쿼티",
-    "type": "acq",
-    "tags": [
-      "acq"
-    ],
-    "ev": "2208억원",
-    "deal_stage": "계약",
-    "url": "http://www.thefirstmedia.net/news/articleView.html?idxno=216199",
-    "date": "2026.12.11"
-  },
-  {
-    "title": "대기업 떠나고 사모펀드 채운다…5조 햄버거 지형 변화 빨라졌다",
-    "summary": "사모펀드 운용사 H&Q코리아가 한화갤러리아가 보유한 에프지코리아의 지분을 약 350억원에 인수하고 유상증자에 참여했다.",
-    "company": "에프지코리아",
-    "acquirer": "H&Q코리아",
-    "type": "acq",
-    "tags": [
-      "acq"
-    ],
-    "ev": "350억원",
-    "deal_stage": "완료",
-    "url": "https://www.newsway.co.kr/news/view?ud=2026121115453137262",
-    "date": "2026.12.11"
-  },
-  {
-    "title": "한화 3남이 들여온 ‘파이브가이즈’…3년 반 만에 사모펀드로",
-    "summary": "국내 사모펀드(PEF) 운용사 H&Q코리아가 한화갤러리아 자회사이자 파이브가이즈 국내 운영사인 에프지코리아의 지분과 유상증자 참여를 통해 경영권을 인수하는 거래를 추진한다.",
-    "company": "에프지코리아",
-    "acquirer": "H&Q코리아",
-    "type": "acq",
-    "tags": [
-      "acq"
-    ],
-    "ev": null,
-    "deal_stage": "계약",
-    "url": "https://www.mk.co.kr/article/12231907",
-    "date": "2026.12.11"
-  },
-  {
-    "title": "코오롱인더, 전자재료 사업 2208억원에 IMM PE로 넘긴다",
-    "summary": "코오롱인더스트리가 반도체 패키지와 디스플레이용 전자재료 사업을 2208억원에 사모펀드(PEF) 운용사인 IMM프라이빗에쿼티에 매각하기로 했다.",
-    "company": "코오롱인더스트리",
-    "acquirer": "IMM프라이빗에쿼티",
-    "type": "acq",
-    "tags": [
-      "acq"
-    ],
-    "ev": "2208억원",
-    "deal_stage": "계약",
-    "url": "https://www.thelec.kr/news/articleView.html?idxno=66676",
-    "date": "2026.12.11"
-  },
-  {
-    "title": "김동선 햄버거 '파이브가이즈', 350억에 매각",
-    "summary": "사모펀드(PEF) 운용사 H&Q코리아가 파이브가이즈 국내 운영사인 에프지코리아의 구주 및 전환우선주를 인수하며 투자 및 경영에 참여한다.",
-    "company": "에프지코리아",
-    "acquirer": "H&Q코리아",
-    "type": "acq",
-    "tags": [
-      "acq"
-    ],
-    "ev": "523억원",
-    "deal_stage": "계약",
-    "url": "http://www.4th.kr/news/articleView.html?idxno=2123939",
-    "date": "2026.12.10"
-  },
-  {
-    "title": "한화갤러리아, 파이브가이즈 경영권 350억원에 매각…H&Q코리아 새 주인...",
-    "summary": "한화갤러리아가 에프지코리아(파이브가이즈 국내 법인)의 경영권을 사모투자펀드 운용사 H&Q코리아에 매각하며, 구주 매입과 신규 자본 투입을 합산한 거래 규모는 약 523억원이다.",
-    "company": "에프지코리아",
-    "acquirer": "H&Q코리아",
-    "type": "acq",
-    "tags": [
-      "acq"
-    ],
-    "ev": "523억원",
-    "deal_stage": "계약",
-    "url": "https://www.jemin.com/news/articleView.html?idxno=851202",
-    "date": "2026.12.10"
   }
 ]
