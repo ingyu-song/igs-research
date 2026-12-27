@@ -1,5 +1,47 @@
 [
   {
+    "title": "아이텍, 900억 유상증자…최대주주 측 청약 예정액은 36억뿐",
+    "summary": "아이텍이 넥스플렉스 인수를 위한 사모펀드(PEF) 출자 자금을 마련하기 위해 900억원 규모의 유상증자를 추진한다.",
+    "company": "아이텍",
+    "acquirer": "아이텍",
+    "type": "strategic",
+    "tags": [
+      "strategic"
+    ],
+    "ev": "900억원",
+    "deal_stage": "협상",
+    "url": "https://www.m-i.kr/news/articleView.html?idxno=2035415",
+    "date": "2026.12.27"
+  },
+  {
+    "title": "SK스퀘어, 티맵모빌리티 경영권 골드만삭스에 6000억원 매각…AI·반도체...",
+    "summary": "SK스퀘어가 자회사 티맵모빌리티의 경영권을 골드만삭스에 약 6000억원 규모로 매각하는 거래를 추진한다.",
+    "company": "티맵모빌리티",
+    "acquirer": "골드만삭스",
+    "type": "acq",
+    "tags": [
+      "acq"
+    ],
+    "ev": "6000억원",
+    "deal_stage": "협상",
+    "url": "https://www.thepublic.kr/news/articleView.html?idxno=333201",
+    "date": "2026.12.27"
+  },
+  {
+    "title": "미래에셋·브레인 국민성장펀드 자펀드, 넥스플렉스 CB 300억 투자 검토",
+    "summary": "부산에쿼티파트너스가 추진하는 넥스플렉스 인수 거래에 미래에셋벤처투자와 브레인자산운용의 국민성장펀드 자펀드가 300억원 규모의 전환사채(CB) 인수 참여를 검토하고 있다.",
+    "company": "넥스플렉스",
+    "acquirer": "부산에쿼티파트너스",
+    "type": "acq",
+    "tags": [
+      "acq"
+    ],
+    "ev": "300억원",
+    "deal_stage": "협상",
+    "url": "https://biz.chosun.com/stock/market_trend/2026/12/27/J7QR2IDV35CQRIS76WPQCSNK4Q/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+    "date": "2026.12.27"
+  },
+  {
     "title": "\"화장품 다음은 피부과\"…돈 냄새 맡은 사모펀드들 몰려간다",
     "summary": "케이스톤파트너스가 필러 제조업체 제이원글로벌의 경영권을 인수하는 계약을 체결하며 사모펀드의 미용의료 분야 투자가 활발히 이어지고 있다.",
     "company": "제이원글로벌",
@@ -1356,47 +1398,5 @@
     "deal_stage": "완료",
     "url": "https://www.mt.co.kr/society/2026/12/12/2026120909211097838",
     "date": "2026.12.12"
-  },
-  {
-    "title": "\"매일 사 먹으면서도 몰랐네\"…한국인 출근길부터 저녁 식탁까지 파고든...",
-    "summary": "졸리비와 사모펀드 엘리베이션에쿼티파트너스가 저가 커피 브랜드 컴포즈커피를 4700억원에 인수하고, 샤브올데이 운영사 지분을 1200억원에 인수했다.",
-    "company": "제이엠컴퍼니",
-    "acquirer": "엘리베이션에쿼티파트너스",
-    "type": "acq",
-    "tags": [
-      "acq"
-    ],
-    "ev": "4700억원",
-    "deal_stage": "완료",
-    "url": "https://view.asiae.co.kr/article/2026121110314830803",
-    "date": "2026.12.12"
-  },
-  {
-    "title": "태국 자본에 팔린 본촌치킨, 싱가포르 재진출에 '무늬만 K치킨' 논란",
-    "summary": "국내 사모펀드 운용사 VIG파트너스가 보유하던 본촌치킨의 경영권을 태국 자본에 매각하며 엑싯을 완료함.",
-    "company": "본촌치킨",
-    "acquirer": "VIG파트너스",
-    "type": "exit",
-    "tags": [
-      "exit"
-    ],
-    "ev": null,
-    "deal_stage": "완료",
-    "url": "https://www.theguru.co.kr/news/article.html?no=110782",
-    "date": "2026.12.12"
-  },
-  {
-    "title": "바이오플러스, 자회사 제이원글로벌 585억에 매각…CB 일부 상환 검토",
-    "summary": "바이오플러스가 자회사 제이원글로벌을 사모펀드(PEF) 운용사 케이스톤파트너스 측에 585억 원에 매각하는 계약을 체결했다.",
-    "company": "제이원글로벌",
-    "acquirer": "케이스톤파트너스",
-    "type": "exit",
-    "tags": [
-      "exit"
-    ],
-    "ev": "585억원",
-    "deal_stage": "계약",
-    "url": "https://www.edaily.co.kr/News/Read?newsId=04001606645677536&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-    "date": "2026.12.11"
   }
 ]
