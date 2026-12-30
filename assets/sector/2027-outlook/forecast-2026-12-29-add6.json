@@ -1,0 +1,42 @@
+{
+ "locked": "2026-12-29",
+ "note": "Six forecasts added after the first lock file (bb396b08...). The first file is unchanged. base = share counted from history or simulated; p = final.",
+ "forecasts": [
+  {
+   "id": "rice",
+   "q": "World Bank Pink Sheet, Rice Thai 5%: 2027 annual average above 2026 annual average (USD/t)",
+   "base": "11 of 12",
+   "p": 85
+  },
+  {
+   "id": "island",
+   "q": "No blockade of Taiwan by the PRC and no PRC armed attack on Taiwan's territory or forces in 2027",
+   "p": 95,
+   "kind": "judgement"
+  },
+  {
+   "id": "card",
+   "q": "CISA Known Exploited Vulnerabilities: entries with dateAdded in 2027 above 386",
+   "model": 57,
+   "p": 57
+  },
+  {
+   "id": "virus",
+   "q": "Bundibugyo Ebola outbreak in DR Congo: cumulative confirmed cases reported by WHO reach 28,652 by 31 Dec 2027",
+   "model": 66,
+   "p": 65
+  },
+  {
+   "id": "ship",
+   "q": "China goods exports in USD: calendar 2027 above calendar 2026 (FRED XTEXVA01CNM667S or China customs)",
+   "base": "27 of 32",
+   "p": 88
+  },
+  {
+   "id": "abacus",
+   "q": "World Bank IDS total debt service, low and middle income countries: 2026 value above 2025 value ($1.399tn), as published in the first release that has 2026",
+   "base": "47 of 55",
+   "p": 85
+  }
+ ]
+}

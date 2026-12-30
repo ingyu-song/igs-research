@@ -1,0 +1,8 @@
+{
+ "locked": "2026-12-30",
+ "note": "Two forecasts added after the first two lock files (bb396b08..., e12ec77e...), which are unchanged. They replace the eclipse path (August) and the S&P coin (December) on the cover. base = share counted from history or simulated; p = final.",
+ "forecasts": [
+  {"id": "bulb", "q": "US city average electricity price per kWh (BLS, FRED APU000072610): 2027 annual average above 2026 annual average", "base": "37 of 46 years; 9 of 10 after a 3-year rise above 15%", "p": 88},
+  {"id": "fan", "q": "Japan 10-year JGB yield (MOF constant maturity, daily): 2027 average above 2026 average (2.63% through 25 Dec 2026)", "base": "12 of 15; simulations 62-77%", "p": 76}
+ ]
+}

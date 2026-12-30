@@ -1,0 +1,11 @@
+{
+ "locked": "2026-12-30",
+ "note": "Five forecasts added after the first three lock files (bb396b08..., e12ec77e..., c907a699...), which are unchanged. The Korea exports picture (July) is replaced by the KOSPI picture; the exports forecast stays in the scoring table. Locked after reading the Gemini report, so no claim of independence. base = share counted from history or simulated; p = final.",
+ "forecasts": [
+  {"id": "kospi_up", "q": "KOSPI close on the last trading day of 2027 above 5,177.80 (close of 2026-12-30)", "base": "15 indices, first close 42.5% below peak, measured 36 trading days later, next 252 trading days: 25 of 39 up (62% when averaged by year); simulations 42-53%", "p": 60},
+  {"id": "kospi_half", "q": "KOSPI closes at or above 6,906.0 (midpoint of 9,114.55 and 4,697.51) on any day of 2027", "base": "18 of 39 (42% by year); simulations 26-44%", "p": 38},
+  {"id": "kospi_full", "q": "KOSPI closes at or above 9,114.55 on any day of 2027", "base": "5 of 39 (20% by year); simulations 3-15%", "p": 10},
+  {"id": "kospi_low", "q": "KOSPI closes below 4,697.51 on any day of 2027", "base": "25 of 39 fell a further 9.3% or more; simulations 67-87%", "p": 68},
+  {"id": "jobs_neg", "q": "US private payrolls excluding health care and social assistance (USPRIV minus CES6562000001), 3-month average change below zero in any month of 2027, as published with the December 2027 report", "base": "67% of 49 months that looked like now; 37% of all months since 1990", "p": 55}
+ ]
+}
