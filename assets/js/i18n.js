@@ -64,7 +64,7 @@
       'parent.back':      '← IGS Partners',
       'brand.division':   'Research Division of IGS Partners · Seoul · Singapore',
       'bio.kicker':       'IGS PARTNERS · RESEARCH DIVISION',
-      'bio.name':         'In Gyu (Andy) Song',
+      'bio.name':         'In Gyu Song',
       'bio.role':         'Founder & Managing Partner · IGS Partners',
       'bio.desc':         'Public research archive of IGS Partners covering Korea & APAC private equity, M&A deal analysis, equity research, and financial models.',
       'bio.cred1':        'IMM Investment Singapore (Investment Intern)',
