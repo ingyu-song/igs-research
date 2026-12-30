@@ -590,3 +590,17 @@ button { font: inherit; color: inherit; cursor: pointer; }
   .tabs { overflow-x: auto; }
   .tab { white-space: nowrap; padding: 11px 14px; }
 }
+
+/* 2027 outlook headline (until 31 Jan 2027) */
+.headline { background: #0A0A0A; color: #FFFFFF; border-bottom: 1px solid rgba(152, 27, 57, 0.42); }
+.headline__in { display: grid; grid-template-columns: 236px minmax(0, 1fr); gap: 40px; align-items: center; padding-top: 18px; padding-bottom: 18px; color: inherit; text-decoration: none; }
+.headline__art { display: block; width: 100%; height: auto; }
+.headline__k { font-size: 12.5px; font-weight: 600; color: #E08A9E; }
+.headline__t { margin: 6px 0 8px; font: 500 clamp(25px, 3.2vw, 38px)/1.22 var(--serif); color: #FFFFFF; text-wrap: balance; word-break: keep-all; }
+.headline__s { margin: 0 0 16px; max-width: 620px; font-size: 14.5px; line-height: 1.6; color: rgba(255, 255, 255, 0.78); word-break: keep-all; }
+.headline__in:hover .headline__b { background: var(--burg-bright); border-color: #FFFFFF; }
+@media (max-width: 620px) {
+  .headline__in { grid-template-columns: 104px minmax(0, 1fr); gap: 16px; padding-top: 16px; padding-bottom: 16px; }
+  .headline__t { font-size: 22px; }
+  .headline__s { font-size: 13.5px; margin-bottom: 12px; }
+}
