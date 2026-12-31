@@ -1,5 +1,89 @@
 [
   {
+    "title": "실손·자동차보험 개편, 카드사 고금리 충격...금융권 덮친 해킹 사태 [...",
+    "summary": "삼성화재가 글로벌 사모펀드 KKR, 한국투자공사(KIC)와 함께 약 22억 달러 규모의 영국 특수보험사 캐노피우스 잔여 지분 인수에 나섰다.",
+    "company": "캐노피우스",
+    "acquirer": "삼성화재, KKR, 한국투자공사(KIC)",
+    "type": "strategic",
+    "tags": [
+      "strategic"
+    ],
+    "ev": "약 22억달러",
+    "deal_stage": "협상",
+    "url": "http://www.joseilbo.com/news/news_read.php?uid=582958&class=18&grp=",
+    "date": "2026.12.31"
+  },
+  {
+    "title": "롯데손해보험, 10대 1 무상감자 주총 통과…유상증자 사전 준비",
+    "summary": "신한금융지주가 사모펀드 운용사 JKL파트너스로부터 롯데손해보험 지분 77.04%를 인수하는 주식매매계약을 체결한 가운데, 롯데손해보험이 유상증자 사전 준비를 위한 무상감자를 주총에서 통과시켰다.",
+    "company": "롯데손해보험",
+    "acquirer": "신한금융지주",
+    "type": "acq",
+    "tags": [
+      "acq"
+    ],
+    "ev": "6933억원",
+    "deal_stage": "계약",
+    "url": "https://www.businessplus.kr/news/articleView.html?idxno=122418",
+    "date": "2026.12.31"
+  },
+  {
+    "title": "크레센도, 동아지질 매각 본궤도…노앤파트너스와 '바인딩 MOU'",
+    "summary": "크레센도에쿼티파트너스가 특수건설 기업 동아지질의 경영권 매각을 위해 노앤파트너스와 바인딩 MOU(구속력 있는 양해각서)를 체결하며 딜이 본궤도에 올랐다.",
+    "company": "동아지질",
+    "acquirer": "노앤파트너스",
+    "type": "exit",
+    "tags": [
+      "exit"
+    ],
+    "ev": null,
+    "deal_stage": "협상",
+    "url": "https://www.hankyung.com/article/202612313742r",
+    "date": "2026.12.31"
+  },
+  {
+    "title": "아이텍, 900억 유상증자…“넥스플렉스 인수 속도 높인다”",
+    "summary": "아이텍이 부산에쿼티파트너스 PEF가设立한 SPC를 통해 넥스플렉스를 인수하기 위해 900억 원 규모의 유상증자를 추진하며 M&A 자금 조달에 속도를 내고 있다.",
+    "company": "넥스플렉스",
+    "acquirer": "아이텍",
+    "type": "acq",
+    "tags": [
+      "acq"
+    ],
+    "ev": "900억원",
+    "deal_stage": "협상",
+    "url": "https://www.mt.co.kr/stock/2026/12/31/2026123114454215123",
+    "date": "2026.12.31"
+  },
+  {
+    "title": "[서학개미 레이더] CCC 주당 7.75달러 현금 인수안 통과…상장폐지 수순",
+    "summary": "사모펀드 GTCR이 주도하고 엘리엇 인베스트먼트 매니지먼트가 참여하는 컨소시엄이 CCC를 현금 인수를 통해 상장폐지하는 거래의 인수안이 통과되었다.",
+    "company": "CCC",
+    "acquirer": "GTCR",
+    "type": "lbo",
+    "tags": [
+      "lbo"
+    ],
+    "ev": null,
+    "deal_stage": "완료",
+    "url": "http://coinreaders.com/282208",
+    "date": "2026.12.31"
+  },
+  {
+    "title": "H&Q, 파이브가이즈 딜 클로징…한화갤러리아 협력관계로[fn마켓워치]",
+    "summary": "국내 사모펀드(PEF) 운용사 H&Q에쿼티파트너스가 파이브가이즈 인수를 위한 딜을 완료(클로징)함.",
+    "company": "에프지코리아",
+    "acquirer": "H&Q에쿼티파트너스",
+    "type": "acq",
+    "tags": [
+      "acq"
+    ],
+    "ev": null,
+    "deal_stage": "완료",
+    "url": "https://www.fnnews.com/news/202612310855298670",
+    "date": "2026.12.31"
+  },
+  {
     "title": "이스트브릿지·어펄마, 기업가치 반토막 ‘티맵’서 1.4배 벌었다",
     "summary": "사모펀드 운용사 이스트브릿지파트너스와 어펄마캐피탈이 골드만삭스의 경영권 인수에 앞서 티맵모빌리티 지분을 정리하며 엑싯을 완료했다.",
     "company": "티맵모빌리티",
@@ -1314,89 +1398,5 @@
     "deal_stage": "계약",
     "url": "https://www.etoday.co.kr/news/view/2662249",
     "date": "2026.12.17"
-  },
-  {
-    "title": "성장엔진 AIDC 떼는 SKB…'매출 5조' 청사진에도 새 먹거리 물음표",
-    "summary": "글로벌 PEF 운용사 KKR과 IMM 컨소시엄이 SK텔레콤으로부터 SK호라이즌 구주 및 신주를 포함해 총 3조 811억원 규모의 지분을 인수하는 거래를 추진한다.",
-    "company": "SK호라이즌",
-    "acquirer": "KKR·IMM 컨소시엄",
-    "type": "acq",
-    "tags": [
-      "acq"
-    ],
-    "ev": "3조811억원",
-    "deal_stage": "계약",
-    "url": "https://www.bloter.net/news/articleView.html?idxno=681619",
-    "date": "2026.12.17"
-  },
-  {
-    "title": "기업들, 데이터센터 투자 속도전…'알짜 자산'도 판다",
-    "summary": "SGC에너지가 사모펀드 운용사 노앤파트너스에 자산 지분 4%를 2000억원에 매각하는 거래를 발표했다.",
-    "company": "SGC에너지",
-    "acquirer": "노앤파트너스",
-    "type": "exit",
-    "tags": [
-      "exit"
-    ],
-    "ev": "2000억원",
-    "deal_stage": "계약",
-    "url": "https://www.hankyung.com/article/2026121646371",
-    "date": "2026.12.16"
-  },
-  {
-    "title": "산은, KDB생명 1조 수혈…IBK연금과 합병 급물살 타나",
-    "summary": "KDB생명이 KDB산업은행으로부터 1조원 규모의 자본 확충을 추진하며 IBK연금보험과의 합병 가능성이 급물살을 타고 있다.",
-    "company": "KDB생명보험",
-    "acquirer": "KDB산업은행",
-    "type": "strategic",
-    "tags": [
-      "strategic"
-    ],
-    "ev": "1조원",
-    "deal_stage": "협상",
-    "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=330252",
-    "date": "2026.12.16"
-  },
-  {
-    "title": "AP시스템, 450억 CB로 우익반도체 인수…PE가 400억 베팅 [fn마켓워치]",
-    "summary": "AP시스템이 450억원 규모의 전환사채(CB)를 통해 우익반도체를 인수하며, 이 중 400억원은 사모펀드(PEF) 운용사 제이앤프라이빗에쿼티가 책임지는 구조로 M&A를 추진한다.",
-    "company": "우익반도체",
-    "acquirer": "제이앤프라이빗에쿼티, AP시스템",
-    "type": "acq",
-    "tags": [
-      "acq"
-    ],
-    "ev": "450억원",
-    "deal_stage": "계약",
-    "url": "https://www.fnnews.com/news/202612161722511668",
-    "date": "2026.12.16"
-  },
-  {
-    "title": "[더벨]SKS PE, 성진종합전기 투자 본계약 체결…연내 클로징",
-    "summary": "사모펀드(PEF) 운용사 SKS프라이빗에쿼티(SKS PE)가 변압기 제조기업 성진종합전기의 전환사채(CB)와 상환전환우선주(RCPS) 등 총 550억원 규모의 투자를 위한 본계약을 체결하고 연내 클로징을 앞두고 있다.",
-    "company": "성진종합전기",
-    "acquirer": "SKS프라이빗에쿼티",
-    "type": "acq",
-    "tags": [
-      "acq"
-    ],
-    "ev": "550억원",
-    "deal_stage": "계약",
-    "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612141706117440102593",
-    "date": "2026.12.16"
-  },
-  {
-    "title": "MBK \"롯데카드 매각 복수후보 논의 중…불발설 사실무근\"",
-    "summary": "사모펀드(PEF) 운용사 MBK파트너스가 롯데카드 매각을 위해 복수의 인수 후보들과 정상적으로 협상을 진행 중이다.",
-    "company": "롯데카드",
-    "acquirer": "MBK파트너스",
-    "type": "exit",
-    "tags": [
-      "exit"
-    ],
-    "ev": null,
-    "deal_stage": "협상",
-    "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=907039",
-    "date": "2026.12.16"
   }
 ]
