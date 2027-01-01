@@ -1,5 +1,61 @@
 [
   {
+    "title": "미국 너머 찾는 투자 기회…아시아로 보폭 넓힌다",
+    "summary": "사모펀드 운용사 오케스트라프라이빗에쿼티(PE)가 일본 동관 제조기업 KMCT의 지분 100%를 인수하는 주식매매계약(SPA)을 체결했다.",
+    "company": "KMCT",
+    "acquirer": "오케스트라프라이빗에쿼티",
+    "type": "acq",
+    "tags": [
+      "acq"
+    ],
+    "ev": null,
+    "deal_stage": "계약",
+    "url": "https://www.edaily.co.kr/News/Read?newsId=01492406648593456&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+    "date": "2027.01.01"
+  },
+  {
+    "title": "코오롱그룹, 강남 '호텔 카푸치노' 763억에 매각…싱가포르계 자산운용...",
+    "summary": "코오롱그룹이 강남 '호텔 카푸치노'를 싱가포르계 부동산 자산운용사인 캐피탈랜드가 설정한 사모펀드에 763억 원에 매각하는 계약을 체결했다.",
+    "company": "코오롱인더스트리",
+    "acquirer": "캐피탈랜드",
+    "type": "exit",
+    "tags": [
+      "exit"
+    ],
+    "ev": "763억원",
+    "deal_stage": "계약",
+    "url": "https://www.newsis.com/view/NISX20261231_0003931775",
+    "date": "2026.12.31"
+  },
+  {
+    "title": "[단독] SK네트웍스, 가전 렌털사업도 판다[시그널]",
+    "summary": "SK네트웍스가 자사의 가전 렌털사업 매각을 추진 중이며, LG전자 등 전략적투자자(SI)들이 인수 가능성을 검토하고 있다.",
+    "company": "SK네트웍스",
+    "acquirer": "SK네트웍스",
+    "type": "strategic",
+    "tags": [
+      "strategic"
+    ],
+    "ev": null,
+    "deal_stage": "협상",
+    "url": "https://www.sedaily.com/article/20133192?ref=naver",
+    "date": "2026.12.31"
+  },
+  {
+    "title": "[더벨][나이스그룹 포트폴리오 재편] 손해 감수한 딜 구조, 14년 만에 아...",
+    "summary": "나이스그룹이 아이티엠반도체 경영권을 사모펀드(PEF) 운용사 에이치PE의 SPC인 오메가7에 14년 만에 매각하며 포트폴리오를 재편했다.",
+    "company": "아이티엠반도체",
+    "acquirer": "에이치PE",
+    "type": "exit",
+    "tags": [
+      "exit"
+    ],
+    "ev": "850억원",
+    "deal_stage": "완료",
+    "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612280047176260105195",
+    "date": "2026.12.31"
+  },
+  {
     "title": "실손·자동차보험 개편, 카드사 고금리 충격...금융권 덮친 해킹 사태 [...",
     "summary": "삼성화재가 글로벌 사모펀드 KKR, 한국투자공사(KIC)와 함께 약 22억 달러 규모의 영국 특수보험사 캐노피우스 잔여 지분 인수에 나섰다.",
     "company": "캐노피우스",
@@ -1341,62 +1397,6 @@
     "ev": "700억원",
     "deal_stage": "계약",
     "url": "https://www.newsis.com/view/NISX20261217_0003913481",
-    "date": "2026.12.17"
-  },
-  {
-    "title": "스틱인베, 국민성장펀드 첫 투자처로 전력·냉각社 이온 낙점",
-    "summary": "사모펀드(PEF) 운용사 스틱인베스트먼트가 국민성장펀드인 ‘케이스케일업 펀드’의 1호 투자처로 전력·냉각 기업 이온을 낙점하고 신주 및 구주 인수 방식의 투자를 진행한다.",
-    "company": "이온",
-    "acquirer": "스틱인베스트먼트",
-    "type": "acq",
-    "tags": [
-      "acq"
-    ],
-    "ev": null,
-    "deal_stage": "계약",
-    "url": "https://www.mk.co.kr/article/12236676",
-    "date": "2026.12.17"
-  },
-  {
-    "title": "워버그핀커스, 의료기기업체 오버스니치 비상장화 추진…기업가치 7억4...",
-    "summary": "글로벌 사모펀드 운용사 워버그핀커스가 특수목적법인 헤일로 비드코를 통해 심혈관 의료기기 전문기업 오버스니치의 비상장화를 추진한다.",
-    "company": "오버스니치",
-    "acquirer": "워버그핀커스",
-    "type": "acq",
-    "tags": [
-      "acq"
-    ],
-    "ev": "7억4000만달러",
-    "deal_stage": "협상",
-    "url": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632298",
-    "date": "2026.12.17"
-  },
-  {
-    "title": "덩치는 진에어, 이익은 제주항공…LCC 재편 ‘D-90’",
-    "summary": "사모펀드 운용사 VIG파트너스가 AP홀딩스와 타이어뱅크가 보유한 에어프레미아 지분 약 70%를 인수하기 위해 추진 중인 M&A 거래이다.",
-    "company": "에어프레미아",
-    "acquirer": "VIG파트너스",
-    "type": "acq",
-    "tags": [
-      "acq"
-    ],
-    "ev": null,
-    "deal_stage": "협상",
-    "url": "https://www.asiatime.co.kr/article/20261217500348",
-    "date": "2026.12.17"
-  },
-  {
-    "title": "스틱인베, AI 데이터센터 솔루션 기업 이온에 700억 투자…스케일업 펀...",
-    "summary": "국내 사모펀드 운용사 스틱인베스트먼트가 스케일업 펀드를 통해 AI 데이터센터 전력 및 냉각 솔루션 기업 이온에 700억 원을 투자(구주 인수 및 신주 투자 병행)함.",
-    "company": "이온",
-    "acquirer": "스틱인베스트먼트",
-    "type": "acq",
-    "tags": [
-      "acq"
-    ],
-    "ev": "700억원",
-    "deal_stage": "계약",
-    "url": "https://www.etoday.co.kr/news/view/2662249",
     "date": "2026.12.17"
   }
 ]
