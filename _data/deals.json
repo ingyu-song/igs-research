@@ -1,5 +1,33 @@
 [
   {
+    "title": "[2027 터닝포인트] 두 번의 합병, 다시 짜이는 하늘길",
+    "summary": "VIG파트너스가 에어프레미아 인수를 추진하며 단거리 중심의 이스타항공과 장거리 노선 중심의 에어프레미아를 결합하는 항공그룹 재편을 추진하고 있다.",
+    "company": "에어프레미아",
+    "acquirer": "VIG파트너스",
+    "type": "acq",
+    "tags": [
+      "acq"
+    ],
+    "ev": null,
+    "deal_stage": "협상",
+    "url": "https://www.news1.kr/industry/general-industry/6404596",
+    "date": "2027.01.02"
+  },
+  {
+    "title": "농슬라 어쩌다가… 회생 문턱 대동, 법정관리 전 매각 ‘산 넘어 산’",
+    "summary": "법정관리를 앞둔 대동에 대해 인도 타페와 사모펀드 플래티넘에쿼티가 예비실사 기회를 얻고 LS그룹 등이 인수 후보로 거론되며 법정관리 전 매각 절차가 추진 중이다.",
+    "company": "대동",
+    "acquirer": "타페 / 플래티넘에쿼티 / LS그룹",
+    "type": "strategic",
+    "tags": [
+      "strategic"
+    ],
+    "ev": null,
+    "deal_stage": "협상",
+    "url": "https://biz.chosun.com/stock/stock_general/2027/01/02/7HX4EF2XUFF7FK4KFBEH3TP2FA/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+    "date": "2027.01.02"
+  },
+  {
     "title": "미국 너머 찾는 투자 기회…아시아로 보폭 넓힌다",
     "summary": "사모펀드 운용사 오케스트라프라이빗에쿼티(PE)가 일본 동관 제조기업 KMCT의 지분 100%를 인수하는 주식매매계약(SPA)을 체결했다.",
     "company": "KMCT",
@@ -1369,34 +1397,6 @@
     "ev": null,
     "deal_stage": "완료",
     "url": "https://www.donga.com/news/Economy/article/all/20261217/135219226/1",
-    "date": "2026.12.17"
-  },
-  {
-    "title": "스틱인베스트, 1조 펀드 마수걸이…AI 데이터센터 핵심 ‘이온’에 700억...",
-    "summary": "국내 사모펀드(PEF) 운용사 스틱인베스트먼트가 1조원 규모의 블라인드 펀드를 활용해 AI 데이터센터 전력·냉각 솔루션 기업 이온에 신주 및 구주 인수 방식으로 700억원을 투자했다.",
-    "company": "이온",
-    "acquirer": "스틱인베스트먼트",
-    "type": "acq",
-    "tags": [
-      "acq"
-    ],
-    "ev": "700억원",
-    "deal_stage": "완료",
-    "url": "https://www.newstopkorea.com/ko-kr/articles/49796",
-    "date": "2026.12.17"
-  },
-  {
-    "title": "스틱인베스트먼트, AI 데이터센터 인프라 기업 이온에 700억 투자",
-    "summary": "국내 PEF 운용사 스틱인베스트먼트가 국민성장펀드 스케일업 펀드를 통해 AI 데이터센터 인프라 기업 이온의 신주를 인수하며 700억 원 규모의 투자를 단행했다.",
-    "company": "이온",
-    "acquirer": "스틱인베스트먼트",
-    "type": "acq",
-    "tags": [
-      "acq"
-    ],
-    "ev": "700억원",
-    "deal_stage": "계약",
-    "url": "https://www.newsis.com/view/NISX20261217_0003913481",
     "date": "2026.12.17"
   }
 ]
